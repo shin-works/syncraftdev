@@ -43,42 +43,42 @@
       "minAppVersion": "2.0.8"
     },
     "it": {
-      "version": 1,
-      "url": "https://syncraft.dev/timesense/voices/it/core_v1.zip",
-      "size": 5758400,
-      "sha256": "755d68e6b77facf35fda0e4e4fd5cd991ef88cb90fd04cfe07ca25212b1ba9f3",
+      "version": 2,
+      "url": "https://syncraft.dev/timesense/voices/it/core_v2.zip",
+      "size": 5628674,
+      "sha256": "8ae9fe95cce31aa71c81e363b2fbd183f795ec1d8c1e81a13511e949749f32c4",
       "minAppVersion": "3.1.0",
       "notes": "Additional language audio; requires an app build supporting it/tr/ar/pl/id voice packs and on-device iOS notification audio."
     },
     "tr": {
-      "version": 1,
-      "url": "https://syncraft.dev/timesense/voices/tr/core_v1.zip",
-      "size": 22482529,
-      "sha256": "b369c81b06c797c2c9a73bdffbe13a4af52ca71023a78ce6377106d2a53094e4",
+      "version": 2,
+      "url": "https://syncraft.dev/timesense/voices/tr/core_v2.zip",
+      "size": 22512352,
+      "sha256": "456fced989ac63266d4c849275bf6227c4abdda42cf51791b2d4327466b84b58",
       "minAppVersion": "3.1.0",
       "notes": "Additional language audio; requires an app build supporting it/tr/ar/pl/id voice packs and on-device iOS notification audio."
     },
     "ar": {
-      "version": 1,
-      "url": "https://syncraft.dev/timesense/voices/ar/core_v1.zip",
-      "size": 47161163,
-      "sha256": "d4ac58179c57824abd58a2ff00670c6dd05466834863fa68044d1e2c665956d7",
+      "version": 2,
+      "url": "https://syncraft.dev/timesense/voices/ar/core_v2.zip",
+      "size": 46958426,
+      "sha256": "7abaab59d007020420485b68c40724b8a89ef0355e63d00d1a3fd50be7826ba2",
       "minAppVersion": "3.1.0",
       "notes": "Additional language audio; requires an app build supporting it/tr/ar/pl/id voice packs and on-device iOS notification audio."
     },
     "pl": {
-      "version": 1,
-      "url": "https://syncraft.dev/timesense/voices/pl/core_v1.zip",
-      "size": 25657050,
-      "sha256": "75a6fd1e5b697512d2e66c2cb62fd1132dbca0a4114724673cd16c1b477cba52",
+      "version": 2,
+      "url": "https://syncraft.dev/timesense/voices/pl/core_v2.zip",
+      "size": 25525782,
+      "sha256": "1f99a7a3ffc960f35c4c2e991cadc7af2d0d78b99d513893cb861c0e9bdb682c",
       "minAppVersion": "3.1.0",
       "notes": "Additional language audio; requires an app build supporting it/tr/ar/pl/id voice packs and on-device iOS notification audio."
     },
     "id": {
-      "version": 1,
-      "url": "https://syncraft.dev/timesense/voices/id/core_v1.zip",
-      "size": 7143396,
-      "sha256": "c4085a1f3f171f4d4afb3fbf6dad7bb6988ef96799f4f83c9e8c14d37194d8a3",
+      "version": 2,
+      "url": "https://syncraft.dev/timesense/voices/id/core_v2.zip",
+      "size": 7013613,
+      "sha256": "87f00cd1d26802423fa28d2f82f766231bb286521241775fb30b94454b2809af",
       "minAppVersion": "3.1.0",
       "notes": "Additional language audio; requires an app build supporting it/tr/ar/pl/id voice packs and on-device iOS notification audio."
     }
