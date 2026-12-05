@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Conditions d'utilisation",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Date d'entrée en vigueur : 28 août 2026. <br>\n     Dernière mise à jour : 24 octobre 2026.",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Date d'entrée en vigueur : 28 août 2026. <br>\n     Dernière mise à jour : 6 décembre 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Services et achats payants",
-      "html": "<p>En plus des fonctionnalités gratuites, l’application peut proposer des fonctionnalités ou du contenu payants, notamment des abonnements mensuels, annuels et des achats uniques. Les produits, prix, durées et fonctionnalités disponibles affichés dans l’application et dans la boutique utilisée au moment de l’achat s’appliquent. Les achats et paiements passent par l’App Store d’Apple sur iOS ou Google Play sur Android. Nous ne recueillons ni ne conservons directement les données de carte de paiement.</p>"
+      "html": "<p>En plus des fonctionnalités gratuites, l’application peut proposer des fonctionnalités ou du contenu payants, notamment des abonnements mensuels, annuels et des achats uniques. Les produits, prix, durées et fonctionnalités disponibles affichés dans l’application et dans la boutique utilisée au moment de l’achat s’appliquent. Les achats et paiements passent par l’App Store d’Apple sur iOS ou Google Play sur Android. Nous ne recueillons ni ne conservons directement les données de carte de paiement.</p><p>La déconnexion, le changement ou la suppression d’un compte, ou une opération similaire, peuvent rendre les fonctionnalités payantes indisponibles. Pour restaurer les informations d’achat, suivez les procédures de l’application et de la boutique utilisée pour l’achat.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Achats uniques",
-      "html": "<p>L’achat unique vous donne le droit d’utiliser les fonctionnalités payantes concernées sans paiements d’abonnement récurrents. Il ne garantit pas la disponibilité permanente de l’application, de toutes ses fonctionnalités, des intégrations tierces ni la compatibilité avec toutes les futures versions d’iOS ou Android ou tous les appareils. La restauration des informations d’achat et les questions connexes sont soumises aux systèmes et politiques de la boutique utilisée pour l’achat (App Store ou Google Play).</p>"
+      "html": "<p>L’achat unique vous donne le droit d’utiliser les fonctionnalités payantes concernées sans paiements d’abonnement récurrents. Il ne garantit pas la disponibilité permanente de l’application, de toutes ses fonctionnalités, des intégrations tierces ni la compatibilité avec toutes les futures versions d’iOS ou Android ou tous les appareils. La restauration des informations d’achat et les questions connexes sont régies par les fonctionnalités d’association et de restauration des informations d’achat de l’application ainsi que par les systèmes et politiques de la boutique utilisée pour l’achat (App Store ou Google Play).</p>"
     },
     {
       "id": "section-09",

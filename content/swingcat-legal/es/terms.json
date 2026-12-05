@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Condiciones de uso",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Fecha de entrada en vigor: 28 de agosto de 2026. <br>\n     Última actualización: 24 de octubre de 2026.",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Fecha de entrada en vigor: 28 de agosto de 2026. <br>\n     Última actualización: 6 de diciembre de 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Servicios y compras de pago",
-      "html": "<p>Además de funciones gratuitas, la aplicación puede ofrecer funciones o contenido de pago, incluidas suscripciones mensuales, anuales y compras únicas. Se aplican los productos, precios, periodos y funciones disponibles que se muestran en la aplicación y en la tienda utilizada en el momento de la compra. Las compras y los pagos se realizan a través de la App Store de Apple en iOS o de Google Play en Android. No recopilamos ni almacenamos directamente los datos de las tarjetas de pago.</p>"
+      "html": "<p>Además de funciones gratuitas, la aplicación puede ofrecer funciones o contenido de pago, incluidas suscripciones mensuales, anuales y compras únicas. Se aplican los productos, precios, periodos y funciones disponibles que se muestran en la aplicación y en la tienda utilizada en el momento de la compra. Las compras y los pagos se realizan a través de la App Store de Apple en iOS o de Google Play en Android. No recopilamos ni almacenamos directamente los datos de las tarjetas de pago.</p><p>Cerrar sesión, cambiar o eliminar la cuenta, u otras acciones similares, puede hacer que las funciones de pago dejen de estar disponibles. Para restaurar la información de compra, siga los procedimientos de la aplicación y de la tienda utilizada para la compra.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Planes de compra única",
-      "html": "<p>La compra única permite usar las funciones de pago correspondientes sin pagos periódicos de suscripción. No garantiza la prestación indefinida de la aplicación, de todas sus funciones ni de las integraciones con terceros, ni la compatibilidad con todas las versiones futuras de iOS o Android o con todos los dispositivos. La recuperación de la información de compra y otros asuntos relacionados están sujetos a los sistemas y políticas de la tienda utilizada para la compra (App Store o Google Play).</p>"
+      "html": "<p>La compra única permite usar las funciones de pago correspondientes sin pagos periódicos de suscripción. No garantiza la prestación indefinida de la aplicación, de todas sus funciones ni de las integraciones con terceros, ni la compatibilidad con todas las versiones futuras de iOS o Android o con todos los dispositivos. La recuperación de la información de compra y otros asuntos relacionados se rigen por las funciones de vinculación y restauración de la información de compra de la aplicación y por los sistemas y políticas de la tienda utilizada para la compra (App Store o Google Play).</p>"
     },
     {
       "id": "section-09",

@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Termos de Uso",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 24 de outubro de 2026.",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 6 de dezembro de 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Serviços e compras pagos",
-      "html": "<p>Além de recursos gratuitos, o aplicativo pode oferecer recursos ou conteúdo pagos, incluindo assinaturas mensais, anuais e compras únicas. Aplicam-se os produtos, preços, períodos e recursos disponíveis exibidos no aplicativo e na loja usada no momento da compra. As compras e os pagamentos são feitos pela App Store da Apple no iOS ou pelo Google Play no Android. Não coletamos nem armazenamos diretamente dados de cartões de pagamento.</p>"
+      "html": "<p>Além de recursos gratuitos, o aplicativo pode oferecer recursos ou conteúdo pagos, incluindo assinaturas mensais, anuais e compras únicas. Aplicam-se os produtos, preços, períodos e recursos disponíveis exibidos no aplicativo e na loja usada no momento da compra. As compras e os pagamentos são feitos pela App Store da Apple no iOS ou pelo Google Play no Android. Não coletamos nem armazenamos diretamente dados de cartões de pagamento.</p><p>Sair da conta, trocar ou excluir uma conta ou realizar ações semelhantes pode tornar indisponíveis os recursos pagos. Para restaurar as informações de compra, siga os procedimentos do aplicativo e da loja usada na compra.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Planos de compra única",
-      "html": "<p>Um plano de compra única concede o direito de usar os recursos pagos relevantes sem pagamentos recorrentes de assinatura. Ele não garante o fornecimento perpétuo do aplicativo, de todos os recursos, integrações de terceiros ou compatibilidade com todas as versões ou dispositivos iOS ou Android futuros. A restauração das informações de compra e questões relacionadas estão sujeitas aos sistemas e políticas da loja usada na compra (App Store ou Google Play).</p>"
+      "html": "<p>Um plano de compra única concede o direito de usar os recursos pagos relevantes sem pagamentos recorrentes de assinatura. Ele não garante o fornecimento perpétuo do aplicativo, de todos os recursos, integrações de terceiros ou compatibilidade com todas as versões ou dispositivos iOS ou Android futuros. A restauração das informações de compra e questões relacionadas seguem os recursos do aplicativo para vincular e restaurar informações de compra, bem como os sistemas e políticas da loja usada na compra (App Store ou Google Play).</p>"
     },
     {
       "id": "section-09",

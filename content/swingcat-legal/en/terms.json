@@ -4,8 +4,8 @@
   "kind": "terms",
   "title": "Terms of Use",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Effective date: August 28, 2026<br>Last updated: October 24, 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Effective date: August 28, 2026<br>Last updated: December 6, 2026",
   "status": "source-reviewed",
   "sourceLocale": "en",
   "sections": [
@@ -42,7 +42,7 @@
     {
       "id": "section-06",
       "heading": "6. Paid services and purchases",
-      "html": "<p>In addition to free features, the App may offer paid features or content, including monthly subscriptions, annual subscriptions, and one-time purchase plans. Products, prices, periods, and available features shown in the App and the store used for the purchase (App Store or Google Play) at the time of purchase apply. Purchases and payments are made through Apple's App Store on iOS or Google Play on Android; we do not directly collect or store payment-card information.</p>"
+      "html": "<p>In addition to free features, the App may offer paid features or content, including monthly subscriptions, annual subscriptions, and one-time purchase plans. Products, prices, periods, and available features shown in the App and the store used for the purchase (App Store or Google Play) at the time of purchase apply. Purchases and payments are made through Apple's App Store on iOS or Google Play on Android; we do not directly collect or store payment-card information.</p><p>Signing out, switching accounts, deleting an account, or similar actions may make paid features unavailable. To restore purchase information, follow the procedures provided by the App and the store used for the purchase.</p>"
     },
     {
       "id": "section-07",
@@ -52,7 +52,7 @@
     {
       "id": "section-08",
       "heading": "8. One-time purchase plans",
-      "html": "<p>A one-time purchase plan provides the right to use the relevant paid features without recurring subscription payments. It does not guarantee perpetual provision of the App, every feature, third-party integrations, or compatibility with all future iOS or Android versions or devices. Restoration of purchase information and related matters are subject to the systems and policies of the store used for the purchase (App Store or Google Play).</p>"
+      "html": "<p>A one-time purchase plan provides the right to use the relevant paid features without recurring subscription payments. It does not guarantee perpetual provision of the App, every feature, third-party integrations, or compatibility with all future iOS or Android versions or devices. Restoration of purchase information and related matters are governed by the App’s purchase information linking and restoration features and the systems and policies of the store used for the purchase (App Store or Google Play).</p>"
     },
     {
       "id": "section-09",

@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Nutzungsbedingungen",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Gültig ab: 28. August 2026 <br>\n     Letzte Aktualisierung: 24. Oktober 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Gültig ab: 28. August 2026 <br>\n     Letzte Aktualisierung: 6. Dezember 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Bezahlte Dienstleistungen und Käufe",
-      "html": "<p>Neben kostenlosen Funktionen kann die App kostenpflichtige Funktionen oder Inhalte anbieten, darunter Monats- und Jahresabonnements sowie Einmalkäufe. Maßgeblich sind die beim Kauf in der App und im verwendeten Store angezeigten Produkte, Preise, Laufzeiten und verfügbaren Funktionen. Käufe und Zahlungen erfolgen unter iOS über Apples App Store und unter Android über Google Play. Wir erfassen oder speichern Zahlungskartendaten nicht direkt.</p>"
+      "html": "<p>Neben kostenlosen Funktionen kann die App kostenpflichtige Funktionen oder Inhalte anbieten, darunter Monats- und Jahresabonnements sowie Einmalkäufe. Maßgeblich sind die beim Kauf in der App und im verwendeten Store angezeigten Produkte, Preise, Laufzeiten und verfügbaren Funktionen. Käufe und Zahlungen erfolgen unter iOS über Apples App Store und unter Android über Google Play. Wir erfassen oder speichern Zahlungskartendaten nicht direkt.</p><p>Nach dem Abmelden, einem Kontowechsel, einer Kontolöschung oder in ähnlichen Fällen können kostenpflichtige Funktionen nicht mehr verfügbar sein. Befolgen Sie zur Wiederherstellung von Kaufinformationen die Verfahren der App und des für den Kauf verwendeten Stores.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Einmalkäufe",
-      "html": "<p>Ein einmaliger Kauf berechtigt zur Nutzung der entsprechenden kostenpflichtigen Funktionen ohne wiederkehrende Abonnementzahlungen. Er garantiert jedoch nicht die dauerhafte Verfügbarkeit der App, aller Funktionen, Integrationen von Drittanbietern oder die Kompatibilität mit allen zukünftigen iOS- oder Android-Versionen oder Geräten. Die Wiederherstellung von Kaufinformationen und damit verbundene Fragen unterliegen den Systemen und Richtlinien des für den Kauf verwendeten Stores (App Store oder Google Play).</p>"
+      "html": "<p>Ein einmaliger Kauf berechtigt zur Nutzung der entsprechenden kostenpflichtigen Funktionen ohne wiederkehrende Abonnementzahlungen. Er garantiert jedoch nicht die dauerhafte Verfügbarkeit der App, aller Funktionen, Integrationen von Drittanbietern oder die Kompatibilität mit allen zukünftigen iOS- oder Android-Versionen oder Geräten. Die Wiederherstellung von Kaufinformationen und damit verbundene Fragen richten sich nach den Funktionen der App zum Verknüpfen und Wiederherstellen von Kaufinformationen sowie den Systemen und Richtlinien des für den Kauf verwendeten Stores (App Store oder Google Play).</p>"
     },
     {
       "id": "section-09",

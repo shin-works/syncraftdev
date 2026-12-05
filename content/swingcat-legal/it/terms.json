@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Termini di utilizzo",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Data di entrata in vigore: 28 agosto 2026 <br>\n     Ultimo aggiornamento: 24 ottobre 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Data di entrata in vigore: 28 agosto 2026 <br>\n     Ultimo aggiornamento: 6 dicembre 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Servizi a pagamento e acquisti",
-      "html": "<p>Oltre alle funzionalità gratuite, l’App può offrire funzionalità o contenuti a pagamento, inclusi abbonamenti mensili, annuali e acquisti una tantum. Si applicano i prodotti, i prezzi, i periodi e le funzionalità indicati nell’App e nello store utilizzato al momento dell’acquisto. Acquisti e pagamenti avvengono tramite l’App Store di Apple su iOS o Google Play su Android. Non raccogliamo né conserviamo direttamente i dati delle carte di pagamento.</p>"
+      "html": "<p>Oltre alle funzionalità gratuite, l’App può offrire funzionalità o contenuti a pagamento, inclusi abbonamenti mensili, annuali e acquisti una tantum. Si applicano i prodotti, i prezzi, i periodi e le funzionalità indicati nell’App e nello store utilizzato al momento dell’acquisto. Acquisti e pagamenti avvengono tramite l’App Store di Apple su iOS o Google Play su Android. Non raccogliamo né conserviamo direttamente i dati delle carte di pagamento.</p><p>La disconnessione, il cambio o l’eliminazione dell’account e operazioni analoghe possono rendere indisponibili le funzionalità a pagamento. Per ripristinare le informazioni di acquisto, segui le procedure dell’app e dello store utilizzato per l’acquisto.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Piani di acquisto una tantum",
-      "html": "<p>Un piano di acquisto una tantum dà diritto a utilizzare le relative funzionalità a pagamento senza pagamenti di abbonamento ricorrenti. Non garantisce la disponibilità perpetua dell'App, di tutte le funzionalità, delle integrazioni di terze parti o la compatibilità con tutte le future versioni di iOS o Android o dispositivi. Il ripristino delle informazioni di acquisto e le questioni correlate sono soggetti ai sistemi e alle politiche dello store utilizzato per l’acquisto (App Store o Google Play).</p>"
+      "html": "<p>Un piano di acquisto una tantum dà diritto a utilizzare le relative funzionalità a pagamento senza pagamenti di abbonamento ricorrenti. Non garantisce la disponibilità perpetua dell'App, di tutte le funzionalità, delle integrazioni di terze parti o la compatibilità con tutte le future versioni di iOS o Android o dispositivi. Il ripristino delle informazioni di acquisto e le questioni correlate sono disciplinati dalle funzioni di collegamento e ripristino delle informazioni di acquisto dell’app e dai sistemi e alle politiche dello store utilizzato per l’acquisto (App Store o Google Play).</p>"
     },
     {
       "id": "section-09",

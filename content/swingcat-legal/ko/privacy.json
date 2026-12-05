@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "개인정보 보호정책",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "시행일: 2026년 8월 28일 <br>\n     최종 수정일: 2026년 10월 24일",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "시행일: 2026년 8월 28일 <br>\n     최종 수정일: 2026년 12월 6일",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "4ffab11ddca8357b5bfad6df340b9c012e9b17e26750f0396f423f8a287ba67b",
+  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
   "sections": [
     {
       "id": "intro",
@@ -38,7 +38,7 @@
     {
       "id": "section-05",
       "heading": "5. 인앱 구매",
-      "html": "<p>iOS에서는 App Store, Android에서는 Google Play를 통해 구독 및 일회성 구매 상품을 제공할 수 있습니다. 결제는 구매한 스토어에서 처리하며, App Store는 Apple, Google Play는 Google이 처리합니다. 당사는 신용카드 번호나 기타 결제 정보를 직접 수집하거나 저장하지 않습니다. 유료 기능을 제공하기 위해 앱에서 구매한 상품 정보와 구독 상태를 조회하거나 확인할 수 있습니다.</p><p><a href=\"https://www.apple.com/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Apple 개인정보처리방침을 참조하십시오.</a> · <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google 개인정보처리방침 </a></p>\n      <p>저희는 RevenueCat, Inc.를 사용하여 구매를 확인하고, 구독 및 유료 기능 접근을 관리하고, 구매를 복원하고, 구매 및 구독 활동을 파악합니다. RevenueCat은 SDK에서 생성된 앱 사용자 ID, 구매한 제품 식별자, 거래 및 구매 내역 정보, 구독 상태 및 만료일, 그리고 기기 운영 체제 및 앱 버전과 같은 기술 정보를 처리합니다.</p>\n      <p>저희는 구매 식별자로 이름이나 이메일 주소를 설정하는 대신 RevenueCat에서 자동으로 생성된 익명 앱 사용자 ID를 사용합니다. 고객 속성으로 앱 내 프로필 이름이나 이메일 주소를 RevenueCat에 전송하지 않습니다. 익명 ID를 사용한다고 해서 정보 처리가 전혀 이루어지지 않거나 앱을 제거할 때 구매 기록이 삭제되는 것은 아닙니다.</p>\n      <p>자세한 내용은 <a href=\"https://www.revenuecat.com/privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 개인정보 보호정책</a> 및 <a href=\"https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat의 구매 데이터 관련 정보를 (iOS)</a> 참조하십시오 .</p>"
+      "html": "<p>iOS에서는 App Store, Android에서는 Google Play를 통해 구독 및 일회성 구매 상품을 제공할 수 있습니다. 결제는 구매한 스토어에서 처리하며, App Store는 Apple, Google Play는 Google이 처리합니다. 당사는 신용카드 번호나 기타 결제 정보를 직접 수집하거나 저장하지 않습니다. 유료 기능을 제공하기 위해 앱에서 구매한 상품 정보와 구독 상태를 조회하거나 확인할 수 있습니다.</p><p><a href=\"https://www.apple.com/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Apple 개인정보처리방침을 참조하십시오.</a> · <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google 개인정보처리방침 </a></p>\n      <p>저희는 RevenueCat, Inc.를 사용하여 구매를 확인하고, 구독 및 유료 기능 접근을 관리하고, 구매를 복원하고, 구매 및 구독 활동을 파악합니다. RevenueCat은 SDK에서 생성된 앱 사용자 ID, 구매한 제품 식별자, 거래 및 구매 내역 정보, 구독 상태 및 만료일, 그리고 기기 운영 체제 및 앱 버전과 같은 기술 정보를 처리합니다. 앱 사용자 ID는 구매를 계정에 연동하는 데 사용하는 구매 관리 전용 식별자일 수도 있습니다.</p>\n      <p>고객 속성으로 앱 내 프로필 이름이나 이메일 주소를 RevenueCat에 전송하지 않습니다. 익명 ID를 사용한다고 해서 정보 처리가 전혀 이루어지지 않거나 앱을 제거할 때 구매 기록이 삭제되는 것은 아닙니다.</p>\n      <p>자세한 내용은 <a href=\"https://www.revenuecat.com/privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 개인정보 보호정책</a> 및 <a href=\"https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat의 구매 데이터 관련 정보를 (iOS)</a> 참조하십시오 .</p>"
     },
     {
       "id": "section-06",
@@ -48,7 +48,7 @@
     {
       "id": "section-07",
       "heading": "7. 데이터 보존 및 삭제",
-      "html": "<p>타이머 기록, 고양이, 아이템, 칭호, 설정 및 기타 앱 데이터는 기기에 저장될 수 있습니다. 기기에만 저장된 데이터는 앱 삭제, 기기 초기화, 기기 고장 또는 기타 사유로 인해 손실될 수 있습니다. 타사 서비스에서 처리하는 데이터는 해당 서비스의 보존 기간 및 정책에 따라 관리됩니다.</p>\n      <p>앱을 제거한다고 해서 구매 기록이나 제3자 서비스에 저장된 기타 정보가 자동으로 삭제되는 것은 아닙니다. 정보 접근 또는 삭제 관련 문의 사항은 <a href=\"mailto:hello@syncraft.dev\">hello@syncraft.dev</a> 로 연락주시기 바랍니다. 모든 요청은 관련 법률에 따라 처리되며, 법적 의무 이행 또는 구매 내역 확인을 위해 일부 기록은 보관해야 할 수 있습니다.</p>"
+      "html": "<p>타이머 기록, 고양이, 아이템, 칭호, 설정 및 기타 앱 데이터는 기기에 저장될 수 있습니다. 기기에만 저장된 데이터는 앱 삭제, 기기 초기화, 기기 고장 또는 기타 사유로 인해 손실될 수 있습니다. 타사 서비스에서 처리하는 데이터는 해당 서비스의 보존 기간 및 정책에 따라 관리됩니다.</p>\n      <p>앱을 제거한다고 해서 구매 기록이나 제3자 서비스에 저장된 기타 정보가 자동으로 삭제되는 것은 아닙니다. 정보 접근 또는 삭제 관련 문의 사항은 <a href=\"mailto:hello@syncraft.dev\">hello@syncraft.dev</a> 로 연락주시기 바랍니다. 모든 요청은 관련 법률에 따라 처리되며, 법적 의무 이행 또는 구매 내역 확인을 위해 일부 기록은 보관해야 할 수 있습니다.</p><p>본인임을 확인한 후 원칙적으로 30일 이내에 삭제 요청을 처리합니다.</p><p>삭제된 계정의 무단 접근이나 데이터 재등록을 방지하기 위한 관리 정보, 삭제된 계정과의 연결을 제거한 다른 이용자의 추천 성립 기록, 구매 및 거래 기록을 보관할 수 있습니다.</p>"
     },
     {
       "id": "section-08",

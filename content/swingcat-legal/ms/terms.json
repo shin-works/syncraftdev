@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Syarat Penggunaan",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Tarikh kuat kuasa: 28 Ogos 2026 <br>\n     Kemas kini terakhir: 24 Oktober 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Tarikh kuat kuasa: 28 Ogos 2026 <br>\n     Kemas kini terakhir: 6 Disember 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Perkhidmatan dan pembelian berbayar",
-      "html": "<p>Selain ciri percuma, Aplikasi mungkin menawarkan ciri atau kandungan berbayar, termasuk langganan bulanan, tahunan dan pembelian sekali sahaja. Produk, harga, tempoh dan ciri tersedia yang dipaparkan dalam Aplikasi dan gedung yang digunakan pada masa pembelian adalah terpakai. Pembelian dan pembayaran dibuat melalui App Store milik Apple pada iOS atau Google Play pada Android. Kami tidak mengumpulkan atau menyimpan maklumat kad pembayaran secara langsung.</p>"
+      "html": "<p>Selain ciri percuma, Aplikasi mungkin menawarkan ciri atau kandungan berbayar, termasuk langganan bulanan, tahunan dan pembelian sekali sahaja. Produk, harga, tempoh dan ciri tersedia yang dipaparkan dalam Aplikasi dan gedung yang digunakan pada masa pembelian adalah terpakai. Pembelian dan pembayaran dibuat melalui App Store milik Apple pada iOS atau Google Play pada Android. Kami tidak mengumpulkan atau menyimpan maklumat kad pembayaran secara langsung.</p><p>Daftar keluar, pertukaran atau pemadaman akaun, atau tindakan serupa boleh menyebabkan ciri berbayar tidak tersedia. Untuk memulihkan maklumat pembelian, ikuti prosedur Aplikasi dan gedung yang digunakan untuk pembelian.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Pelan pembelian sekali sahaja",
-      "html": "<p>Pelan pembelian sekali sahaja memberikan hak untuk menggunakan ciri berbayar yang berkaitan tanpa pembayaran langganan berulang. Ia tidak menjamin penyediaan Aplikasi, setiap ciri, integrasi pihak ketiga atau keserasian yang berterusan dengan semua versi atau peranti iOS atau Android akan datang. Pemulihan maklumat pembelian dan perkara berkaitan tertakluk kepada sistem dan dasar gedung yang digunakan untuk pembelian (App Store atau Google Play).</p>"
+      "html": "<p>Pelan pembelian sekali sahaja memberikan hak untuk menggunakan ciri berbayar yang berkaitan tanpa pembayaran langganan berulang. Ia tidak menjamin penyediaan Aplikasi, setiap ciri, integrasi pihak ketiga atau keserasian yang berterusan dengan semua versi atau peranti iOS atau Android akan datang. Pemulihan maklumat pembelian dan perkara berkaitan mengikut fungsi pemautan dan pemulihan maklumat pembelian dalam Aplikasi serta sistem dan dasar gedung yang digunakan untuk pembelian (App Store atau Google Play).</p>"
     },
     {
       "id": "section-09",

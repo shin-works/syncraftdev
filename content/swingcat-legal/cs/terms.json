@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Podmínky použití",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Datum účinnosti: 28. srpna 2026 <br>\n     Poslední aktualizace: 24. října 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Datum účinnosti: 28. srpna 2026 <br>\n     Poslední aktualizace: 6. prosince 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Placené služby a nákupy",
-      "html": "<p>Vedle bezplatných funkcí může aplikace nabízet placené funkce nebo obsah, včetně měsíčního a ročního předplatného a jednorázových nákupů. Platí produkty, ceny, období a dostupné funkce uvedené v aplikaci a v příslušném obchodě v okamžiku nákupu. Nákupy a platby probíhají přes App Store společnosti Apple na iOS nebo Google Play na Androidu. Údaje o platebních kartách přímo neshromažďujeme ani neukládáme.</p>"
+      "html": "<p>Vedle bezplatných funkcí může aplikace nabízet placené funkce nebo obsah, včetně měsíčního a ročního předplatného a jednorázových nákupů. Platí produkty, ceny, období a dostupné funkce uvedené v aplikaci a v příslušném obchodě v okamžiku nákupu. Nákupy a platby probíhají přes App Store společnosti Apple na iOS nebo Google Play na Androidu. Údaje o platebních kartách přímo neshromažďujeme ani neukládáme.</p><p>Po odhlášení, změně či smazání účtu nebo v podobných případech mohou být placené funkce nedostupné. Při obnově informací o nákupu postupujte podle pokynů aplikace a obchodu, ve kterém byl nákup uskutečněn.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Jednorázové nákupní plány",
-      "html": "<p>Jednorázový nákupní plán poskytuje právo používat příslušné placené funkce bez opakovaných plateb předplatného. Nezaručuje trvalé poskytování aplikace, všech funkcí, integrací třetích stran ani kompatibilitu se všemi budoucími verzemi nebo zařízeními iOS nebo Android. Obnovení informací o nákupu a související záležitosti podléhají systémům a zásadám obchodu, ve kterém byl nákup uskutečněn (App Store nebo Google Play).</p>"
+      "html": "<p>Jednorázový nákupní plán poskytuje právo používat příslušné placené funkce bez opakovaných plateb předplatného. Nezaručuje trvalé poskytování aplikace, všech funkcí, integrací třetích stran ani kompatibilitu se všemi budoucími verzemi nebo zařízeními iOS nebo Android. Obnovení informací o nákupu a související záležitosti se řídí funkcemi aplikace pro propojení a obnovení informací o nákupu a podléhají systémům a zásadám obchodu, ve kterém byl nákup uskutečněn (App Store nebo Google Play).</p>"
     },
     {
       "id": "section-09",

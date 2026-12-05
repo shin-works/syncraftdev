@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Kullanım Şartları",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Yürürlük tarihi: 28 Ağustos 2026 <br>\n     Son güncelleme: 24 Ekim 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Yürürlük tarihi: 28 Ağustos 2026 <br>\n     Son güncelleme: 6 Aralık 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Ücretli hizmetler ve satın alımlar",
-      "html": "<p>Uygulama, ücretsiz özelliklerin yanı sıra aylık ve yıllık abonelikler ile tek seferlik satın alımlar dahil ücretli özellikler veya içerikler sunabilir. Satın alım sırasında Uygulamada ve kullanılan mağazada gösterilen ürünler, fiyatlar, süreler ve kullanılabilir özellikler geçerlidir. Satın alımlar ve ödemeler iOS’te Apple’ın App Store’u, Android’de Google Play üzerinden yapılır. Ödeme kartı bilgilerini doğrudan toplamaz ya da saklamayız.</p>"
+      "html": "<p>Uygulama, ücretsiz özelliklerin yanı sıra aylık ve yıllık abonelikler ile tek seferlik satın alımlar dahil ücretli özellikler veya içerikler sunabilir. Satın alım sırasında Uygulamada ve kullanılan mağazada gösterilen ürünler, fiyatlar, süreler ve kullanılabilir özellikler geçerlidir. Satın alımlar ve ödemeler iOS’te Apple’ın App Store’u, Android’de Google Play üzerinden yapılır. Ödeme kartı bilgilerini doğrudan toplamaz ya da saklamayız.</p><p>Oturumu kapatmak, hesabı değiştirmek veya silmek ya da benzer işlemler ücretli özellikleri kullanılamaz hâle getirebilir. Satın alma bilgilerini geri yüklemek için uygulamanın ve satın alımın yapıldığı mağazanın prosedürlerini izleyin.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Tek Seferlik Satın Alma Planları",
-      "html": "<p>Tek seferlik satın alma planı, ilgili ücretli özellikleri yinelenen abonelik ödemeleri olmadan kullanma hakkı sağlar. Uygulamanın, her özelliğin, üçüncü taraf entegrasyonlarının veya gelecekteki tüm iOS veya Android sürümleri veya cihazlarıyla uyumluluğun sürekli olarak sağlanmasını garanti etmez. Satın alma bilgilerinin geri yüklenmesi ve ilgili konular, satın alımın yapıldığı mağazanın (App Store veya Google Play) sistemlerine ve politikalarına tabidir.</p>"
+      "html": "<p>Tek seferlik satın alma planı, ilgili ücretli özellikleri yinelenen abonelik ödemeleri olmadan kullanma hakkı sağlar. Uygulamanın, her özelliğin, üçüncü taraf entegrasyonlarının veya gelecekteki tüm iOS veya Android sürümleri veya cihazlarıyla uyumluluğun sürekli olarak sağlanmasını garanti etmez. Satın alma bilgilerinin geri yüklenmesi ve ilgili konular, uygulamanın satın alma bilgilerini bağlama ve geri yükleme özelliklerine ve satın alımın yapıldığı mağazanın (App Store veya Google Play) sistemlerine ve politikalarına tabidir.</p>"
     },
     {
       "id": "section-09",

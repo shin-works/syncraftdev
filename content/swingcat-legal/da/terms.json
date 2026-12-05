@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Brugsbetingelser",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Ikrafttrædelsesdato: 28. august 2026 <br>\n     Sidst opdateret: 24. oktober 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Ikrafttrædelsesdato: 28. august 2026 <br>\n     Sidst opdateret: 6. december 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Betalte tjenester og køb",
-      "html": "<p>Ud over gratis funktioner kan appen tilbyde betalte funktioner eller indhold, herunder månedsabonnementer, årsabonnementer og engangskøb. De produkter, priser, perioder og tilgængelige funktioner, der vises i appen og i den anvendte butik på købstidspunktet, gælder. Køb og betalinger foretages via Apples App Store på iOS eller Google Play på Android. Vi indsamler eller gemmer ikke betalingskortoplysninger direkte.</p>"
+      "html": "<p>Ud over gratis funktioner kan appen tilbyde betalte funktioner eller indhold, herunder månedsabonnementer, årsabonnementer og engangskøb. De produkter, priser, perioder og tilgængelige funktioner, der vises i appen og i den anvendte butik på købstidspunktet, gælder. Køb og betalinger foretages via Apples App Store på iOS eller Google Play på Android. Vi indsamler eller gemmer ikke betalingskortoplysninger direkte.</p><p>Betalte funktioner kan blive utilgængelige, hvis du logger ud, skifter eller sletter konto eller foretager lignende handlinger. Følg appens og den anvendte butiks procedurer for at gendanne købsoplysninger.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Engangskøbsplaner",
-      "html": "<p>En engangskøbsplan giver ret til at bruge de relevante betalte funktioner uden tilbagevendende abonnementsbetalinger. Den garanterer ikke permanent tilgængelighed af appen, alle funktioner, tredjepartsintegrationer eller kompatibilitet med alle fremtidige iOS- eller Android-versioner eller -enheder. Gendannelse af købsoplysninger og relaterede forhold er underlagt systemerne og politikkerne i den butik, hvor købet blev foretaget (App Store eller Google Play).</p>"
+      "html": "<p>En engangskøbsplan giver ret til at bruge de relevante betalte funktioner uden tilbagevendende abonnementsbetalinger. Den garanterer ikke permanent tilgængelighed af appen, alle funktioner, tredjepartsintegrationer eller kompatibilitet med alle fremtidige iOS- eller Android-versioner eller -enheder. Gendannelse af købsoplysninger og relaterede forhold følger appens funktioner til at tilknytte og gendanne købsoplysninger samt systemerne og politikkerne i den butik, hvor købet blev foretaget (App Store eller Google Play).</p>"
     },
     {
       "id": "section-09",

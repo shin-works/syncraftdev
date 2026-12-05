@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "隐私政策",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "生效日期：2026年8月28日<br>\n     最后更新日期：2026年10月24日",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "生效日期：2026年8月28日<br>\n     最后更新日期：2026年12月6日",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "4ffab11ddca8357b5bfad6df340b9c012e9b17e26750f0396f423f8a287ba67b",
+  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
   "sections": [
     {
       "id": "intro",
@@ -38,7 +38,7 @@
     {
       "id": "section-05",
       "heading": "5. 应用内购买",
-      "html": "<p>我们可能通过iOS上的App Store及Android上的Google Play提供订阅和一次性购买方案。付款由购买时使用的商店处理：App Store由Apple处理，Google Play由Google处理。我们不会直接收集或保存信用卡号码或其他付款信息。为提供付费功能，本应用可能读取或核实已购商品信息及订阅状态。</p><p><a href=\"https://www.apple.com/legal/privacy/\" target=\"_blank\" rel=\"noopener\">隐私政策</a> · <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">隐私权政策</a></p>\n      <p>我们使用 RevenueCat, Inc. 来验证购买、管理订阅和付费功能访问权限、恢复购买以及了解购买和订阅活动。RevenueCat 会处理由其 SDK 生成的应用用户 ID、已购产品标识符、交易和购买历史记录信息、订阅状态和到期日期，以及设备操作系统和应用版本等技术信息。</p>\n      <p>我们使用 RevenueCat 自动生成的匿名应用用户 ID，而不是设置您的姓名或电子邮件地址作为购买标识符。我们不会将您的应用内个人资料名称或电子邮件地址作为客户属性发送给 RevenueCat。使用匿名 ID 并不意味着不会处理任何信息，也不意味着当您卸载应用时购买记录会被删除。</p>\n      <p>有关更多信息，请参阅<a href=\"https://www.revenuecat.com/privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 隐私政策</a>和<a href=\"https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 关于购买数据的信息 (iOS)</a>。</p>"
+      "html": "<p>我们可能通过iOS上的App Store及Android上的Google Play提供订阅和一次性购买方案。付款由购买时使用的商店处理：App Store由Apple处理，Google Play由Google处理。我们不会直接收集或保存信用卡号码或其他付款信息。为提供付费功能，本应用可能读取或核实已购商品信息及订阅状态。</p><p><a href=\"https://www.apple.com/legal/privacy/\" target=\"_blank\" rel=\"noopener\">隐私政策</a> · <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">隐私权政策</a></p>\n      <p>我们使用 RevenueCat, Inc. 来验证购买、管理订阅和付费功能访问权限、恢复购买以及了解购买和订阅活动。RevenueCat 会处理由其 SDK 生成的应用用户 ID、已购产品标识符、交易和购买历史记录信息、订阅状态和到期日期，以及设备操作系统和应用版本等技术信息。该标识符也可以是将购买信息关联到账户所用的专用购买管理标识符。</p>\n      <p>我们不会将您的应用内个人资料名称或电子邮件地址作为客户属性发送给 RevenueCat。使用匿名 ID 并不意味着不会处理任何信息，也不意味着当您卸载应用时购买记录会被删除。</p>\n      <p>有关更多信息，请参阅<a href=\"https://www.revenuecat.com/privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 隐私政策</a>和<a href=\"https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy\" target=\"_blank\" rel=\"noopener\">RevenueCat 关于购买数据的信息 (iOS)</a>。</p>"
     },
     {
       "id": "section-06",
@@ -48,7 +48,7 @@
     {
       "id": "section-07",
       "heading": "7. 数据保留和删除",
-      "html": "<p>计时器历史记录、猫咪、物品、称号、设置和其他应用数据可能会存储在您的设备上。仅存储在设备上的数据可能会因应用被删除、设备重置、设备故障或其他原因而丢失。第三方服务处理的数据将根据其各自的保留期限和政策进行管理。</p>\n      <p>卸载应用本身并不会删除购买记录或第三方服务中保存的其他信息。如有任何关于访问或删除您的信息的问题或请求，请联系我们：<a href=\"mailto:hello@syncraft.dev\">hello@syncraft.dev</a>。我们将根据适用法律处理您的请求；某些记录可能需要保留以履行法律义务或核实购买信息。</p>"
+      "html": "<p>计时器历史记录、猫咪、物品、称号、设置和其他应用数据可能会存储在您的设备上。仅存储在设备上的数据可能会因应用被删除、设备重置、设备故障或其他原因而丢失。第三方服务处理的数据将根据其各自的保留期限和政策进行管理。</p>\n      <p>卸载应用本身并不会删除购买记录或第三方服务中保存的其他信息。如有任何关于访问或删除您的信息的问题或请求，请联系我们：<a href=\"mailto:hello@syncraft.dev\">hello@syncraft.dev</a>。我们将根据适用法律处理您的请求；某些记录可能需要保留以履行法律义务或核实购买信息。</p><p>确认您的身份后，我们原则上会在30天内处理删除申请。</p><p>我们可能保留用于防止已删除账户未经授权访问或重新登记数据的管理信息、解除与已删除账户关联后的其他用户的推荐成功记录，以及购买和交易记录等。</p>"
     },
     {
       "id": "section-08",

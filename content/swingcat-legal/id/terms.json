@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Syarat Penggunaan",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Tanggal berlaku: 28 Agustus 2026 <br>\n     Terakhir diperbarui: 24 Oktober 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Tanggal berlaku: 28 Agustus 2026 <br>\n     Terakhir diperbarui: 6 Desember 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Layanan dan pembelian berbayar",
-      "html": "<p>Selain fitur gratis, Aplikasi dapat menawarkan fitur atau konten berbayar, termasuk langganan bulanan, tahunan, dan pembelian satu kali. Produk, harga, periode, dan fitur yang tersedia sebagaimana ditampilkan di Aplikasi dan toko yang digunakan saat pembelian berlaku. Pembelian dan pembayaran dilakukan melalui App Store milik Apple di iOS atau Google Play di Android. Kami tidak mengumpulkan atau menyimpan data kartu pembayaran secara langsung.</p>"
+      "html": "<p>Selain fitur gratis, Aplikasi dapat menawarkan fitur atau konten berbayar, termasuk langganan bulanan, tahunan, dan pembelian satu kali. Produk, harga, periode, dan fitur yang tersedia sebagaimana ditampilkan di Aplikasi dan toko yang digunakan saat pembelian berlaku. Pembelian dan pembayaran dilakukan melalui App Store milik Apple di iOS atau Google Play di Android. Kami tidak mengumpulkan atau menyimpan data kartu pembayaran secara langsung.</p><p>Keluar dari akun, mengganti atau menghapus akun, atau tindakan serupa dapat membuat fitur berbayar tidak tersedia. Untuk memulihkan informasi pembelian, ikuti prosedur Aplikasi dan toko tempat pembelian dilakukan.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Paket pembelian satu kali",
-      "html": "<p>Paket pembelian satu kali memberikan hak untuk menggunakan fitur berbayar yang relevan tanpa pembayaran langganan berulang. Namun, ini tidak menjamin penyediaan Aplikasi, setiap fitur, integrasi pihak ketiga, atau kompatibilitas dengan semua versi iOS atau Android atau perangkat di masa mendatang secara permanen. Pemulihan informasi pembelian dan hal terkait tunduk pada sistem dan kebijakan toko tempat pembelian dilakukan (App Store atau Google Play).</p>"
+      "html": "<p>Paket pembelian satu kali memberikan hak untuk menggunakan fitur berbayar yang relevan tanpa pembayaran langganan berulang. Namun, ini tidak menjamin penyediaan Aplikasi, setiap fitur, integrasi pihak ketiga, atau kompatibilitas dengan semua versi iOS atau Android atau perangkat di masa mendatang secara permanen. Pemulihan informasi pembelian dan hal terkait mengikuti fitur penautan dan pemulihan informasi pembelian dalam Aplikasi serta sistem dan kebijakan toko tempat pembelian dilakukan (App Store atau Google Play).</p>"
     },
     {
       "id": "section-09",

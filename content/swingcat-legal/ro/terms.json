@@ -4,11 +4,11 @@
   "kind": "terms",
   "title": "Termeni de utilizare",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-10-24",
-  "datesHtml": "Data intrării în vigoare: 28 august 2026 <br>\n     Ultima actualizare: 24 octombrie 2026",
+  "updatedDate": "2026-12-06",
+  "datesHtml": "Data intrării în vigoare: 28 august 2026 <br>\n     Ultima actualizare: 6 decembrie 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "d22915ef37f8f6843ea651c97dda87a4c8f95198ae95319bb0192a72ed5b618d",
+  "sourceHash": "5aef799fa0f7e3594018290896f31b22122d708939a4f720422b3a160d210666",
   "sections": [
     {
       "id": "intro",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Servicii și achiziții plătite",
-      "html": "<p>Pe lângă funcțiile gratuite, aplicația poate oferi funcții sau conținut contra cost, inclusiv abonamente lunare, anuale și achiziții unice. Se aplică produsele, prețurile, perioadele și funcțiile disponibile afișate în aplicație și în magazinul utilizat la momentul achiziției. Achizițiile și plățile se fac prin App Store de la Apple pe iOS sau Google Play pe Android. Nu colectăm și nu stocăm direct datele cardurilor de plată.</p>"
+      "html": "<p>Pe lângă funcțiile gratuite, aplicația poate oferi funcții sau conținut contra cost, inclusiv abonamente lunare, anuale și achiziții unice. Se aplică produsele, prețurile, perioadele și funcțiile disponibile afișate în aplicație și în magazinul utilizat la momentul achiziției. Achizițiile și plățile se fac prin App Store de la Apple pe iOS sau Google Play pe Android. Nu colectăm și nu stocăm direct datele cardurilor de plată.</p><p>Deconectarea, schimbarea sau ștergerea contului ori acțiuni similare pot face ca funcțiile plătite să nu mai fie disponibile. Pentru a restabili informațiile despre achiziție, urmați procedurile aplicației și ale magazinului folosit pentru achiziție.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Planuri de achiziție unică",
-      "html": "<p>Un plan de achiziție unică oferă dreptul de a utiliza funcțiile plătite relevante fără a fi nevoie de abonamente recurente. Nu garantează furnizarea perpetuă a Aplicației, a fiecărei funcții, a integrărilor cu terți sau a compatibilității cu toate versiunile sau dispozitivele iOS sau Android viitoare. Restabilirea informațiilor despre achiziție și aspectele conexe sunt supuse sistemelor și politicilor magazinului folosit pentru achiziție (App Store sau Google Play).</p>"
+      "html": "<p>Un plan de achiziție unică oferă dreptul de a utiliza funcțiile plătite relevante fără a fi nevoie de abonamente recurente. Nu garantează furnizarea perpetuă a Aplicației, a fiecărei funcții, a integrărilor cu terți sau a compatibilității cu toate versiunile sau dispozitivele iOS sau Android viitoare. Restabilirea informațiilor despre achiziție și aspectele conexe urmează funcțiile aplicației de asociere și restabilire a informațiilor despre achiziție, precum și sistemele și politicilor magazinului folosit pentru achiziție (App Store sau Google Play).</p>"
     },
     {
       "id": "section-09",
