@@ -26,71 +26,37 @@ const stage = $('.stage');
 const swing = $('.pendulum');
 const faces = ['buchi','hachi','grey','tora','kuro'];
 
-// Keep the portrait, pendulum and share URL in sync. The URL contains only a palette or RGB value.
-const portrait = $('.print');
 const choices = all('.picker button');
-const swatches = all('.colors button');
-const color = $('.colors input');
-const patterns = all('.patterns button');
 const presets = [
   ['#334360','#f7f2e9'], ['#df8a48','#f7f2e9'],
   ['#627384','#627384'], ['#222926','#222926']
 ];
-const query = new URLSearchParams(location.search).get('cat');
-const custom = /^([a-f0-9]{6})-([012])$/i.exec(query);
-let preset = /^[0-3]$/.test(query) ? Number(query) : -1;
-let mark = custom ? '#' + custom[1] : presets[Math.max(0, preset)][0];
-let pattern = custom ? Number(custom[2]) : 0;
 
 function select(items, active) {
   items.forEach((item,i) => item.setAttribute('aria-pressed', i === active));
 }
-function coatFor(id) {
-  const [mark,fur] = presets[id];
-  return {id,mark,fur,pattern:0};
-}
-function currentCoat() {
-  if (preset >= 0) return coatFor(preset);
-  const id = pattern === 0 ? presets.findIndex(([m,f]) => mark === m && f === '#f7f2e9') : -1;
-  return {id,mark,pattern,fur:'#f7f2e9'};
-}
-function applyCoat(el, {mark,fur,pattern}) {
+function showCat(id, [mark, fur] = presets[id], pattern = 0) {
   const [r,g,b] = mark.slice(1).match(/../g).map(hex => parseInt(hex, 16));
   const dark = pattern === 2 && .299*r + .587*g + .114*b < 110;
-  el.style.setProperty('--features', dark ? 'white' : 'black');
-  el.style.setProperty('--fur', fur);
-  el.style.setProperty('--mark', mark);
-  [1,4,2].forEach((id,i) => el.style.setProperty('--pattern' + id, i === pattern ? 'inline' : 'none'));
+  swing.style.setProperty('--features', dark ? 'white' : 'black');
+  swing.style.setProperty('--fur', fur);
+  swing.style.setProperty('--mark', mark);
+  [1,4,2].forEach((n,i) => swing.style.setProperty('--pattern' + n, i === pattern ? 'inline' : 'none'));
+  select(choices, id);
 }
-function paint() {
-  const coat = currentCoat();
-  for (const el of [portrait,swing]) applyCoat(el, coat);
-  select(choices, coat.id);
-  select(swatches, swatches.findIndex(b => b.style.getPropertyValue('--color') === mark));
-  select(patterns, pattern);
-  portrait.querySelector('text').textContent = mark.toUpperCase();
-  color.value = mark;
-  $('.share-url').hidden = true;
+choices.forEach((button,i) => button.onclick = () => showCat(i));
+
+// Older links may specify a coat and pattern instead of a preset.
+const query = new URLSearchParams(location.search).get('cat');
+const custom = /^([a-f0-9]{6})-([012])$/i.exec(query);
+if (custom) {
+  const mark = '#' + custom[1].toLowerCase();
+  const pattern = Number(custom[2]);
+  const id = presets.findIndex(([m,f]) => pattern === 0 && mark === m && f === '#f7f2e9');
+  showCat(id, [mark, '#f7f2e9'], pattern);
+} else {
+  showCat(/^[0-3]$/.test(query) ? Number(query) : 0);
 }
-choices.forEach((button,i) => button.onclick = () => {
-  preset = i;
-  mark = presets[i][0];
-  pattern = 0;
-  paint();
-});
-function changeCoat(value, style) {
-  preset = -1;
-  mark = value;
-  pattern = style;
-  paint();
-}
-swatches.forEach(button => button.onclick = () => {
-  changeCoat(button.style.getPropertyValue('--color'), pattern);
-});
-color.oninput = () => changeCoat(color.value, pattern);
-patterns.forEach((button,i) => button.onclick = () => {
-  changeCoat(mark, i);
-});
 
 // A half-swing takes two seconds in the app. Keep that rhythm after a drag:
 // infer the release phase from position and velocity, then ease the amplitude back.
@@ -197,66 +163,20 @@ function setupSwing() {
   reduced.addEventListener('change', schedule);
 }
 setupSwing();
-paint();
 
-const share = $('.share');
-const shareText = $('.share span');
-const original = shareText.textContent;
-let reset;
-share.onclick = async () => {
-  const url = new URL(location.pathname, location.origin);
-  url.searchParams.set('cat', preset >= 0 ? preset : mark.slice(1) + '-' + pattern);
-  try {
-    await navigator.clipboard.writeText(url.href);
-    shareText.textContent = share.dataset.copied;
-    clearTimeout(reset);
-    reset = setTimeout(() => shareText.textContent = original, 2100);
-  } catch {
-    const field = $('.share-url');
-    field.hidden = false;
-    field.value = url.href;
-    field.select();
+const previews = all('.house,.custom-cats');
+const visibility = new IntersectionObserver(entries => {
+  for (const {target, isIntersecting} of entries) {
+    if (isIntersecting && !reduced.matches) target.play().catch(() => {});
+    else target.pause();
   }
-};
-
-// Export only the selected coat and pattern. No account, upload or remote renderer.
-$('.save').onclick = async () => {
-  const link = document.createElement('a');
-  const svg = new XMLSerializer().serializeToString(portrait);
-  const source = URL.createObjectURL(new Blob([svg], {type:'image/svg+xml'}));
-  let imageUrl;
-  try {
-    const img = new Image();
-    img.src = source;
-    await img.decode();
-    const canvas = document.createElement('canvas');
-    canvas.width = 1080;
-    canvas.height = 1350;
-    canvas.getContext('2d').drawImage(img, 0, 0);
-    const png = await new Promise(resolve => canvas.toBlob(resolve));
-    if (png) imageUrl = URL.createObjectURL(png);
-  } catch {
-    // Browsers without canvas export can still save the vector original.
-  }
-  link.href = imageUrl || source;
-  link.download = 'SwingCat-' + mark.slice(1) + (imageUrl ? '.png' : '.svg');
-  link.click();
-  setTimeout(() => {
-    URL.revokeObjectURL(source);
-    if (imageUrl) URL.revokeObjectURL(imageUrl);
-  }, 30000);
-};
-
-const house = $('.house');
-const rooms = new IntersectionObserver(([entry]) => {
-  if (entry.isIntersecting && !reduced.matches) house.play().catch(() => {});
-  else house.pause();
 });
-rooms.observe(house);
-reduced.addEventListener('change', () => {
-  rooms.unobserve(house);
-  rooms.observe(house);
-});
+function observePreviews() {
+  visibility.disconnect();
+  previews.forEach(video => visibility.observe(video));
+}
+observePreviews();
+reduced.addEventListener('change', observePreviews);
 
 // The preview starts mid-session. Playing the demo restarts the original sit,
 // jump and catch sequence before continuing with the matching four-second loop.
