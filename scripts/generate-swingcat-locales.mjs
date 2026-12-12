@@ -1,27 +1,215 @@
-import { mkdir, writeFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
+// Run with node scripts/generate-swingcat-locales.mjs after editing the landing page or copy.
+import { readFile, writeFile } from 'node:fs/promises';
 
-const root = resolve(new URL('..', import.meta.url).pathname);
-const outRoot = resolve(root, 'public/swingcat');
-const locales = {
-  de: { name:'Deutsch', html:'de', title:'SwingCat — Ein ungewöhnlicher Fokus-Timer', description:'Ein Fokus-Timer, der Konzentration mit Katzen ein wenig unterhaltsamer macht.', nav:['Über SwingCat','Funktionen','FAQ'], hero:['Katzen, die schwingen.','Katzen, die fallen.','Katzen, die bleiben.'], sub:'Ein Fokus-Timer für das, was zählt.', about:'Was ist SwingCat?', aboutText:['Wenn du einen Timer startest, springt eine Katze zum Pendel.','Bleib konzentriert, kommt die Katze mit dir nach Hause. Hörst du zu früh auf, kann sie fallen – oder weglaufen.','Die Zeit, in der du dich konzentrierst, wird zu einem Leben mit Katzen. SwingCat macht Konzentration ein bisschen unterhaltsamer.'], features:'Drei Funktionen', featureTitles:['Verlier den Fokus – und die Katze kann entkommen','Konzentriere dich und heiße Katzen willkommen','Sieh, wie dein Fortschritt wächst'], featureTexts:['Beendest du eine Sitzung zu früh, kann eine Katze fallen oder weglaufen. Diese kleine Spannung gibt dir vielleicht einen weiteren Grund, dranzubleiben.','Beende deinen Timer und eine neue Katze zieht in dein Haus ein. Je mehr du dich konzentrierst, desto mehr Katzen leben bei dir.','Sieh dir Fokuszeit, Sitzungen und Streaks an und blicke auf die kleinen Schritte zurück, die du jeden Tag machst.'], pro:['Mehr Katzen,','mehr Fokus.'], proText:'SwingCat kann kostenlos gestartet werden. SwingCat Pro bietet einen größeren Raum, mehr Katzen, detaillierte Fokusaufzeichnungen, werbefreie Gegenstände und mehr.', faq:'FAQ', questions:['Ist SwingCat kostenlos?','Verschwinden Katzen, wenn ich den Fokus verliere?','Was ist SwingCat Pro?','Kann ich meine Fokus-Chronik ansehen?'], answers:['Ja. Du kannst SwingCat kostenlos nutzen. SwingCat Pro bietet einen größeren Raum und zusätzliche Funktionen.','Wenn du eine Sitzung zu früh beendest, kann eine Katze fallen oder weglaufen. Das gehört zum SwingCat-Erlebnis.','Ein Upgrade mit einem größeren Raum, zusätzlichen Katzen, detaillierten Fokusaufzeichnungen, werbefreien Gegenständen und mehr.','Ja. Unter Activity kannst du Fokuszeit, Sitzungen und Streaks ansehen.'], closing:'Fokussiere dich mit Katzen.', download:'Im App Store laden', privacy:'Datenschutzerklärung', terms:'Nutzungsbedingungen', contact:'Kontakt', focus:'Ein Fokus-Timer, der mehr Zeit für die wichtigen Dinge schafft.' },
-  fr: { name:'Français', html:'fr', title:'SwingCat — Un minuteur de concentration pas comme les autres', description:'Un minuteur de concentration qui rend l’attention un peu plus amusante grâce aux chats.', nav:['À propos de SwingCat','Fonctionnalités','FAQ'], hero:['Des chats qui se balancent.','Des chats qui tombent.','Des chats qui restent.'], sub:'Un minuteur pour ce qui compte.', about:'Qu’est-ce que SwingCat ?', aboutText:['Quand vous lancez un minuteur, un chat saute vers le pendule.','Restez concentré et le chat rentre chez vous. Arrêtez trop tôt et il peut tomber — ou s’enfuir.','Le temps passé à vous concentrer devient une vie avec des chats. SwingCat rend la concentration un peu plus amusante.'], features:'Trois fonctionnalités', featureTitles:['Perdez votre concentration, le chat peut s’échapper','Concentrez-vous pour accueillir des chats','Voyez vos progrès s’accumuler'], featureTexts:['Si vous terminez une session trop tôt, un chat peut tomber ou s’enfuir. Cette petite tension peut vous donner une raison de continuer.','Terminez votre minuteur et un nouveau chat rejoint votre maison. Plus vous vous concentrez, plus vous vivez avec de chats.','Consultez votre temps de concentration, vos sessions et vos séries pour voir les petits pas accomplis chaque jour.'], pro:['Plus de chats,','plus de concentration.'], proText:'SwingCat est gratuit pour commencer. SwingCat Pro offre une pièce plus grande, davantage de chats, des statistiques détaillées, des objets sans publicité et bien plus.', faq:'FAQ', questions:['SwingCat est-il gratuit ?','Les chats disparaissent-ils si je perds ma concentration ?','Qu’est-ce que SwingCat Pro ?','Puis-je consulter mon historique ?'], answers:['Oui. Vous pouvez commencer à utiliser SwingCat gratuitement. SwingCat Pro offre une pièce plus grande et des fonctionnalités supplémentaires.','Si vous arrêtez une session trop tôt, un chat peut tomber ou s’enfuir. Cela fait partie de l’expérience SwingCat.','Une version améliorée avec une pièce plus grande, des chats supplémentaires, des statistiques détaillées, des objets sans publicité et plus encore.','Oui. Activity vous permet de consulter votre temps de concentration, vos sessions et vos séries.'], closing:'Concentrez-vous avec les chats.', download:'Télécharger sur l’App Store', privacy:'Politique de confidentialité', terms:'Conditions d’utilisation', contact:'Contact', focus:'Un minuteur pour consacrer plus de temps à ce qui compte.' },
-  'pt-BR': { name:'Português (Brasil)', html:'pt-BR', title:'SwingCat — Um timer de foco diferente', description:'Um timer de foco que deixa a concentração um pouco mais divertida com gatos.', nav:['Sobre o SwingCat','Recursos','FAQ'], hero:['Gatos que balançam.','Gatos que caem.','Gatos que ficam.'], sub:'Um timer para o que importa.', about:'O que é o SwingCat?', aboutText:['Quando você inicia um timer, um gato salta para o pêndulo.','Mantenha o foco e o gato volta para casa com você. Pare antes da hora e ele pode cair — ou fugir.','O tempo que você passa focando se transforma em uma vida com gatos. O SwingCat deixa a concentração um pouco mais divertida.'], features:'Três recursos', featureTitles:['Perdeu o foco? O gato pode escapar','Foque para receber gatos em casa','Veja seu progresso crescer'], featureTexts:['Se você encerrar uma sessão antes da hora, um gato pode cair ou fugir. Essa pequena tensão pode dar mais um motivo para continuar.','Termine o timer e um novo gato entra para a sua casa. Quanto mais você foca, mais gatos vivem com você.','Revise seu tempo de foco, sessões e sequências para acompanhar os pequenos passos de cada dia.'], pro:['Mais gatos,','mais foco.'], proText:'O SwingCat é gratuito para começar. O SwingCat Pro oferece uma sala maior, mais gatos, registros detalhados de foco, itens sem anúncios e muito mais.', faq:'FAQ', questions:['O SwingCat é gratuito?','Os gatos desaparecem se eu perder o foco?','O que é o SwingCat Pro?','Posso consultar meu histórico de foco?'], answers:['Sim. Você pode começar a usar o SwingCat gratuitamente. O SwingCat Pro oferece uma sala maior e recursos extras.','Ao encerrar uma sessão antes da hora, um gato pode cair ou fugir. Isso faz parte da experiência do SwingCat.','É um upgrade com uma sala maior, gatos adicionais, registros detalhados de foco, itens sem anúncios e muito mais.','Sim. Em Activity, você pode consultar seu tempo de foco, sessões e sequências.'], closing:'Foque com gatos.', download:'Baixar na App Store', privacy:'Política de Privacidade', terms:'Termos de Uso', contact:'Contato', focus:'Um timer de foco para criar mais tempo para o que importa.' },
-  es: { name:'Español', html:'es', title:'SwingCat — Un temporizador de concentración diferente', description:'Un temporizador de concentración que hace que enfocarse sea un poco más divertido con gatos.', nav:['Sobre SwingCat','Funciones','FAQ'], hero:['Gatos que se balancean.','Gatos que caen.','Gatos que se quedan.'], sub:'Un temporizador para lo que importa.', about:'¿Qué es SwingCat?', aboutText:['Cuando inicias un temporizador, un gato salta hacia el péndulo.','Mantén la concentración y el gato vuelve a casa contigo. Si paras antes de tiempo, puede caer o escaparse.','El tiempo que pasas concentrándote se convierte en una vida con gatos. SwingCat hace que concentrarse sea un poco más divertido.'], features:'Tres funciones', featureTitles:['Pierde la concentración y el gato puede escapar','Concéntrate para dar la bienvenida a gatos','Mira cómo se acumula tu progreso'], featureTexts:['Si terminas una sesión antes de tiempo, un gato puede caer o escaparse. Esa pequeña tensión puede darte un motivo más para continuar.','Termina el temporizador y un nuevo gato se muda a tu casa. Cuanto más te concentras, más gatos viven contigo.','Revisa tu tiempo de concentración, sesiones y rachas para recordar los pequeños pasos de cada día.'], pro:['Más gatos,','más concentración.'], proText:'SwingCat es gratis para empezar. SwingCat Pro ofrece una habitación más grande, más gatos, registros detallados, objetos sin anuncios y mucho más.', faq:'FAQ', questions:['¿SwingCat es gratis?','¿Los gatos desaparecen si pierdo la concentración?','¿Qué es SwingCat Pro?','¿Puedo consultar mi historial de concentración?'], answers:['Sí. Puedes empezar a usar SwingCat gratis. SwingCat Pro ofrece una habitación más grande y funciones adicionales.','Si terminas una sesión antes de tiempo, un gato puede caer o escaparse. Es parte de la experiencia SwingCat.','Una mejora con una habitación más grande, gatos adicionales, registros detallados, objetos sin anuncios y mucho más.','Sí. En Activity puedes consultar tu tiempo de concentración, sesiones y rachas.'], closing:'Concéntrate con gatos.', download:'Descargar en la App Store', privacy:'Política de privacidad', terms:'Términos de uso', contact:'Contacto', focus:'Un temporizador para tener más tiempo para lo que importa.' },
-  ko: { name:'한국어', html:'ko', title:'SwingCat — 조금 특별한 집중 타이머', description:'고양이와 함께 집중을 조금 더 즐겁게 만들어 주는 타이머입니다.', nav:['SwingCat이란?','기능','FAQ'], hero:['흔들리는 고양이.','떨어지는 고양이.','함께하는 고양이.'], sub:'소중한 일에 집중하는 타이머.', about:'SwingCat이란?', aboutText:['타이머를 시작하면 고양이가 시계추를 향해 뛰어갑니다.','집중을 계속하면 고양이가 함께 집으로 돌아옵니다. 중간에 멈추면 떨어지거나 도망갈 수도 있어요.','집중한 시간은 고양이와 함께하는 일상이 됩니다. SwingCat은 집중을 조금 더 재미있게 만들어 줍니다.'], features:'세 가지 기능', featureTitles:['집중이 끊기면 고양이가 도망갈 수 있어요','집중해서 고양이를 맞이하세요','쌓여 가는 나의 기록을 확인하세요'], featureTexts:['세션을 중간에 끝내면 고양이가 떨어지거나 도망갈 수 있습니다. 작은 긴장감이 계속 집중할 이유를 하나 더 만들어 줍니다.','타이머를 끝내면 새로운 고양이가 집에 찾아옵니다. 더 많이 집중할수록 더 많은 고양이와 함께 살 수 있어요.','집중 시간, 세션, 연속 기록을 돌아보며 매일의 작은 발걸음을 확인할 수 있습니다.'], pro:['더 많은 고양이,','더 깊은 집중.'], proText:'SwingCat은 무료로 시작할 수 있습니다. SwingCat Pro에서는 더 넓은 방, 더 많은 고양이, 자세한 집중 기록, 광고 없는 아이템 등을 이용할 수 있습니다.', faq:'FAQ', questions:['SwingCat은 무료인가요?','집중하지 못하면 고양이가 사라지나요?','SwingCat Pro는 무엇인가요?','집중 기록을 확인할 수 있나요?'], answers:['네. SwingCat은 무료로 시작할 수 있습니다. SwingCat Pro에서는 더 넓은 방과 추가 기능을 이용할 수 있습니다.','세션을 중간에 끝내면 고양이가 떨어지거나 도망갈 수 있습니다. 이것도 SwingCat의 경험 중 하나입니다.','더 넓은 방, 추가 고양이, 자세한 집중 기록, 광고 없는 아이템 등을 이용할 수 있는 업그레이드입니다.','네. Activity에서 집중 시간, 세션, 연속 기록을 확인할 수 있습니다.'], closing:'고양이와 함께 집중하세요.', download:'App Store에서 다운로드', privacy:'개인정보 처리방침', terms:'이용 약관', contact:'문의', focus:'소중한 일에 더 많은 시간을 만드는 집중 타이머.' },
-  'zh-Hant-TW': { name:'繁體中文（台灣）', html:'zh-Hant-TW', title:'SwingCat — 不太一樣的專注計時器', description:'和貓咪一起，讓專注變得更有趣的計時器。', nav:['認識 SwingCat','功能','常見問題'], hero:['搖擺的貓。','掉落的貓。','留下的貓。'], sub:'為重要的事專注的計時器。', about:'SwingCat 是什麼？', aboutText:['開始計時後，一隻貓咪會跳向鐘擺。','持續專注，貓咪就會和你一起回家。提早結束的話，牠可能會掉下來——或是跑掉。','專注的時間，會變成和貓咪一起生活的日子。SwingCat 讓專注變得更有趣。'], features:'三大特色', featureTitles:['一分心，貓咪可能就會逃走','專注，迎接貓咪回家','看見一步步累積的成果'], featureTexts:['提早結束一次專注，貓咪可能會掉下來或跑掉。這一點小小的緊張感，或許能成為你繼續下去的理由。','完成計時後，新的貓咪會加入你的房間。越專注，就能和越多貓咪一起生活。','查看專注時間、次數和連續紀錄，回顧每天累積的小小進步。'], pro:['更多貓咪，','更多專注。'], proText:'SwingCat 可以免費開始使用。SwingCat Pro 提供更大的房間、更多貓咪、詳細的專注紀錄、無廣告道具等功能。', faq:'常見問題', questions:['SwingCat 免費嗎？','分心時貓咪會消失嗎？','SwingCat Pro 是什麼？','可以查看專注紀錄嗎？'], answers:['可以。你可以免費開始使用 SwingCat。SwingCat Pro 提供更大的房間和額外功能。','提早結束一次專注時，貓咪可能會掉下來或跑掉。這也是 SwingCat 體驗的一部分。','這是一項升級方案，可使用更大的房間、更多貓咪、詳細的專注紀錄、無廣告道具等功能。','可以。在 Activity 中可以查看專注時間、次數和連續紀錄。'], closing:'和貓咪一起專注。', download:'在 App Store 下載', privacy:'隱私權政策', terms:'使用條款', contact:'聯絡我們', focus:'為重要的事留出更多時間的專注計時器。' },
-  'zh-Hans': { name:'简体中文', html:'zh-Hans', title:'SwingCat — 不一样的专注计时器', description:'和猫咪一起，让专注变得更有趣的计时器。', nav:['认识 SwingCat','功能','常见问题'], hero:['摇摆的猫。','掉落的猫。','留下的猫。'], sub:'为重要的事专注的计时器。', about:'SwingCat 是什么？', aboutText:['开始计时后，一只猫咪会跳向钟摆。','保持专注，猫咪就会和你一起回家。提前结束的话，它可能会掉下来——或者跑掉。','专注的时间，会变成和猫咪一起生活的日子。SwingCat 让专注变得更有趣。'], features:'三大特色', featureTitles:['一分心，猫咪可能就会逃走','专注，迎接猫咪回家','看见一步步积累的成果'], featureTexts:['提前结束一次专注，猫咪可能会掉下来或跑掉。这一点小小的紧张感，也许能成为你继续下去的理由。','完成计时后，新的猫咪会加入你的房间。越专注，就能和越多猫咪一起生活。','查看专注时间、次数和连续记录，回顾每天积累的小小进步。'], pro:['更多猫咪，','更多专注。'], proText:'SwingCat 可以免费开始使用。SwingCat Pro 提供更大的房间、更多猫咪、详细的专注记录、无广告道具等功能。', faq:'常见问题', questions:['SwingCat 免费吗？','分心时猫咪会消失吗？','SwingCat Pro 是什么？','可以查看专注记录吗？'], answers:['可以。你可以免费开始使用 SwingCat。SwingCat Pro 提供更大的房间和额外功能。','提前结束一次专注时，猫咪可能会掉下来或跑掉。这也是 SwingCat 体验的一部分。','这是一项升级方案，可使用更大的房间、更多猫咪、详细的专注记录、无广告道具等功能。','可以。在 Activity 中可以查看专注时间、次数和连续记录。'], closing:'和猫咪一起专注。', download:'在 App Store 下载', privacy:'隐私政策', terms:'使用条款', contact:'联系我们', focus:'为重要的事留出更多时间的专注计时器。' },
-  it: { name:'Italiano', html:'it', title:'SwingCat — Un timer di concentrazione diverso dal solito', description:'Un timer che rende la concentrazione un po’ più divertente, insieme ai gatti.', nav:['Cos’è SwingCat','Funzioni','FAQ'], hero:['Gatti che oscillano.','Gatti che cadono.','Gatti che restano.'], sub:'Un timer per ciò che conta.', about:'Cos’è SwingCat?', aboutText:['Quando avvii un timer, un gatto salta verso il pendolo.','Rimani concentrato e il gatto torna a casa con te. Se interrompi troppo presto, potrebbe cadere o scappare.','Il tempo che passi concentrandoti diventa una vita insieme ai gatti. SwingCat rende la concentrazione un po’ più divertente.'], features:'Tre funzioni', featureTitles:['Perdi la concentrazione e il gatto può scappare','Concentrati per accogliere i gatti a casa','Guarda i tuoi progressi accumularsi'], featureTexts:['Se termini una sessione in anticipo, un gatto può cadere o scappare. Questa piccola tensione può darti un motivo in più per continuare.','Completa il timer e un nuovo gatto entrerà nella tua casa. Più ti concentri, più gatti vivranno con te.','Rivedi il tempo di concentrazione, le sessioni e le serie per ripercorrere i piccoli passi di ogni giorno.'], pro:['Più gatti,','più concentrazione.'], proText:'SwingCat è gratuito per iniziare. SwingCat Pro offre una stanza più grande, più gatti, registri dettagliati, oggetti senza pubblicità e altro ancora.', faq:'FAQ', questions:['SwingCat è gratuito?','I gatti scompaiono se perdo la concentrazione?','Cos’è SwingCat Pro?','Posso consultare la cronologia della concentrazione?'], answers:['Sì. Puoi iniziare a usare SwingCat gratuitamente. SwingCat Pro offre una stanza più grande e funzioni aggiuntive.','Quando termini una sessione in anticipo, un gatto può cadere o scappare. Fa parte dell’esperienza SwingCat.','È un upgrade con una stanza più grande, gatti aggiuntivi, registri dettagliati, oggetti senza pubblicità e altro ancora.','Sì. In Activity puoi consultare il tempo di concentrazione, le sessioni e le serie.'], closing:'Concentrati insieme ai gatti.', download:'Scarica sull’App Store', privacy:'Informativa sulla privacy', terms:'Termini di utilizzo', contact:'Contatti', focus:'Un timer per avere più tempo per le cose che contano.' }
+const out = new URL('../public/swingcat/', import.meta.url);
+const locales = JSON.parse(await readFile(new URL('./swingcat/locales.json', import.meta.url), 'utf8'));
+const word = (await readFile(new URL('assets/lp/word.svg', out), 'utf8')).trim();
+// Keep the original letter shapes intact. The share card uses the single line version.
+const letters = word.match(/<g>.*?<\/g>/g);
+const masthead = word.slice(0, word.indexOf('<g>')).replace('742 164', '448 274')
+  + letters.slice(0, 5).join('')
+  + '<g transform="translate(-451 146)">' + letters.slice(5).join('') + '</g></svg>';
+const scene = await readFile(new URL('./swingcat/stage.svg', import.meta.url), 'utf8');
+const sitter = (await readFile(new URL('assets/lp/sit.svg', out), 'utf8')).replace('<svg id="cat"', '<svg class="sit" x="306" y="285" width="468" height="825"');
+const tracks = ['Mellow Meow', 'Soft Pawprints', 'Sneaky Whiskers', 'Whisker Daydreams', 'Warm Analog Arpeggios'];
+const cats = ['buchi', 'chabuchi', 'grey', 'kuro'];
+const url = code => '/swingcat/' + (code === 'ja' ? '' : code + '/');
+const images = '/swingcat/assets/lp/';
+const paths = {
+  globe: '<circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>',
+  down: '<path d="M5 9l7 7 7-7"/>',
+  arrow: '<path d="M12 2v19m-7-7 7 7 7-7"/>',
+  play: '<path fill="currentColor" d="M7 4v16l13-8z"/>',
+  pause: '<path stroke-width="4" d="M8 5v14M16 5v14"/>',
+  link: '<path d="M9 15l6-6m-4-2 3-3a4.95 4.95 0 0 1 7 7l-3 3M6 10l-3 3a4.95 4.95 0 0 0 7 7l3-3"/>',
+  pen: '<path d="M4 20l1-5L17 3q1-1 3 1t1 3L9 19zM15 5l4 4M5 15l4 4"/>'
 };
+const icon = name => `<svg aria-hidden="true" class="icon ${name}" viewBox="0 0 24 24">${paths[name]}</svg>`;
+const player = icon('play') + icon('pause');
+const logo = '<a class="logo" href="#top"><img src="/swingcat/assets/swingcat_logo_texticonl.png" alt="SwingCat"></a>';
+// Keep the print self-contained so the same SVG can be saved as a full resolution PNG.
+const print = `<svg class="print" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" aria-hidden="true">
+  <rect width="1080" height="1350" fill="#f1f1f1"/>
+  ${word.replace('<svg ', '<svg x="90" y="82" width="900" height="199" ')}
+  <ellipse cx="540" cy="1080" rx="269" ry="24" fill="#171717" opacity=".07"/>
+  ${sitter}
+  <g font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#171717">
+    <circle cx="108" cy="1232" r="22" fill="var(--mark, #334360)"/>
+    <text x="150" y="1243" font-weight="700" letter-spacing="2">#334360</text>
+    <text x="993" y="1243" text-anchor="end">syncraft.dev/swingcat</text>
+  </g>
+</svg>`;
 
-const esc = (value) => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const localeLinks = Object.entries(locales).map(([code, item]) => `<option value="../${code}/index.html">${esc(item.name)}</option>`).join('');
-const linkOptions = `<option value="../index.html">日本語</option><option value="../en/index.html">English</option>${localeLinks}`;
-const template = (code, t) => `<!doctype html><html lang="${t.html}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="${esc(t.description)}"><meta name="robots" content="index, follow"><link rel="canonical" href="https://syncraft.dev/swingcat/${code}/"><link rel="alternate" hreflang="ja" href="https://syncraft.dev/swingcat/"><link rel="alternate" hreflang="en" href="https://syncraft.dev/swingcat/en/"><link rel="alternate" hreflang="${t.html}" href="https://syncraft.dev/swingcat/${code}/"><link rel="alternate" hreflang="x-default" href="https://syncraft.dev/swingcat/"><title>${esc(t.title)}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../localized.css"><script src="https://unpkg.com/@rive-app/canvas"></script></head><body><header><div class="container head"><a href="index.html"><img class="logo" src="../assets/swingcat_logo_texticonl.png" alt="SwingCat"></a><div class="tools"><nav id="site-nav"><a href="#about">${esc(t.nav[0])}</a><a href="#features">${esc(t.nav[1])}</a><a href="#faq">${esc(t.nav[2])}</a><select class="lang" aria-label="${esc(t.name)}" onchange="if(this.value)window.location.href=this.value">${linkOptions.replaceAll('../'+code+'/index.html', 'index.html')}</select><a class="cta" href="https://apps.apple.com/app/id6800948890">${esc(t.download)}</a></nav></div><button class="menu-button" id="menu-button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header><main><section class="hero"><div class="container hero-grid"><div class="hero-copy"><h1>${t.hero.map(esc).join('<br>')}</h1><p>${esc(t.sub)}</p><a class="cta" href="https://apps.apple.com/app/id6800948890">${esc(t.download)}</a></div><div class="scene" id="swingcat-demo"><div class="pendulum" id="demo-pendulum"><img src="../assets/swincat_furiko_lp.svg" alt=""></div><div class="cat" id="demo-cat"><canvas id="swingcat-rive" aria-label="SwingCat"></canvas></div></div></div></section><section id="about" class="section about"><div class="container about-inner"><h2>${esc(t.about)}</h2><div class="copy">${t.aboutText.map((p)=>`<p>${esc(p)}</p>`).join('')}</div></div></section><section id="features" class="section"><div class="container"><h2>${esc(t.features)}</h2><div class="features">${t.featureTitles.map((title,i)=>`<article class="feature"><div><p class="eyebrow">0${i+1}</p><h3>${esc(title)}</h3><p class="copy">${esc(t.featureTexts[i])}</p></div><div class="media${i>0?' screen':''}">${i===0?'<video autoplay muted loop playsinline><source src="../assets/fall_buchi.mp4" type="video/mp4"></video>':`<img src="../assets/${i===1?'house.png':'activity.png'}" alt="SwingCat" loading="lazy">`}</div></article>`).join('')}</div></div></section><section class="section pro"><div class="container pro-inner"><div><h2>${t.pro.map(esc).join('<br>')}</h2><p class="copy">${esc(t.proText)}</p><a class="cta" href="https://apps.apple.com/app/id6800948890">${esc(t.download)}</a></div><img class="pro-logo" src="../assets/swingcatpro_text.png" alt="SwingCat Pro" loading="lazy"></div></section><section id="faq" class="section"><div class="container"><h2>${esc(t.faq)}</h2><div class="faq">${t.questions.map((q,i)=>`<details><summary>${esc(q)}</summary><p>${esc(t.answers[i])}</p></details>`).join('')}</div></div></section><section class="closing"><div class="container"><h2>${esc(t.closing)}</h2><a class="cta" href="https://apps.apple.com/app/id6800948890">${esc(t.download)}</a></div></section></main><footer><div class="container"><div class="foot"><div><img class="foot-logo" src="../assets/swingcat_logo_texticonl.png" alt="SwingCat"><p>${esc(t.focus)}</p></div><div class="links"><a href="privacy/index.html">${esc(t.privacy)}</a><a href="terms/index.html">${esc(t.terms)}</a><a href="mailto:hello@syncraft.dev">${esc(t.contact)}</a><a href="https://syncraft.dev/" target="_blank" rel="noopener">Syncraft</a></div></div><div class="bottom">© <span id="year"></span> SwingCat. All rights reserved.</div></div></footer><script>document.querySelector('#year').textContent=new Date().getFullYear();const nav=document.querySelector('#site-nav');document.querySelector('#menu-button').addEventListener('click',()=>nav.classList.toggle('open'));(()=>{const d=document.querySelector('#swingcat-demo'),p=document.querySelector('#demo-pendulum');if(!d)return;let a=0;const tick=()=>{a+=.02;p.style.transform='translateX(-50%) rotate('+Math.sin(a)*.25+'rad)';requestAnimationFrame(tick)};tick();if(window.rive?.Rive){try{new window.rive.Rive({src:'../assets/swingcat1.1_lp用.riv',canvas:document.querySelector('#swingcat-rive'),autoplay:true})}catch(e){}}})();</script></body></html>`;
-
-for (const [code, translation] of Object.entries(locales)) {
-  const dir = resolve(outRoot, code);
-  await mkdir(dir, { recursive: true });
-  await writeFile(resolve(dir, 'index.html'), template(code, translation));
+function template(code, t) {
+  const badge = code === 'ja' ? 'ja' : 'en';
+  const stores = `<div class="stores">
+    <a href="https://apps.apple.com/app/id6800948890"><img src="${images}apple-${badge}.svg" alt="App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=dev.syncraft.swingcat"><img src="${images}play-${badge}.png" alt="Google Play"></a>
+  </div>`;
+  const trial = `<div class="trial-scene">
+          ${['focus','jump','fall','success'].map(name => `<video ${name === 'focus' ? 'loop' : 'hidden'} class="${name}" muted playsinline preload="none" poster="${images}${name}.webp" src="${images}${name}.mp4"></video>`).join('')}
+        </div>
+        <strong role="timer">25:00</strong>
+        <button class="trial pill" data-stop="${t.stop}" data-again="${t.again}">${t.try}</button>`;
+  const heading = text => code === 'ja' ? text.replace('、','、<wbr>') : text;
+  const features = [
+    [t.timer, t.timerTitle, t.aboutText, trial],
+    [t.houseLabel, t.houseTitle, t.house, `<video class="house" aria-label="${t.houseLabel}" muted loop playsinline preload="none" poster="${images}house.webp" src="${images}house.mp4"></video>`],
+    [t.activityLabel, t.activityTitle, t.activity, `<img loading="lazy" src="${images}activity.webp" alt="${t.activityLabel}">`]
+  ];
+  return `<!doctype html>
+<html lang="${code}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${t.title}</title>
+  <meta name="description" content="${t.description}">
+  <link rel="canonical" href="https://syncraft.dev${url(code)}">
+  ${[...Object.keys(locales),'x-default'].map(lang=>`<link rel="alternate" hreflang="${lang}" href="https://syncraft.dev${url(lang==='x-default'?'ja':lang)}">`).join('\n  ')}
+  <meta property="og:title" content="${t.title}">
+  <meta property="og:description" content="${t.description}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://syncraft.dev${url(code)}">
+  <meta property="og:image" content="https://syncraft.dev${images}social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="${images}buchi.svg">
+  <link rel="stylesheet" href="/swingcat/landing.css">
+  <script defer src="/swingcat/landing.js"></script>
+</head>
+<body id="top">
+<main>
+  <section class="hero">
+    <header>
+      ${logo}
+      <nav id="nav">
+        <a href="#about">${t.about}</a>
+        <a href="#music">SwingCat Radio</a>
+        <a href="#pro">SwingCat Pro</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <label class="lang">${icon('globe')}${t.short}${icon('down')}
+        <select aria-label="${t.name}">${Object.entries(locales).map(([lang,item])=>`<option value="${url(lang)}"${lang===code?' selected':''}>${item.name}</option>`).join('')}</select>
+      </label>
+      <a class="pill" href="#download">${t.download}${icon('arrow')}</a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    </header>
+    <div class="hero-copy">
+      <h1 aria-label="SwingCat">${masthead}<img src="${images}word.svg" alt=""></h1>
+      <div class="hero-info">
+        <h2>${t.intro}<span>${t.hook}</span></h2>
+        <p>${t.sub}</p>
+        ${stores}
+        <small>${t.guest}</small>
+      </div>
+    </div>
+    <div class="stage">
+      <button class="pendulum" aria-label="${t.swing}">${scene}</button>
+    </div>
+    <div class="console">
+      <a class="scroll" href="#about">SCROLL${icon('arrow')}</a>
+      <div class="picker">
+        ${cats.map((c,i)=>`<button data-cat="${i}" aria-label="${c}" aria-pressed="${!i}"><img src="${images}${c}.svg" alt=""></button>`).join('')}
+        <a href="#custom" aria-label="${t.custom} · SwingCat Pro">${icon('pen')}</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-label="${t.about}">
+    <div class="about-heading">
+      <h2>${heading(t.freeTitle)}</h2>
+      <p>${t.guest}</p>
+    </div>
+    <div id="features">
+${features.map(([label,title,body,media],i)=>`
+      <article>
+        <div class="feature-label">
+          <img src="${images}${['timer','house','activity'][i]}-icon.png" alt="">${label}
+        </div>
+        <div class="screen">${media}</div>
+        <h3>${title}</h3>
+        <p>${body}</p>
+      </article>`).join('')}
+    </div>
+  </section>
+  <section id="music" class="split">
+    <div class="copy">
+      <p class="label">SwingCat Radio <b>${t.free}</b></p>
+      <h2>${heading(t.musicTitle)}</h2><p>${t.musicBody}</p>
+      <div class="tracks">${tracks.map((name,i)=>`
+        <button data-src="${images}${name.replaceAll(' ','-')}.mp3" aria-pressed="false"><span>0${i+1}</span><b>${name}</b>${player}</button>`).join('')}
+      </div>
+      <small>${t.preview}</small><span class="error" role="status" hidden>${t.error}</span>
+    </div>
+    <div class="turntable">
+      <div class="record" aria-hidden="true">
+        <div class="vinyl"><img src="${images}buchi.svg" alt=""></div>
+        <img loading="lazy" src="${images}sleep.svg" alt="">
+      </div>
+      <div class="transport">
+        <button class="disc-toggle" aria-label="${t.play}" data-play="${t.play}" data-pause="${t.pause}">${player}</button>
+        <span class="elapsed">0:00</span>
+        <input type="range" min="0" max="30" step="0.1" value="0" aria-label="${t.preview}">
+        <span>0:30</span>
+      </div>
+    </div>
+    <audio preload="none"></audio>
+  </section>
+  <section id="pro" aria-labelledby="pro-title">
+    <h2 id="pro-title"><img src="/swingcat/assets/swingcatpro_text.png" alt="SwingCat Pro" width="2134" height="418" loading="lazy"></h2>
+    <div class="pro-features">
+      <article id="custom">
+        <div class="copy">
+          <p class="label">${t.custom}</p>
+          <h3>${heading(t.customTitle)}</h3><p>${t.customBody}</p>
+          <div class="colors" role="group" aria-label="${t.coat}">
+            ${['#334360','#df8a48','#746054','#9d968e','#393638','#eb9092'].map((color,i)=>`<button style="--color:${color}" aria-label="${t.coat} ${i+1}" aria-pressed="${!i}"></button>`).join('')}
+            <label>${icon('pen')}<input type="color" aria-label="${t.coat}" value="#334360"></label>
+          </div>
+          <div class="patterns options" role="group" aria-label="${t.pattern}">
+            ${[t.spots,t.stripes,t.siamese].map((name,i)=>`<button aria-pressed="${!i}">${name}</button>`).join('')}
+          </div>
+          <div class="souvenirs">
+            <button class="save pill">${icon('arrow')}${t.save}</button>
+            <button class="share" data-copied="${t.copied}">${icon('link')}<span role="status">${t.share}</span></button>
+          </div>
+          <input class="share-url" readonly hidden aria-label="URL">
+        </div>
+        <div class="portraits">
+          <a href="#top" aria-label="${t.swing}" class="portrait">${print}</a>
+        </div>
+      </article>
+      <article id="sync">
+        <img loading="lazy" src="${images}sync.webp" alt="">
+        <div class="copy">
+          <p class="label">${t.sync}</p>
+          <h3>${heading(t.syncTitle)}</h3>
+          <p>${t.syncBody}</p>
+          <small>${t.google}</small>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="faq">
+    <p class="label">FAQ</p><h2>${t.faq}</h2>
+    ${t.questions.map((question,i)=>`<details><summary>${question}</summary><p>${t.answers[i]}</p></details>`).join('\n    ')}
+  </section>
+  <section id="download">
+    <img src="${images}walk.svg" alt="" loading="lazy">
+    <h2>${t.closing}</h2>
+    ${stores}
+  </section>
+</main>
+<footer>
+  ${logo}
+  <a href="privacy/">${t.privacy}</a>
+  <a href="terms/">${t.terms}</a>
+  <a href="mailto:hello@syncraft.dev">${t.contact}</a>
+  <a href="https://syncraft.dev/">© Syncraft</a>
+</footer>
+</body>
+</html>
+`;
 }
-console.log(`Generated ${Object.keys(locales).length} SwingCat localized landing pages.`);
+
+for (const [code, t] of Object.entries(locales)) {
+  await writeFile(new URL((code === 'ja' ? '' : code + '/') + 'index.html', out), template(code, t));
+}

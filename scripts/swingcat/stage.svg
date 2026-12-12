@@ -1,0 +1,7 @@
+<svg class="scene" viewBox="-500 0 1000 1000" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <g class="rider" transform="rotate(-11)">
+    <path stroke="#000" stroke-width="13.4" d="M0 -1500V2"/>
+    <use href="/swingcat/assets/lp/swing.svg#cat" x="-171.7" y="0" width="344.53" height="980"/>
+    <rect class="grip" x="-112" y="290" width="224" height="690" rx="105" fill="transparent"/>
+  </g>
+</svg>
