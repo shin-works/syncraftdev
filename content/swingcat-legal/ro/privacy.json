@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Politica de confidențialitate",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Data intrării în vigoare: 28 august 2026 <br>\n     Ultima actualizare: 6 decembrie 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Data intrării în vigoare: 28 august 2026 <br>\n     Ultima actualizare: 22 decembrie 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informațiile pe care le colectăm și le stocăm",
-      "html": "<p>Aplicația nu solicită, în general, utilizatorilor să introducă direct un nume, o adresă, un număr de telefon sau o adresă de e-mail pentru a se înregistra.</p>\n      <p>În funcție de utilizarea Aplicației, următoarele informații pot fi stocate pe dispozitivul dvs.: setările temporizatorului; timpul de concentrare și istoricul temporizatorului; sarcinile introduse de dvs.; pisici, obiecte, titluri și alt conținut din aplicație, precum și utilizarea acestora; setările aplicației; informații opționale despre profil, cum ar fi numele; și starea funcțiilor plătite.</p>\n      <p>De asemenea, putem colecta sau prelucra informații prin intermediul serviciilor terțe pentru analiza utilizării, îmbunătățirea calității, diagnosticare și publicitate. Acestea pot include tipul dispozitivului, sistemul de operare, setările de limbă, versiunea aplicației, evenimentele de lansare și de utilizare a funcțiilor, datele privind blocarea și performanța, adresa IP și alte informații despre rețea, interacțiunile publicitare și identificatorii dispozitivului sau ai reclamei. Informațiile prelucrate efectiv pot varia în funcție de versiunea iOS sau Android, setările dispozitivului, opțiunile de confidențialitate, starea consimțământului și specificațiile serviciilor terțe.</p>"
+      "html": "<p>Aplicația nu solicită, în general, utilizatorilor să introducă direct un nume, o adresă, un număr de telefon sau o adresă de e-mail pentru a se înregistra.</p>\n      <p>În funcție de utilizarea Aplicației, următoarele informații pot fi stocate pe dispozitivul dvs.: setările temporizatorului; timpul de concentrare și istoricul temporizatorului; sarcinile introduse de dvs.; pisici, obiecte, titluri și alt conținut din aplicație, precum și utilizarea acestora; setările aplicației; informații opționale despre profil, cum ar fi numele; și starea funcțiilor plătite.</p>\n      <p>De asemenea, putem colecta sau prelucra informații prin intermediul serviciilor terțe pentru analiza utilizării, îmbunătățirea calității, diagnosticare și publicitate. Acestea pot include tipul dispozitivului, sistemul de operare, setările de limbă, versiunea aplicației, evenimentele de lansare și de utilizare a funcțiilor, datele privind blocarea și performanța, adresa IP și alte informații despre rețea, interacțiunile publicitare și identificatorii dispozitivului sau ai reclamei. Informațiile prelucrate efectiv pot varia în funcție de versiunea iOS sau Android, setările dispozitivului, opțiunile de confidențialitate, starea consimțământului și specificațiile serviciilor terțe.</p><p>Culorile pentru personalizarea pisicilor sunt preluate din fotografii pe dispozitiv. Imaginile nu sunt încărcate pe server.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Este posibil să folosim servicii furnizate de Google LLC, inclusiv Firebase Analytics pentru a înțelege utilizarea aplicației și a îmbunătăți funcțiile, precum și Firebase Crashlytics pentru a identifica blocările și a îmbunătăți stabilitatea. Aceste servicii pot colecta sau procesa informații despre utilizare, informații despre dispozitiv și sistem de operare, jurnale de blocări, starea aplicației și alte informații de diagnosticare.</p>\n      <p>Politica de confidențialitate Google și alți termeni aplicabili se aplică informațiilor gestionate de Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Politica de confidențialitate Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Confidențialitate și securitate Firebase</a></p>"
+      "html": "<p>Este posibil să folosim servicii furnizate de Google LLC, inclusiv Firebase Analytics pentru a înțelege utilizarea aplicației și a îmbunătăți funcțiile, precum și Firebase Crashlytics pentru a identifica blocările și a îmbunătăți stabilitatea. Aceste servicii pot colecta sau procesa informații despre utilizare, informații despre dispozitiv și sistem de operare, jurnale de blocări, starea aplicației și alte informații de diagnosticare.</p>\n      <p>Politica de confidențialitate Google și alți termeni aplicabili se aplică informațiilor gestionate de Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Politica de confidențialitate Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Confidențialitate și securitate Firebase</a></p><p><strong>Firebase Authentication</strong> — Un ID anonim de cont poate fi creat înainte de autentificare. Asocierea cu Apple sau Google poate furniza o adresă de e-mail.</p><p><strong>Cloud Firestore</strong> — Codurile și relațiile de invitație sunt salvate pe server. Transferul manual și sincronizarea Pro pot salva numele profilului, istoricul de concentrare, setările, pisicile, recompensele și listele Radio. Datele de transfer pot fi recuperate înainte de împlinirea a 48 de ore de la salvare. Din setări poți șterge datele contului sau ale vizitatorului de pe server, păstrând progresul local.</p><p>După restaurarea reușită, copia de transfer este ștearsă. Copiile expirate sunt șterse periodic chiar dacă nu mai deschizi aplicația.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Partajarea cu terți",
-      "html": "<p>Nu vindem informații despre utilizatori. Informațiile pot fi trimise către sau procesate de Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat și alte servicii, după cum este necesar pentru furnizarea Aplicației. De asemenea, putem divulga informații în cazul în care vă dați consimțământul, în cazul în care divulgarea este impusă de lege, în cazul în care este necesar pentru a proteja viața, corpul sau proprietatea sau în orice alt mod permis de lege.</p>"
+      "html": "<p>Nu vindem informații despre utilizatori. Informațiile pot fi trimise către sau procesate de Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat și alte servicii, după cum este necesar pentru furnizarea Aplicației. De asemenea, putem divulga informații în cazul în care vă dați consimțământul, în cazul în care divulgarea este impusă de lege, în cazul în care este necesar pentru a proteja viața, corpul sau proprietatea sau în orice alt mod permis de lege.</p><p>SwingCat Radio distribuie muzică și imagini prin Cloudflare. Dacă asociezi Apple Music, aplicația poate accesa biblioteca ta muzicală cu permisiunea ta pentru a reda melodii.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Opțiuni privind publicitatea și confidențialitatea",
-      "html": "<p>Modul în care sunt difuzate reclamele poate varia în funcție de regiune, setările dispozitivului, funcțiile de confidențialitate iOS sau Android, starea consimțământului și alte condiții. Acolo unde este necesar, este posibil să afișăm un ecran care solicită consimțământul sau o opțiune privind reclamele sau alte utilizări ale datelor. Puteți gestiona utilizarea identificatorilor publicitari și a altor informații în măsura în care acest lucru este disponibil prin setările de confidențialitate iOS sau Android.</p>"
+      "html": "<p>Opțiunile privind publicitatea depind de regiune și de setările dispozitivului.</p>"
     },
     {
       "id": "section-09",

@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Gizlilik Politikası",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Yürürlük tarihi: 28 Ağustos 2026 <br>\n     Son güncelleme: 6 Aralık 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Yürürlük tarihi: 28 Ağustos 2026 <br>\n     Son güncelleme: 22 Aralık 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Topladığımız ve sakladığımız bilgiler",
-      "html": "<p>Uygulama, kayıt olmak için kullanıcıların doğrudan ad, adres, telefon numarası veya e-posta adresi girmesini genellikle gerektirmez.</p>\n      <p>Uygulamanın kullanımına bağlı olarak, cihazınızda aşağıdaki bilgiler saklanabilir: zamanlayıcı ayarları; odaklanma süresi ve zamanlayıcı geçmişi; sizin girdiğiniz görevler; kediler, öğeler, unvanlar ve diğer uygulama içi içerikler ve bunların kullanımı; uygulama ayarları; ad gibi isteğe bağlı profil bilgileri; ve ücretli özelliklerin durumu.</p>\n      <p>Ayrıca, kullanım analizi, kalite iyileştirmeleri, teşhis ve reklamcılık amacıyla üçüncü taraf hizmetler aracılığıyla bilgi toplayabilir veya işleyebiliriz. Bu, cihaz türü, işletim sistemi, dil ayarları, uygulama sürümü, başlatma ve özellik kullanım olayları, çökme ve performans verileri, IP adresi ve diğer ağ bilgileri, reklam etkileşimleri ve cihaz veya reklam tanımlayıcılarını içerebilir. Gerçekte işlenen bilgiler, iOS veya Android sürümünüze, cihaz ayarlarınıza, gizlilik tercihlerinize, onay durumunuza ve üçüncü taraf hizmet özelliklerine göre değişiklik gösterebilir.</p>"
+      "html": "<p>Uygulama, kayıt olmak için kullanıcıların doğrudan ad, adres, telefon numarası veya e-posta adresi girmesini genellikle gerektirmez.</p>\n      <p>Uygulamanın kullanımına bağlı olarak, cihazınızda aşağıdaki bilgiler saklanabilir: zamanlayıcı ayarları; odaklanma süresi ve zamanlayıcı geçmişi; sizin girdiğiniz görevler; kediler, öğeler, unvanlar ve diğer uygulama içi içerikler ve bunların kullanımı; uygulama ayarları; ad gibi isteğe bağlı profil bilgileri; ve ücretli özelliklerin durumu.</p>\n      <p>Ayrıca, kullanım analizi, kalite iyileştirmeleri, teşhis ve reklamcılık amacıyla üçüncü taraf hizmetler aracılığıyla bilgi toplayabilir veya işleyebiliriz. Bu, cihaz türü, işletim sistemi, dil ayarları, uygulama sürümü, başlatma ve özellik kullanım olayları, çökme ve performans verileri, IP adresi ve diğer ağ bilgileri, reklam etkileşimleri ve cihaz veya reklam tanımlayıcılarını içerebilir. Gerçekte işlenen bilgiler, iOS veya Android sürümünüze, cihaz ayarlarınıza, gizlilik tercihlerinize, onay durumunuza ve üçüncü taraf hizmet özelliklerine göre değişiklik gösterebilir.</p><p>Kedileri özelleştirmek için renkler cihazdaki fotoğraflardan alınır. Görseller sunucuya yüklenmez.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Uygulama kullanımını anlamak ve özellikleri geliştirmek için Firebase Analytics ve çökmeleri tespit edip kararlılığı artırmak için Firebase Crashlytics dahil olmak üzere Google LLC tarafından sağlanan hizmetleri kullanabiliriz. Bu hizmetler kullanım bilgilerini, cihaz ve işletim sistemi bilgilerini, çökme günlüklerini, uygulama durumunu ve diğer teşhis bilgilerini toplayabilir veya işleyebilir.</p>\n      <p>Firebase tarafından işlenen bilgiler için Google'ın Gizlilik Politikası ve diğer geçerli şartlar geçerlidir. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Gizlilik Politikası </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Gizlilik ve Güvenlik</a></p>"
+      "html": "<p>Uygulama kullanımını anlamak ve özellikleri geliştirmek için Firebase Analytics ve çökmeleri tespit edip kararlılığı artırmak için Firebase Crashlytics dahil olmak üzere Google LLC tarafından sağlanan hizmetleri kullanabiliriz. Bu hizmetler kullanım bilgilerini, cihaz ve işletim sistemi bilgilerini, çökme günlüklerini, uygulama durumunu ve diğer teşhis bilgilerini toplayabilir veya işleyebilir.</p>\n      <p>Firebase tarafından işlenen bilgiler için Google'ın Gizlilik Politikası ve diğer geçerli şartlar geçerlidir. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Gizlilik Politikası </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Gizlilik ve Güvenlik</a></p><p><strong>Firebase Authentication</strong> — Oturum açılmadan önce anonim bir hesap kimliği oluşturulabilir. Apple veya Google hesabını bağlamak e-posta adresini paylaşabilir.</p><p><strong>Cloud Firestore</strong> — Davet kodları ve davet ilişkileri sunucuda saklanır. Elle aktarım ve Pro eşitleme profil adını, odaklanma geçmişini, ayarları, kedileri, ödülleri ve Radio listelerini kaydedebilir. Aktarım verileri kayıttan sonra 48 saat dolmadan geri yüklenebilir. Ayarlardan hesabın veya misafirin sunucu verilerini silerken cihazdaki ilerlemeyi koruyabilirsiniz.</p><p>Geri yükleme başarılı olduğunda aktarım kopyası silinir. Uygulamayı yeniden açmasanız bile süresi dolan kopyalar düzenli temizlik sırasında silinir.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Üçüncü taraflarla paylaşım",
-      "html": "<p>Kullanıcılar hakkındaki bilgileri satmıyoruz. Bilgiler, Uygulamayı sağlamak için gerekli olduğu durumlarda Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat ve diğer hizmetlere gönderilebilir veya bunlar tarafından işlenebilir. Ayrıca, sizin onayınızla, kanunen zorunlu olduğu durumlarda, can, beden veya mülkiyeti korumak için gerekli olduğu durumlarda veya kanunun izin verdiği diğer durumlarda bilgileri açıklayabiliriz.</p>"
+      "html": "<p>Kullanıcılar hakkındaki bilgileri satmıyoruz. Bilgiler, Uygulamayı sağlamak için gerekli olduğu durumlarda Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat ve diğer hizmetlere gönderilebilir veya bunlar tarafından işlenebilir. Ayrıca, sizin onayınızla, kanunen zorunlu olduğu durumlarda, can, beden veya mülkiyeti korumak için gerekli olduğu durumlarda veya kanunun izin verdiği diğer durumlarda bilgileri açıklayabiliriz.</p><p>SwingCat Radio müzik ve görselleri Cloudflare üzerinden sunar. Apple Music’i bağlarsanız uygulama müzik çalmak için izninizle arşivinize erişebilir.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Reklam ve gizlilik tercihleri",
-      "html": "<p>Reklamların sunulma şekli bölgeye, cihaz ayarlarına, iOS veya Android gizlilik özelliklerine, onay durumuna ve diğer koşullara bağlı olarak değişebilir. Gerektiğinde, reklamlar veya diğer veri kullanımlarıyla ilgili onay veya seçim yapmanızı isteyen bir ekran gösterebiliriz. Reklam tanımlayıcılarının ve diğer bilgilerin kullanımını, iOS veya Android gizlilik ayarları aracılığıyla mümkün olan ölçüde yönetebilirsiniz.</p>"
+      "html": "<p>Reklam seçenekleri bölgenize ve cihaz ayarlarınıza bağlıdır.</p>"
     },
     {
       "id": "section-09",

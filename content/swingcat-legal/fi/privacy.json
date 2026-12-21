@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Tietosuojakäytäntö",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Voimaantulopäivä: 28. elokuuta 2026 <br>\n     Viimeksi päivitetty: 6. joulukuuta 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Voimaantulopäivä: 28. elokuuta 2026 <br>\n     Viimeksi päivitetty: 22. joulukuuta 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Keräämämme ja tallentamamme tiedot",
-      "html": "<p>Sovellus ei yleensä vaadi käyttäjiä antamaan suoraan nimeä, osoitetta, puhelinnumeroa tai sähköpostiosoitetta rekisteröityäkseen.</p>\n      <p>Sovelluksen käytöstä riippuen laitteellesi voidaan tallentaa seuraavat tiedot: ajastinasetukset; keskittymisaika ja ajastinhistoria; itse syöttämäsi tehtävät; kissat, esineet, arvonimet ja muu sovelluksen sisäinen sisältö sekä niiden käyttö; sovellusasetukset; valinnaiset profiilitiedot, kuten nimi; ja maksullisten ominaisuuksien tila.</p>\n      <p>Voimme myös kerätä tai käsitellä tietoja kolmansien osapuolten palveluiden kautta käyttöanalyysiä, laadunparannusta, diagnostiikkaa ja mainontaa varten. Näitä voivat olla esimerkiksi laitetyyppi, käyttöjärjestelmä, kieliasetukset, sovellusversio, käynnistys- ja ominaisuuksien käyttötapahtumat, kaatumis- ja suorituskykytiedot, IP-osoite ja muut verkkotiedot, mainosvuorovaikutukset sekä laite- tai mainostunnisteet. Käsiteltävät tiedot voivat vaihdella iOS- tai Android-versiosi, laiteasetusten, tietosuoja-asetusten, suostumustilan ja kolmannen osapuolen palvelumääritysten mukaan.</p>"
+      "html": "<p>Sovellus ei yleensä vaadi käyttäjiä antamaan suoraan nimeä, osoitetta, puhelinnumeroa tai sähköpostiosoitetta rekisteröityäkseen.</p>\n      <p>Sovelluksen käytöstä riippuen laitteellesi voidaan tallentaa seuraavat tiedot: ajastinasetukset; keskittymisaika ja ajastinhistoria; itse syöttämäsi tehtävät; kissat, esineet, arvonimet ja muu sovelluksen sisäinen sisältö sekä niiden käyttö; sovellusasetukset; valinnaiset profiilitiedot, kuten nimi; ja maksullisten ominaisuuksien tila.</p>\n      <p>Voimme myös kerätä tai käsitellä tietoja kolmansien osapuolten palveluiden kautta käyttöanalyysiä, laadunparannusta, diagnostiikkaa ja mainontaa varten. Näitä voivat olla esimerkiksi laitetyyppi, käyttöjärjestelmä, kieliasetukset, sovellusversio, käynnistys- ja ominaisuuksien käyttötapahtumat, kaatumis- ja suorituskykytiedot, IP-osoite ja muut verkkotiedot, mainosvuorovaikutukset sekä laite- tai mainostunnisteet. Käsiteltävät tiedot voivat vaihdella iOS- tai Android-versiosi, laiteasetusten, tietosuoja-asetusten, suostumustilan ja kolmannen osapuolen palvelumääritysten mukaan.</p><p>Kissojen värit poimitaan kuvista laitteella. Kuvia ei lähetetä palvelimelle.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Saatamme käyttää Google LLC:n tarjoamia palveluita, kuten Firebase Analyticsia, sovelluksen käytön ymmärtämiseen ja ominaisuuksien parantamiseen sekä Firebase Crashlyticsia kaatumisten tunnistamiseen ja vakauden parantamiseen. Nämä palvelut voivat kerätä tai käsitellä käyttötietoja, laite- ja käyttöjärjestelmätietoja, kaatumislokeja, sovelluksen tilaa ja muita diagnostiikkatietoja.</p>\n      <p>Googlen tietosuojakäytäntö ja muut sovellettavat ehdot koskevat Firebasen käsittelemiä tietoja. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googlen tietosuojakäytäntö </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebasen tietosuoja ja tietoturva</a></p>"
+      "html": "<p>Saatamme käyttää Google LLC:n tarjoamia palveluita, kuten Firebase Analyticsia, sovelluksen käytön ymmärtämiseen ja ominaisuuksien parantamiseen sekä Firebase Crashlyticsia kaatumisten tunnistamiseen ja vakauden parantamiseen. Nämä palvelut voivat kerätä tai käsitellä käyttötietoja, laite- ja käyttöjärjestelmätietoja, kaatumislokeja, sovelluksen tilaa ja muita diagnostiikkatietoja.</p>\n      <p>Googlen tietosuojakäytäntö ja muut sovellettavat ehdot koskevat Firebasen käsittelemiä tietoja. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googlen tietosuojakäytäntö </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebasen tietosuoja ja tietoturva</a></p><p><strong>Firebase Authentication</strong> — Anonyymi tilitunniste voidaan luoda ennen kirjautumista. Apple- tai Google-tilin yhdistäminen voi välittää sähköpostiosoitteen.</p><p><strong>Cloud Firestore</strong> — Kutsukoodit ja kutsujan ja kutsutun väliset yhteydet tallennetaan palvelimelle. Manuaalinen siirto ja Pro-synkronointi voivat tallentaa profiilinimen, keskittymishistorian, asetukset, kissat, palkinnot ja Radio-listat. Siirtotiedot voi palauttaa, kun tallennuksesta on kulunut alle 48 tuntia. Asetuksissa voi poistaa tilin tai vieraan palvelintiedot paikallisen edistymisen säilyessä.</p><p>Onnistuneen palautuksen jälkeen siirtokopio poistetaan. Vanhentuneet kopiot poistetaan säännöllisesti, vaikka et enää avaisi sovellusta.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Jakaminen kolmansille osapuolille",
-      "html": "<p>Emme myy käyttäjien tietoja. Tietoja voidaan lähettää Firebaselle, Google AdMobille, Applelle (App Store), Googlelle (Google Play), RevenueCatille ja muille palveluille tai käsitellä niiden toimesta tarvittaessa sovelluksen tarjoamiseksi. Voimme myös luovuttaa tietoja, jos annat suostumuksesi, jos laki sitä edellyttää, jos se on tarpeen hengen, ruumiin tai omaisuuden suojelemiseksi tai jos laki muutoin sallii.</p>"
+      "html": "<p>Emme myy käyttäjien tietoja. Tietoja voidaan lähettää Firebaselle, Google AdMobille, Applelle (App Store), Googlelle (Google Play), RevenueCatille ja muille palveluille tai käsitellä niiden toimesta tarvittaessa sovelluksen tarjoamiseksi. Voimme myös luovuttaa tietoja, jos annat suostumuksesi, jos laki sitä edellyttää, jos se on tarpeen hengen, ruumiin tai omaisuuden suojelemiseksi tai jos laki muutoin sallii.</p><p>SwingCat Radio välittää musiikin ja kuvat Cloudflaren kautta. Jos yhdistät Apple Musicin, sovellus voi luvallasi käyttää musiikkikirjastoasi kappaleiden toistamiseen.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Mainonta- ja tietosuojavalinnat",
-      "html": "<p>Mainosten näyttämistapa voi vaihdella alueen, laiteasetusten, iOS:n ja Androidin tietosuoja-asetusten, suostumuksen tilan ja muiden ehtojen mukaan. Tarvittaessa voimme näyttää näytön, jossa pyydetään suostumusta tai valintaa mainoksiin tai muuhun datan käyttöön liittyen. Voit hallita mainostunnisteiden ja muiden tietojen käyttöä siinä määrin kuin se on mahdollista iOS:n tai Androidin tietosuoja-asetuksissa.</p>"
+      "html": "<p>Mainontaan liittyvät valinnat riippuvat alueestasi ja laitteesi asetuksista.</p>"
     },
     {
       "id": "section-09",

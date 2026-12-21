@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Pravila o privatnosti",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Datum stupanja na snagu: 28. kolovoza 2026. <br>\n     Zadnje ažuriranje: 6. prosinca 2026.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Datum stupanja na snagu: 28. kolovoza 2026. <br>\n     Zadnje ažuriranje: 22. prosinca 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Podaci koje prikupljamo i pohranjujemo",
-      "html": "<p>Aplikacija općenito ne zahtijeva od korisnika da izravno unesu ime, adresu, telefonski broj ili adresu e-pošte kako bi se registrirali.</p>\n      <p>Ovisno o korištenju Aplikacije, na vašem uređaju mogu se pohraniti sljedeći podaci: postavke timera; vrijeme fokusiranja i povijest timera; zadaci koje ste unijeli; mačke, predmeti, naslovi i ostali sadržaj u aplikaciji te njihova upotreba; Postavke aplikacije; neobavezni podaci o profilu, kao što je ime; i status plaćenih značajki.</p>\n      <p>Također možemo prikupljati ili obrađivati podatke putem usluga trećih strana za analizu korištenja, poboljšanja kvalitete, dijagnostiku i oglašavanje. To može uključivati vrstu uređaja, operativni sustav, postavke jezika, verziju aplikacije, događaje pokretanja i korištenja značajki, podatke o rušenju i performansama, IP adresu i druge mrežne podatke, interakcije s oglašavanjem i identifikatore uređaja ili oglašavanja. Podaci koji se stvarno obrađuju mogu se razlikovati ovisno o verziji vašeg iOS-a ili Androida, postavkama uređaja, odabirima privatnosti, statusu pristanka i specifikacijama usluga trećih strana.</p>"
+      "html": "<p>Aplikacija općenito ne zahtijeva od korisnika da izravno unesu ime, adresu, telefonski broj ili adresu e-pošte kako bi se registrirali.</p>\n      <p>Ovisno o korištenju Aplikacije, na vašem uređaju mogu se pohraniti sljedeći podaci: postavke timera; vrijeme fokusiranja i povijest timera; zadaci koje ste unijeli; mačke, predmeti, naslovi i ostali sadržaj u aplikaciji te njihova upotreba; Postavke aplikacije; neobavezni podaci o profilu, kao što je ime; i status plaćenih značajki.</p>\n      <p>Također možemo prikupljati ili obrađivati podatke putem usluga trećih strana za analizu korištenja, poboljšanja kvalitete, dijagnostiku i oglašavanje. To može uključivati vrstu uređaja, operativni sustav, postavke jezika, verziju aplikacije, događaje pokretanja i korištenja značajki, podatke o rušenju i performansama, IP adresu i druge mrežne podatke, interakcije s oglašavanjem i identifikatore uređaja ili oglašavanja. Podaci koji se stvarno obrađuju mogu se razlikovati ovisno o verziji vašeg iOS-a ili Androida, postavkama uređaja, odabirima privatnosti, statusu pristanka i specifikacijama usluga trećih strana.</p><p>Boje za prilagodbu mačaka uzimaju se s fotografija na uređaju. Slike se ne šalju na poslužitelj.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Možemo koristiti usluge koje pruža Google LLC, uključujući Firebase Analytics, kako bismo razumjeli korištenje aplikacije i poboljšali značajke, te Firebase Crashlytics za prepoznavanje rušenja i poboljšanje stabilnosti. Ove usluge mogu prikupljati ili obrađivati podatke o korištenju, podatke o uređaju i operativnom sustavu, zapisnike rušenja, stanje aplikacije i druge dijagnostičke podatke.</p>\n      <p>Na podatke koje obrađuje Firebase primjenjuju se Googleova Pravila o privatnosti i drugi primjenjivi uvjeti. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googleova Pravila o privatnosti </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privatnost i sigurnost Firebasea</a></p>"
+      "html": "<p>Možemo koristiti usluge koje pruža Google LLC, uključujući Firebase Analytics, kako bismo razumjeli korištenje aplikacije i poboljšali značajke, te Firebase Crashlytics za prepoznavanje rušenja i poboljšanje stabilnosti. Ove usluge mogu prikupljati ili obrađivati podatke o korištenju, podatke o uređaju i operativnom sustavu, zapisnike rušenja, stanje aplikacije i druge dijagnostičke podatke.</p>\n      <p>Na podatke koje obrađuje Firebase primjenjuju se Googleova Pravila o privatnosti i drugi primjenjivi uvjeti. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googleova Pravila o privatnosti </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privatnost i sigurnost Firebasea</a></p><p><strong>Firebase Authentication</strong> — Anonimni ID računa može nastati prije prijave. Pri povezivanju s računom Apple ili Google možemo primiti adresu e-pošte.</p><p><strong>Cloud Firestore</strong> — Kodovi pozivnica i veze između korisnika koji su se pozvali spremaju se na poslužitelju. Ručni prijenos i sinkronizacija Pro mogu spremiti naziv profila, povijest usredotočenosti, postavke, mačke, nagrade i popise Radio. Podatke za prijenos moguće je vratiti prije isteka 48 sati od spremanja. U postavkama možete izbrisati podatke računa ili gosta s poslužitelja i zadržati lokalni napredak.</p><p>Nakon uspješne obnove kopija za prijenos se briše. Redovito čišćenje uklanja istekle kopije čak i ako više ne otvorite aplikaciju.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Dijeljenje s trećim stranama",
-      "html": "<p>Ne prodajemo podatke o korisnicima. Podaci se mogu slati uslugama Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat i drugim uslugama ili ih te usluge mogu obrađivati prema potrebi za pružanje Aplikacije. Također možemo otkriti podatke ako pristanete, ako je otkrivanje zakonski obavezno, ako je to potrebno radi zaštite života, tijela ili imovine ili ako je to na drugi način dopušteno zakonom.</p>"
+      "html": "<p>Ne prodajemo podatke o korisnicima. Podaci se mogu slati uslugama Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat i drugim uslugama ili ih te usluge mogu obrađivati prema potrebi za pružanje Aplikacije. Također možemo otkriti podatke ako pristanete, ako je otkrivanje zakonski obavezno, ako je to potrebno radi zaštite života, tijela ili imovine ili ako je to na drugi način dopušteno zakonom.</p><p>SwingCat Radio isporučuje glazbu i slike putem usluge Cloudflare. Ako povežete Apple Music, aplikacija uz vaše dopuštenje može pristupiti glazbenoj biblioteci radi reprodukcije.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Mogućnosti oglašavanja i privatnosti",
-      "html": "<p>Način prikazivanja oglasa može se razlikovati ovisno o regiji, postavkama uređaja, značajkama privatnosti sustava iOS i Android, statusu pristanka i drugim uvjetima. Po potrebi možemo prikazati zaslon koji traži pristanak ili izbor u vezi s oglasima ili drugim načinima korištenja podataka. Možete upravljati korištenjem identifikatora oglašavanja i drugih informacija u mjeri u kojoj je to dostupno putem postavki privatnosti sustava iOS ili Android.</p>"
+      "html": "<p>Opcije oglašavanja ovise o regiji i postavkama uređaja.</p>"
     },
     {
       "id": "section-09",

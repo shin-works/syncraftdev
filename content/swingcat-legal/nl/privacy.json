@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Privacybeleid",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Ingangsdatum: 28 augustus 2026 <br>\n     Laatst bijgewerkt: 6 december 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Ingangsdatum: 28 augustus 2026 <br>\n     Laatst bijgewerkt: 22 december 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informatie die we verzamelen en opslaan",
-      "html": "<p>De app vereist over het algemeen niet dat gebruikers direct een naam, adres, telefoonnummer of e-mailadres invoeren om zich te registreren.</p>\n      <p>Afhankelijk van uw gebruik van de app kan de volgende informatie op uw apparaat worden opgeslagen: timerinstellingen; focustijd en timergeschiedenis; door u ingevoerde taken; katten, items, titels en andere in-app-content en het gebruik ervan; app-instellingen; optionele profielinformatie zoals een naam; en de status van betaalde functies.</p>\n      <p>We kunnen ook informatie verzamelen of verwerken via diensten van derden voor gebruiksanalyses, kwaliteitsverbeteringen, diagnostiek en reclame. Dit kan onder andere het apparaattype, het besturingssysteem, de taalinstellingen, de appversie, opstart- en gebruiksgebeurtenissen, crash- en prestatiegegevens, het IP-adres en andere netwerkinformatie, interacties met advertenties en apparaat- of advertentie-identificaties omvatten. De daadwerkelijk verwerkte informatie kan variëren afhankelijk van uw iOS- of Android-versie, apparaatinstellingen, privacyvoorkeuren, toestemmingsstatus en specificaties van de dienst van derden.</p>"
+      "html": "<p>De app vereist over het algemeen niet dat gebruikers direct een naam, adres, telefoonnummer of e-mailadres invoeren om zich te registreren.</p>\n      <p>Afhankelijk van uw gebruik van de app kan de volgende informatie op uw apparaat worden opgeslagen: timerinstellingen; focustijd en timergeschiedenis; door u ingevoerde taken; katten, items, titels en andere in-app-content en het gebruik ervan; app-instellingen; optionele profielinformatie zoals een naam; en de status van betaalde functies.</p>\n      <p>We kunnen ook informatie verzamelen of verwerken via diensten van derden voor gebruiksanalyses, kwaliteitsverbeteringen, diagnostiek en reclame. Dit kan onder andere het apparaattype, het besturingssysteem, de taalinstellingen, de appversie, opstart- en gebruiksgebeurtenissen, crash- en prestatiegegevens, het IP-adres en andere netwerkinformatie, interacties met advertenties en apparaat- of advertentie-identificaties omvatten. De daadwerkelijk verwerkte informatie kan variëren afhankelijk van uw iOS- of Android-versie, apparaatinstellingen, privacyvoorkeuren, toestemmingsstatus en specificaties van de dienst van derden.</p><p>Kleuren voor je kat worden op het apparaat uit foto’s gehaald. De afbeeldingen worden niet geüpload.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>We kunnen gebruikmaken van diensten van Google LLC, waaronder Firebase Analytics om inzicht te krijgen in het app-gebruik en functies te verbeteren, en Firebase Crashlytics om crashes te identificeren en de stabiliteit te verbeteren. Deze diensten kunnen gebruiksgegevens, apparaat- en besturingssysteeminformatie, crashlogboeken, app-status en andere diagnostische gegevens verzamelen of verwerken.</p>\n      <p>Het privacybeleid van Google en andere toepasselijke voorwaarden zijn van toepassing op informatie die door Firebase wordt verwerkt. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacybeleid </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Privacy en beveiliging</a></p>"
+      "html": "<p>We kunnen gebruikmaken van diensten van Google LLC, waaronder Firebase Analytics om inzicht te krijgen in het app-gebruik en functies te verbeteren, en Firebase Crashlytics om crashes te identificeren en de stabiliteit te verbeteren. Deze diensten kunnen gebruiksgegevens, apparaat- en besturingssysteeminformatie, crashlogboeken, app-status en andere diagnostische gegevens verzamelen of verwerken.</p>\n      <p>Het privacybeleid van Google en andere toepasselijke voorwaarden zijn van toepassing op informatie die door Firebase wordt verwerkt. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacybeleid </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Privacy en beveiliging</a></p><p><strong>Firebase Authentication</strong> — Al vóór het inloggen kan een anonieme account-ID worden aangemaakt. Bij koppeling met Apple of Google kan een e-mailadres worden doorgegeven.</p><p><strong>Cloud Firestore</strong> — Uitnodigingscodes en uitnodigingsrelaties worden online opgeslagen. Handmatige overdracht en Pro-synchronisatie kunnen profielnaam, focusgeschiedenis, instellingen, katten, beloningen en Radio-lijsten opslaan. Overdrachtsgegevens kunnen tot minder dan 48 uur na het opslaan worden hersteld. Via de instellingen kun je account- of gastgegevens verwijderen met behoud van je lokale voortgang.</p><p>Na geslaagd herstel wordt de overdrachtskopie verwijderd. Verlopen kopieën worden periodiek opgeruimd, ook als je de app niet meer opent.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Delen met derden",
-      "html": "<p>Wij verkopen geen informatie over gebruikers. Informatie kan worden verzonden naar of verwerkt door Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat en andere diensten, voor zover nodig om de app te kunnen leveren. We kunnen ook informatie openbaar maken wanneer u daar toestemming voor geeft, wanneer openbaarmaking wettelijk verplicht is, wanneer dit nodig is om leven, lichaam of eigendom te beschermen, of zoals anderszins wettelijk is toegestaan.</p>"
+      "html": "<p>Wij verkopen geen informatie over gebruikers. Informatie kan worden verzonden naar of verwerkt door Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat en andere diensten, voor zover nodig om de app te kunnen leveren. We kunnen ook informatie openbaar maken wanneer u daar toestemming voor geeft, wanneer openbaarmaking wettelijk verplicht is, wanneer dit nodig is om leven, lichaam of eigendom te beschermen, of zoals anderszins wettelijk is toegestaan.</p><p>SwingCat Radio levert muziek en afbeeldingen via Cloudflare. Als je Apple Music koppelt, kan de app met je toestemming je muziekbibliotheek openen om muziek af te spelen.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Keuzes met betrekking tot reclame en privacy.",
-      "html": "<p>De manier waarop advertenties worden weergegeven, kan variëren afhankelijk van de regio, apparaatinstellingen, privacyfuncties van iOS en Android, toestemmingsstatus en andere omstandigheden. Indien nodig kunnen we een scherm weergeven waarin om toestemming of een keuze met betrekking tot advertenties of ander gegevensgebruik wordt gevraagd. Voor zover iOS of Android dit toestaat, kunt u het gebruik van advertentie-ID's en andere informatie beheren via de privacyinstellingen van iOS of Android.</p>"
+      "html": "<p>De advertentieopties hangen af van je regio en apparaatinstellingen.</p>"
     },
     {
       "id": "section-09",

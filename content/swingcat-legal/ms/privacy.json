@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Dasar Privasi",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Tarikh kuat kuasa: 28 Ogos 2026 <br>\n     Kemas kini terakhir: 6 Disember 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Tarikh kuat kuasa: 28 Ogos 2026 <br>\n     Kemas kini terakhir: 22 Disember 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Maklumat yang kami kumpul dan simpan",
-      "html": "<p>Aplikasi ini secara amnya tidak memerlukan pengguna memasukkan nama, alamat, nombor telefon atau alamat e-mel secara langsung untuk mendaftar.</p>\n      <p>Bergantung pada penggunaan Aplikasi, maklumat berikut mungkin disimpan pada peranti anda: tetapan pemasa; masa fokus dan sejarah pemasa; tugasan yang dimasukkan oleh anda; kucing, item, gelaran dan kandungan lain dalam aplikasi serta penggunaannya; Tetapan Aplikasi; maklumat profil pilihan seperti nama; dan status ciri berbayar.</p>\n      <p>Kami juga mungkin mengumpul atau memproses maklumat melalui perkhidmatan pihak ketiga untuk analisis penggunaan, penambahbaikan kualiti, diagnostik dan pengiklanan. Ini mungkin termasuk jenis peranti, OS, tetapan bahasa, versi Apl, peristiwa pelancaran dan penggunaan ciri, data ranap dan prestasi, alamat IP dan maklumat rangkaian lain, interaksi pengiklanan dan pengecam peranti atau pengiklanan. Maklumat yang sebenarnya diproses boleh berbeza-beza dengan versi iOS atau Android anda, tetapan peranti, pilihan privasi, status persetujuan dan spesifikasi perkhidmatan pihak ketiga.</p>"
+      "html": "<p>Aplikasi ini secara amnya tidak memerlukan pengguna memasukkan nama, alamat, nombor telefon atau alamat e-mel secara langsung untuk mendaftar.</p>\n      <p>Bergantung pada penggunaan Aplikasi, maklumat berikut mungkin disimpan pada peranti anda: tetapan pemasa; masa fokus dan sejarah pemasa; tugasan yang dimasukkan oleh anda; kucing, item, gelaran dan kandungan lain dalam aplikasi serta penggunaannya; Tetapan Aplikasi; maklumat profil pilihan seperti nama; dan status ciri berbayar.</p>\n      <p>Kami juga mungkin mengumpul atau memproses maklumat melalui perkhidmatan pihak ketiga untuk analisis penggunaan, penambahbaikan kualiti, diagnostik dan pengiklanan. Ini mungkin termasuk jenis peranti, OS, tetapan bahasa, versi Apl, peristiwa pelancaran dan penggunaan ciri, data ranap dan prestasi, alamat IP dan maklumat rangkaian lain, interaksi pengiklanan dan pengecam peranti atau pengiklanan. Maklumat yang sebenarnya diproses boleh berbeza-beza dengan versi iOS atau Android anda, tetapan peranti, pilihan privasi, status persetujuan dan spesifikasi perkhidmatan pihak ketiga.</p><p>Warna untuk menyesuaikan kucing diambil daripada foto pada peranti. Imej tidak dimuat naik.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Kami mungkin menggunakan perkhidmatan yang disediakan oleh Google LLC, termasuk Firebase Analytics untuk memahami penggunaan Apl dan menambah baik ciri, dan Firebase Crashlytics untuk mengenal pasti ranap sistem dan meningkatkan kestabilan. Perkhidmatan ini mungkin mengumpul atau memproses maklumat penggunaan, maklumat peranti dan OS, log ranap sistem, keadaan Apl dan maklumat diagnostik lain.</p>\n      <p>Dasar Privasi Google dan terma lain yang berkenaan terpakai kepada maklumat yang dikendalikan oleh Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Dasar Privasi Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privasi dan Keselamatan Firebase</a></p>"
+      "html": "<p>Kami mungkin menggunakan perkhidmatan yang disediakan oleh Google LLC, termasuk Firebase Analytics untuk memahami penggunaan Apl dan menambah baik ciri, dan Firebase Crashlytics untuk mengenal pasti ranap sistem dan meningkatkan kestabilan. Perkhidmatan ini mungkin mengumpul atau memproses maklumat penggunaan, maklumat peranti dan OS, log ranap sistem, keadaan Apl dan maklumat diagnostik lain.</p>\n      <p>Dasar Privasi Google dan terma lain yang berkenaan terpakai kepada maklumat yang dikendalikan oleh Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Dasar Privasi Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privasi dan Keselamatan Firebase</a></p><p><strong>Firebase Authentication</strong> — ID akaun tanpa nama mungkin dicipta sebelum anda log masuk. Apabila akaun Apple atau Google dipautkan, kami mungkin menerima alamat e-mel.</p><p><strong>Cloud Firestore</strong> — Kod dan hubungan jemputan disimpan pada pelayan. Pemindahan manual dan penyegerakan Pro boleh menyimpan nama profil, sejarah fokus, tetapan, kucing, ganjaran dan senarai Radio. Data pemindahan boleh dipulihkan sebelum genap 48 jam selepas disimpan. Dalam tetapan, anda boleh memadamkan data akaun atau tetamu pada pelayan sambil mengekalkan kemajuan setempat.</p><p>Selepas pemulihan berjaya, salinan pemindahan dipadamkan. Pembersihan berkala memadamkan salinan yang telah luput walaupun anda tidak membuka aplikasi lagi.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Perkongsian dengan pihak ketiga",
-      "html": "<p>Kami tidak menjual maklumat tentang pengguna. Maklumat mungkin dihantar kepada atau diproses oleh Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat dan perkhidmatan lain yang diperlukan untuk menyediakan Aplikasi. Kami juga mungkin mendedahkan maklumat jika anda bersetuju, jika pendedahan dikehendaki oleh undang-undang, jika perlu untuk melindungi nyawa, badan atau harta benda, atau seperti yang dibenarkan oleh undang-undang.</p>"
+      "html": "<p>Kami tidak menjual maklumat tentang pengguna. Maklumat mungkin dihantar kepada atau diproses oleh Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat dan perkhidmatan lain yang diperlukan untuk menyediakan Aplikasi. Kami juga mungkin mendedahkan maklumat jika anda bersetuju, jika pendedahan dikehendaki oleh undang-undang, jika perlu untuk melindungi nyawa, badan atau harta benda, atau seperti yang dibenarkan oleh undang-undang.</p><p>SwingCat Radio menyediakan muzik dan imej melalui Cloudflare. Jika anda menyambungkan Apple Music, aplikasi boleh mengakses pustaka muzik dengan kebenaran anda untuk memainkan lagu.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Pilihan pengiklanan dan privasi",
-      "html": "<p>Cara iklan dihantar mungkin berbeza mengikut rantau, tetapan peranti, ciri privasi iOS atau Android, status persetujuan dan syarat-syarat lain. Jika perlu, kami mungkin memaparkan skrin yang meminta persetujuan atau pilihan mengenai iklan atau penggunaan data lain. Anda boleh mengurus penggunaan pengecam pengiklanan dan maklumat lain setakat yang tersedia melalui tetapan privasi iOS atau Android.</p>"
+      "html": "<p>Pilihan pengiklanan bergantung pada rantau dan tetapan peranti anda.</p>"
     },
     {
       "id": "section-09",

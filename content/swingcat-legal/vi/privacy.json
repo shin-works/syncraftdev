@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Chính sách bảo mật",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Ngày có hiệu lực: 28 tháng 8 năm 2026. <br>\n     Cập nhật lần cuối: 6 tháng 12 năm 2026.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Ngày có hiệu lực: 28 tháng 8 năm 2026. <br>\n     Cập nhật lần cuối: 22 tháng 12 năm 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Thông tin chúng tôi thu thập và lưu trữ",
-      "html": "<p>Ứng dụng này thường không yêu cầu người dùng nhập trực tiếp tên, địa chỉ, số điện thoại hoặc địa chỉ email để đăng ký.</p>\n      <p>Tùy thuộc vào cách sử dụng ứng dụng, các thông tin sau có thể được lưu trữ trên thiết bị của bạn: cài đặt hẹn giờ; thời gian tập trung và lịch sử hẹn giờ; các tác vụ bạn đã nhập; mèo, vật phẩm, danh hiệu và các nội dung khác trong ứng dụng cùng cách sử dụng chúng; cài đặt ứng dụng; thông tin hồ sơ tùy chọn như tên; và trạng thái của các tính năng trả phí.</p>\n      <p>Chúng tôi cũng có thể thu thập hoặc xử lý thông tin thông qua các dịch vụ của bên thứ ba để phân tích việc sử dụng, cải thiện chất lượng, chẩn đoán và quảng cáo. Điều này có thể bao gồm loại thiết bị, hệ điều hành, cài đặt ngôn ngữ, phiên bản ứng dụng, sự kiện khởi chạy và sử dụng tính năng, dữ liệu sự cố và hiệu suất, địa chỉ IP và thông tin mạng khác, tương tác quảng cáo và mã định danh thiết bị hoặc quảng cáo. Thông tin thực tế được xử lý có thể khác nhau tùy thuộc vào phiên bản iOS hoặc Android của bạn, cài đặt thiết bị, lựa chọn quyền riêng tư, trạng thái đồng ý và thông số kỹ thuật của dịch vụ bên thứ ba.</p>"
+      "html": "<p>Ứng dụng này thường không yêu cầu người dùng nhập trực tiếp tên, địa chỉ, số điện thoại hoặc địa chỉ email để đăng ký.</p>\n      <p>Tùy thuộc vào cách sử dụng ứng dụng, các thông tin sau có thể được lưu trữ trên thiết bị của bạn: cài đặt hẹn giờ; thời gian tập trung và lịch sử hẹn giờ; các tác vụ bạn đã nhập; mèo, vật phẩm, danh hiệu và các nội dung khác trong ứng dụng cùng cách sử dụng chúng; cài đặt ứng dụng; thông tin hồ sơ tùy chọn như tên; và trạng thái của các tính năng trả phí.</p>\n      <p>Chúng tôi cũng có thể thu thập hoặc xử lý thông tin thông qua các dịch vụ của bên thứ ba để phân tích việc sử dụng, cải thiện chất lượng, chẩn đoán và quảng cáo. Điều này có thể bao gồm loại thiết bị, hệ điều hành, cài đặt ngôn ngữ, phiên bản ứng dụng, sự kiện khởi chạy và sử dụng tính năng, dữ liệu sự cố và hiệu suất, địa chỉ IP và thông tin mạng khác, tương tác quảng cáo và mã định danh thiết bị hoặc quảng cáo. Thông tin thực tế được xử lý có thể khác nhau tùy thuộc vào phiên bản iOS hoặc Android của bạn, cài đặt thiết bị, lựa chọn quyền riêng tư, trạng thái đồng ý và thông số kỹ thuật của dịch vụ bên thứ ba.</p><p>Màu để tùy chỉnh mèo được lấy từ ảnh ngay trên thiết bị. Ảnh không được tải lên máy chủ.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Chúng tôi có thể sử dụng các dịch vụ do Google LLC cung cấp, bao gồm Firebase Analytics để hiểu rõ hơn về cách sử dụng ứng dụng và cải thiện các tính năng, cũng như Firebase Crashlytics để xác định các sự cố và cải thiện tính ổn định. Các dịch vụ này có thể thu thập hoặc xử lý thông tin sử dụng, thông tin thiết bị và hệ điều hành, nhật ký sự cố, trạng thái ứng dụng và các thông tin chẩn đoán khác.</p>\n      <p>Chính sách bảo mật của Google và các điều khoản áp dụng khác áp dụng cho thông tin được Firebase xử lý. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Chính sách bảo mật của Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Chính sách bảo mật và an ninh của Firebase</a></p>"
+      "html": "<p>Chúng tôi có thể sử dụng các dịch vụ do Google LLC cung cấp, bao gồm Firebase Analytics để hiểu rõ hơn về cách sử dụng ứng dụng và cải thiện các tính năng, cũng như Firebase Crashlytics để xác định các sự cố và cải thiện tính ổn định. Các dịch vụ này có thể thu thập hoặc xử lý thông tin sử dụng, thông tin thiết bị và hệ điều hành, nhật ký sự cố, trạng thái ứng dụng và các thông tin chẩn đoán khác.</p>\n      <p>Chính sách bảo mật của Google và các điều khoản áp dụng khác áp dụng cho thông tin được Firebase xử lý. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Chính sách bảo mật của Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Chính sách bảo mật và an ninh của Firebase</a></p><p><strong>Firebase Authentication</strong> — Mã tài khoản ẩn danh có thể được tạo trước khi đăng nhập. Khi liên kết Apple hoặc Google, chúng tôi có thể nhận địa chỉ email.</p><p><strong>Cloud Firestore</strong> — Mã mời và mối liên hệ giữa người mời và người được mời được lưu trên máy chủ. Chuyển dữ liệu thủ công và đồng bộ Pro có thể lưu tên hồ sơ, lịch sử tập trung, cài đặt, mèo, phần thưởng và danh sách Radio. Dữ liệu chuyển có thể được khôi phục trước khi đủ 48 giờ kể từ lúc lưu. Trong phần cài đặt, bạn có thể xóa dữ liệu tài khoản hoặc khách trên máy chủ mà vẫn giữ tiến trình trên thiết bị.</p><p>Sau khi khôi phục thành công, bản sao dùng để chuyển dữ liệu sẽ bị xóa. Quá trình dọn dẹp định kỳ sẽ xóa các bản sao hết hạn ngay cả khi bạn không mở lại ứng dụng.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Chia sẻ với bên thứ ba",
-      "html": "<p>Chúng tôi không bán thông tin về người dùng. Thông tin có thể được gửi đến hoặc xử lý bởi Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat và các dịch vụ khác khi cần thiết để cung cấp Ứng dụng. Chúng tôi cũng có thể tiết lộ thông tin khi bạn đồng ý, khi việc tiết lộ được yêu cầu bởi pháp luật, khi cần thiết để bảo vệ tính mạng, thân thể hoặc tài sản, hoặc theo các trường hợp khác được pháp luật cho phép.</p>"
+      "html": "<p>Chúng tôi không bán thông tin về người dùng. Thông tin có thể được gửi đến hoặc xử lý bởi Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat và các dịch vụ khác khi cần thiết để cung cấp Ứng dụng. Chúng tôi cũng có thể tiết lộ thông tin khi bạn đồng ý, khi việc tiết lộ được yêu cầu bởi pháp luật, khi cần thiết để bảo vệ tính mạng, thân thể hoặc tài sản, hoặc theo các trường hợp khác được pháp luật cho phép.</p><p>SwingCat Radio cung cấp nhạc và hình ảnh qua Cloudflare. Nếu bạn kết nối Apple Music, ứng dụng có thể truy cập thư viện nhạc khi được bạn cho phép để phát bài hát.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Lựa chọn về quảng cáo và quyền riêng tư",
-      "html": "<p>Cách thức hiển thị quảng cáo có thể khác nhau tùy theo khu vực, cài đặt thiết bị, tính năng bảo mật của iOS hoặc Android, trạng thái đồng ý và các điều kiện khác. Khi cần thiết, chúng tôi có thể hiển thị màn hình yêu cầu sự đồng ý hoặc lựa chọn liên quan đến quảng cáo hoặc các cách sử dụng dữ liệu khác. Bạn có thể quản lý việc sử dụng mã định danh quảng cáo và các thông tin khác trong phạm vi cho phép thông qua cài đặt quyền riêng tư của iOS hoặc Android.</p>"
+      "html": "<p>Các lựa chọn về quảng cáo tùy thuộc vào khu vực và cài đặt thiết bị của bạn.</p>"
     },
     {
       "id": "section-09",

@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Política de Privacidade",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 6 de dezembro de 2026.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 22 de dezembro de 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informações que coletamos e armazenamos",
-      "html": "<p>O aplicativo geralmente não exige que os usuários insiram diretamente nome, endereço, número de telefone ou endereço de e-mail para se cadastrarem.</p>\n      <p>Dependendo do uso do aplicativo, as seguintes informações podem ser armazenadas no seu dispositivo: configurações do cronômetro; tempo de foco e histórico do cronômetro; tarefas inseridas por você; gatos, itens, títulos e outros conteúdos do aplicativo e seu uso; configurações do aplicativo; informações opcionais do perfil, como nome; e o status dos recursos pagos.</p>\n      <p>Também podemos coletar ou processar informações por meio de serviços de terceiros para análise de uso, melhorias de qualidade, diagnósticos e publicidade. Isso pode incluir tipo de dispositivo, sistema operacional, configurações de idioma, versão do aplicativo, eventos de inicialização e uso de recursos, dados de falhas e desempenho, endereço IP e outras informações de rede, interações com anúncios e identificadores de dispositivo ou de publicidade. As informações efetivamente processadas podem variar de acordo com a sua versão do iOS ou Android, configurações do dispositivo, opções de privacidade, status de consentimento e especificações do serviço de terceiros.</p>"
+      "html": "<p>O aplicativo geralmente não exige que os usuários insiram diretamente nome, endereço, número de telefone ou endereço de e-mail para se cadastrarem.</p>\n      <p>Dependendo do uso do aplicativo, as seguintes informações podem ser armazenadas no seu dispositivo: configurações do cronômetro; tempo de foco e histórico do cronômetro; tarefas inseridas por você; gatos, itens, títulos e outros conteúdos do aplicativo e seu uso; configurações do aplicativo; informações opcionais do perfil, como nome; e o status dos recursos pagos.</p>\n      <p>Também podemos coletar ou processar informações por meio de serviços de terceiros para análise de uso, melhorias de qualidade, diagnósticos e publicidade. Isso pode incluir tipo de dispositivo, sistema operacional, configurações de idioma, versão do aplicativo, eventos de inicialização e uso de recursos, dados de falhas e desempenho, endereço IP e outras informações de rede, interações com anúncios e identificadores de dispositivo ou de publicidade. As informações efetivamente processadas podem variar de acordo com a sua versão do iOS ou Android, configurações do dispositivo, opções de privacidade, status de consentimento e especificações do serviço de terceiros.</p><p>As cores para personalizar os gatos são extraídas das fotos no dispositivo, sem envio das imagens.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Podemos usar serviços fornecidos pelo Google LLC, incluindo o Firebase Analytics para entender o uso do aplicativo e aprimorar seus recursos, e o Firebase Crashlytics para identificar falhas e melhorar a estabilidade. Esses serviços podem coletar ou processar informações de uso, informações sobre o dispositivo e o sistema operacional, registros de falhas, estado do aplicativo e outras informações de diagnóstico.</p>\n      <p>A Política de Privacidade do Google e outros termos aplicáveis se aplicam às informações tratadas pelo Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de Privacidade do Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privacidade e Segurança do Firebase</a></p>"
+      "html": "<p>Podemos usar serviços fornecidos pelo Google LLC, incluindo o Firebase Analytics para entender o uso do aplicativo e aprimorar seus recursos, e o Firebase Crashlytics para identificar falhas e melhorar a estabilidade. Esses serviços podem coletar ou processar informações de uso, informações sobre o dispositivo e o sistema operacional, registros de falhas, estado do aplicativo e outras informações de diagnóstico.</p>\n      <p>A Política de Privacidade do Google e outros termos aplicáveis se aplicam às informações tratadas pelo Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de Privacidade do Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privacidade e Segurança do Firebase</a></p><p><strong>Firebase Authentication</strong> — Um ID de conta anônima pode ser criado antes do login. A vinculação à Apple ou ao Google pode fornecer um endereço de e-mail.</p><p><strong>Cloud Firestore</strong> — Os códigos e vínculos de indicação são salvos online. A transferência manual e a sincronização Pro podem salvar nome do perfil, histórico de foco, configurações, gatos, recompensas e listas do Radio. Os dados de transferência podem ser recuperados por menos de 48 horas após o salvamento. Nas configurações, você pode excluir os dados da conta ou do visitante sem perder o progresso local.</p><p>Após a restauração bem-sucedida, a cópia de transferência é excluída. Uma limpeza periódica exclui as cópias expiradas mesmo que você não abra o aplicativo novamente.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Compartilhamento com terceiros",
-      "html": "<p>Não vendemos informações sobre os usuários. As informações podem ser enviadas ao Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat e outros serviços, ou ser processadas por esses serviços, conforme necessário para fornecer o aplicativo. Também podemos divulgar informações quando você consentir, quando a divulgação for exigida por lei, quando necessário para proteger a vida, a integridade física ou a propriedade, ou conforme permitido por lei.</p>"
+      "html": "<p>Não vendemos informações sobre os usuários. As informações podem ser enviadas ao Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat e outros serviços, ou ser processadas por esses serviços, conforme necessário para fornecer o aplicativo. Também podemos divulgar informações quando você consentir, quando a divulgação for exigida por lei, quando necessário para proteger a vida, a integridade física ou a propriedade, ou conforme permitido por lei.</p><p>O SwingCat Radio distribui músicas e imagens pela Cloudflare. Se você conectar o Apple Music, o app poderá acessar sua biblioteca com sua permissão para reproduzir músicas.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Opções de publicidade e privacidade",
-      "html": "<p>A forma como os anúncios são exibidos pode variar de acordo com a região, as configurações do dispositivo, os recursos de privacidade do iOS e do Android, o status do consentimento e outras condições. Quando necessário, podemos exibir uma tela solicitando consentimento ou uma escolha em relação aos anúncios ou outros usos de dados. Você pode gerenciar o uso de identificadores de publicidade e outras informações, na medida em que isso seja possível, por meio das configurações de privacidade do iOS ou Android.</p>"
+      "html": "<p>As opções de publicidade dependem da região e das configurações do dispositivo.</p>"
     },
     {
       "id": "section-09",

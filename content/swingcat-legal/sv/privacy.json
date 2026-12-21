@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Integritetspolicy",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Ikraftträdandedatum: 28 augusti 2026 <br>\n     Senast uppdaterad: 6 december 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Ikraftträdandedatum: 28 augusti 2026 <br>\n     Senast uppdaterad: 22 december 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Information som vi samlar in och lagrar",
-      "html": "<p>Appen kräver generellt sett inte att användare direkt anger namn, adress, telefonnummer eller e-postadress för att registrera sig.</p>\n      <p>Beroende på hur appen används kan följande information lagras på din enhet: timerinställningar; fokustid och timerhistorik; uppgifter som du har angett; katter, föremål, titlar och annat innehåll i appen och deras användning; appinställningar; valfri profilinformation såsom ett namn; och status för betalda funktioner.</p>\n      <p>Vi kan också komma att samla in eller behandla information via tredjepartstjänster för användningsanalys, kvalitetsförbättringar, diagnostik och annonsering. Detta kan inkludera enhetstyp, operativsystem, språkinställningar, appversion, start- och funktionsanvändningshändelser, krasch- och prestandadata, IP-adress och annan nätverksinformation, annonsinteraktioner och enhets- eller annonsidentifierare. Den information som faktiskt behandlas kan variera beroende på din iOS- eller Android-version, enhetsinställningar, sekretessval, samtyckesstatus och specifikationer för tredjepartstjänster.</p>"
+      "html": "<p>Appen kräver generellt sett inte att användare direkt anger namn, adress, telefonnummer eller e-postadress för att registrera sig.</p>\n      <p>Beroende på hur appen används kan följande information lagras på din enhet: timerinställningar; fokustid och timerhistorik; uppgifter som du har angett; katter, föremål, titlar och annat innehåll i appen och deras användning; appinställningar; valfri profilinformation såsom ett namn; och status för betalda funktioner.</p>\n      <p>Vi kan också komma att samla in eller behandla information via tredjepartstjänster för användningsanalys, kvalitetsförbättringar, diagnostik och annonsering. Detta kan inkludera enhetstyp, operativsystem, språkinställningar, appversion, start- och funktionsanvändningshändelser, krasch- och prestandadata, IP-adress och annan nätverksinformation, annonsinteraktioner och enhets- eller annonsidentifierare. Den information som faktiskt behandlas kan variera beroende på din iOS- eller Android-version, enhetsinställningar, sekretessval, samtyckesstatus och specifikationer för tredjepartstjänster.</p><p>Färger för att anpassa katter hämtas från foton på enheten. Bilderna laddas inte upp.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Vi kan komma att använda tjänster som tillhandahålls av Google LLC, inklusive Firebase Analytics för att förstå appanvändning och förbättra funktioner, och Firebase Crashlytics för att identifiera krascher och förbättra stabiliteten. Dessa tjänster kan samla in eller bearbeta användningsinformation, enhets- och operativsysteminformation, kraschloggar, appens status och annan diagnostisk information.</p>\n      <p>Googles integritetspolicy och andra tillämpliga villkor gäller för information som hanteras av Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googles integritetspolicy </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase integritet och säkerhet</a></p>"
+      "html": "<p>Vi kan komma att använda tjänster som tillhandahålls av Google LLC, inklusive Firebase Analytics för att förstå appanvändning och förbättra funktioner, och Firebase Crashlytics för att identifiera krascher och förbättra stabiliteten. Dessa tjänster kan samla in eller bearbeta användningsinformation, enhets- och operativsysteminformation, kraschloggar, appens status och annan diagnostisk information.</p>\n      <p>Googles integritetspolicy och andra tillämpliga villkor gäller för information som hanteras av Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Googles integritetspolicy </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase integritet och säkerhet</a></p><p><strong>Firebase Authentication</strong> — Ett anonymt konto-ID kan skapas före inloggning. När du kopplar Apple eller Google kan vi få en e-postadress.</p><p><strong>Cloud Firestore</strong> — Inbjudningskoder och uppgifter om vem som bjudit in vem sparas online. Manuell överföring och Pro-synkronisering kan spara profilnamn, fokushistorik, inställningar, katter, belöningar och Radio-listor. Överföringsdata kan återställas i mindre än 48 timmar efter att de sparats. I inställningarna kan du radera konto- eller gästdata och behålla dina lokala framsteg.</p><p>Efter lyckad återställning raderas överföringskopian. Utgångna kopior tas bort regelbundet även om du inte öppnar appen igen.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Delning med tredje part",
-      "html": "<p>Vi säljer inte information om användare. Information kan skickas till eller behandlas av Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat och andra tjänster efter behov för att tillhandahålla appen. Vi kan också lämna ut information där du samtycker, där utlämnande krävs enligt lag, där det är nödvändigt för att skydda liv, kropp eller egendom, eller enligt vad som annars är tillåtet enligt lag.</p>"
+      "html": "<p>Vi säljer inte information om användare. Information kan skickas till eller behandlas av Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat och andra tjänster efter behov för att tillhandahålla appen. Vi kan också lämna ut information där du samtycker, där utlämnande krävs enligt lag, där det är nödvändigt för att skydda liv, kropp eller egendom, eller enligt vad som annars är tillåtet enligt lag.</p><p>SwingCat Radio levererar musik och bilder via Cloudflare. Om du ansluter Apple Music kan appen med ditt tillstånd komma åt ditt musikbibliotek för uppspelning.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Reklam och sekretessval",
-      "html": "<p>Hur annonser visas kan variera beroende på region, enhetsinställningar, sekretessfunktioner i iOS och Android, samtyckesstatus och andra villkor. Vid behov kan vi visa en skärm som ber om samtycke eller ett val gällande annonser eller annan dataanvändning. Du kan hantera användningen av annonsidentifierare och annan information i den utsträckning det är möjligt via sekretessinställningarna i iOS eller Android.</p>"
+      "html": "<p>Annonsalternativen beror på din region och enhetens inställningar.</p>"
     },
     {
       "id": "section-09",

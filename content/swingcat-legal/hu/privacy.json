@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Adatvédelmi irányelvek",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Hatálybalépés dátuma: 2026. augusztus 28. <br>\n     Utolsó frissítés: 2026. december 6.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Hatálybalépés dátuma: 2026. augusztus 28. <br>\n     Utolsó frissítés: 2026. december 22.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Az általunk gyűjtött és tárolt információk",
-      "html": "<p>Az alkalmazás általában nem igényli a felhasználóktól, hogy közvetlenül megadják a nevüket, címüket, telefonszámukat vagy e-mail címüket a regisztrációhoz.</p>\n      <p>Az Alkalmazás használatától függően a következő információk tárolódhatnak az eszközén: időzítő beállításai; fókuszidő és időzítő előzmények; az Ön által megadott feladatok; macskák, tárgyak, címek és egyéb alkalmazáson belüli tartalmak, valamint azok használata; Alkalmazásbeállítások; opcionális profilinformációk, például név; és a fizetős funkciók állapota.</p>\n      <p>Harmadik féltől származó szolgáltatásokon keresztül is gyűjthetünk vagy dolgozhatunk fel információkat használatelemzés, minőségfejlesztés, diagnosztika és hirdetések céljából. Ez magában foglalhatja az eszköztípust, az operációs rendszert, a nyelvi beállításokat, az alkalmazás verzióját, az indítási és funkcióhasználati eseményeket, a hiba- és teljesítményadatokat, az IP-címet és egyéb hálózati információkat, a hirdetési interakciókat, valamint az eszköz- vagy hirdetési azonosítókat. A ténylegesen feldolgozott információk az iOS vagy Android verziójától, az eszközbeállításoktól, az adatvédelmi beállításoktól, a hozzájárulási állapottól és a harmadik féltől származó szolgáltatásspecifikációktól függően változhatnak.</p>"
+      "html": "<p>Az alkalmazás általában nem igényli a felhasználóktól, hogy közvetlenül megadják a nevüket, címüket, telefonszámukat vagy e-mail címüket a regisztrációhoz.</p>\n      <p>Az Alkalmazás használatától függően a következő információk tárolódhatnak az eszközén: időzítő beállításai; fókuszidő és időzítő előzmények; az Ön által megadott feladatok; macskák, tárgyak, címek és egyéb alkalmazáson belüli tartalmak, valamint azok használata; Alkalmazásbeállítások; opcionális profilinformációk, például név; és a fizetős funkciók állapota.</p>\n      <p>Harmadik féltől származó szolgáltatásokon keresztül is gyűjthetünk vagy dolgozhatunk fel információkat használatelemzés, minőségfejlesztés, diagnosztika és hirdetések céljából. Ez magában foglalhatja az eszköztípust, az operációs rendszert, a nyelvi beállításokat, az alkalmazás verzióját, az indítási és funkcióhasználati eseményeket, a hiba- és teljesítményadatokat, az IP-címet és egyéb hálózati információkat, a hirdetési interakciókat, valamint az eszköz- vagy hirdetési azonosítókat. A ténylegesen feldolgozott információk az iOS vagy Android verziójától, az eszközbeállításoktól, az adatvédelmi beállításoktól, a hozzájárulási állapottól és a harmadik féltől származó szolgáltatásspecifikációktól függően változhatnak.</p><p>A macskák színeit a készüléken választjuk ki a fotókból. A képeket nem töltjük fel.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>A Google LLC által biztosított szolgáltatásokat, beleértve a Firebase Analytics szolgáltatást is, felhasználhatjuk az alkalmazáshasználat megértéséhez és a funkciók fejlesztéséhez, valamint a Firebase Crashlytics szolgáltatást az összeomlások azonosításához és a stabilitás javításához. Ezek a szolgáltatások gyűjthetnek vagy feldolgozhatnak használati információkat, eszköz- és operációsrendszer-információkat, összeomlási naplókat, alkalmazásállapotot és egyéb diagnosztikai információkat.</p>\n      <p>A Google adatvédelmi irányelvei és egyéb vonatkozó feltételek vonatkoznak a Firebase által kezelt információkra. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google adatvédelmi irányelvek </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase adatvédelem és biztonság</a></p>"
+      "html": "<p>A Google LLC által biztosított szolgáltatásokat, beleértve a Firebase Analytics szolgáltatást is, felhasználhatjuk az alkalmazáshasználat megértéséhez és a funkciók fejlesztéséhez, valamint a Firebase Crashlytics szolgáltatást az összeomlások azonosításához és a stabilitás javításához. Ezek a szolgáltatások gyűjthetnek vagy feldolgozhatnak használati információkat, eszköz- és operációsrendszer-információkat, összeomlási naplókat, alkalmazásállapotot és egyéb diagnosztikai információkat.</p>\n      <p>A Google adatvédelmi irányelvei és egyéb vonatkozó feltételek vonatkoznak a Firebase által kezelt információkra. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google adatvédelmi irányelvek </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase adatvédelem és biztonság</a></p><p><strong>Firebase Authentication</strong> — Névtelen fiókazonosító már bejelentkezés előtt létrejöhet. Apple- vagy Google-fiók összekapcsolásakor e-mail-címet kaphatunk.</p><p><strong>Cloud Firestore</strong> — A meghívókódokat és a meghívások kapcsolatait a szerver tárolja. A kézi átvitel és a Pro szinkronizálás mentheti a profilnevet, a fókuszálási előzményeket, a beállításokat, a macskákat, a jutalmakat és a Radio listáit. Az átviteli adatok a mentéstől számított 48 óra letelte előtt állíthatók vissza. A beállításokban törölhetők a fiók vagy a vendég szerveradatai a helyi eredmények megőrzésével.</p><p>Sikeres visszaállítás után az átviteli másolat törlődik. A lejárt másolatokat rendszeresen töröljük akkor is, ha többé nem nyitja meg az alkalmazást.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Megosztás harmadik felekkel",
-      "html": "<p>Nem értékesítjük a felhasználókkal kapcsolatos információkat. Az információkat elküldhetjük a Firebase, a Google AdMob, az Apple (App Store), Google (Google Play), a RevenueCat és más szolgáltatások részére, illetve ezek a szolgáltatások feldolgozhatják azokat, amennyiben ez az alkalmazás biztosításához szükséges. Az információkat akkor is közzétehetjük, ha Ön hozzájárul, ha a közzétételt törvény írja elő, ha az élet, a testi épség vagy a vagyon védelme érdekében szükséges, vagy ha a törvény egyébként engedélyezi.</p>"
+      "html": "<p>Nem értékesítjük a felhasználókkal kapcsolatos információkat. Az információkat elküldhetjük a Firebase, a Google AdMob, az Apple (App Store), Google (Google Play), a RevenueCat és más szolgáltatások részére, illetve ezek a szolgáltatások feldolgozhatják azokat, amennyiben ez az alkalmazás biztosításához szükséges. Az információkat akkor is közzétehetjük, ha Ön hozzájárul, ha a közzétételt törvény írja elő, ha az élet, a testi épség vagy a vagyon védelme érdekében szükséges, vagy ha a törvény egyébként engedélyezi.</p><p>A SwingCat Radio a Cloudflare szolgáltatásán keresztül továbbítja a zenét és a képeket. Az Apple Music csatlakoztatásakor az alkalmazás az Ön engedélyével hozzáférhet a zenekönyvtárhoz a lejátszáshoz.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Hirdetési és adatvédelmi beállítások",
-      "html": "<p>A hirdetések megjelenítésének módja régiónként, eszközbeállításoktól, az iOS vagy Android adatvédelmi funkcióitól, a hozzájárulási állapottól és egyéb feltételektől függően változhat. Szükség esetén megjeleníthetünk egy képernyőt, amelyen hozzájárulást kérünk, vagy választási lehetőséget kínálunk a hirdetésekkel vagy egyéb adatfelhasználással kapcsolatban. A hirdetési azonosítók és egyéb információk felhasználását az iOS vagy Android adatvédelmi beállításain keresztül kezelheti, amennyiben ez lehetséges.</p>"
+      "html": "<p>A hirdetési beállítások a régiótól és az eszköz beállításaitól függenek.</p>"
     },
     {
       "id": "section-09",

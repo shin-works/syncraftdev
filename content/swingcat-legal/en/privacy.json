@@ -4,8 +4,8 @@
   "kind": "privacy",
   "title": "Privacy Policy",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Effective date: August 28, 2026<br>Last updated: December 6, 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Effective date: August 28, 2026<br>Last updated: December 22, 2026",
   "status": "source-reviewed",
   "sourceLocale": "en",
   "sections": [
@@ -17,7 +17,7 @@
     {
       "id": "section-01",
       "heading": "1. Information we collect and store",
-      "html": "<p>The App does not generally require users to directly enter a name, address, phone number, or email address in order to register.</p><p>Depending on use of the App, the following information may be stored on your device: timer settings; focus time and timer history; tasks entered by you; cats, items, titles, and other in-app content and their usage; App settings; optional profile information such as a name; and the status of paid features.</p><p>We may also collect or process information through third-party services for usage analysis, quality improvements, diagnostics, and advertising. This may include device type, OS, language settings, App version, launch and feature-use events, crash and performance data, IP address and other network information, advertising interactions, and device or advertising identifiers. The information actually processed can vary with your OS version, device settings, privacy choices, consent status, and third-party service specifications.</p>"
+      "html": "<p>The App does not generally require users to directly enter a name, address, phone number, or email address in order to register.</p><p>Depending on use of the App, the following information may be stored on your device: timer settings; focus time and timer history; tasks entered by you; cats, items, titles, and other in-app content and their usage; App settings; optional profile information such as a name; and the status of paid features.</p><p>We may also collect or process information through third-party services for usage analysis, quality improvements, diagnostics, and advertising. This may include device type, OS, language settings, App version, launch and feature-use events, crash and performance data, IP address and other network information, advertising interactions, and device or advertising identifiers. The information actually processed can vary with your OS version, device settings, privacy choices, consent status, and third-party service specifications.</p><p>Colors for cat customization are sampled from photos on your device. The images are not uploaded.</p>"
     },
     {
       "id": "section-02",
@@ -27,7 +27,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>We may use services provided by Google LLC, including Firebase Analytics to understand App usage and improve features, and Firebase Crashlytics to identify crashes and improve stability. These services may collect or process usage information, device and OS information, crash logs, App state, and other diagnostic information.</p><p>Google's Privacy Policy and other applicable terms apply to information handled by Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy</a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Privacy and Security</a></p>"
+      "html": "<p>We may use services provided by Google LLC, including Firebase Analytics to understand App usage and improve features, and Firebase Crashlytics to identify crashes and improve stability. These services may collect or process usage information, device and OS information, crash logs, App state, and other diagnostic information.</p><p>Google's Privacy Policy and other applicable terms apply to information handled by Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy</a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Privacy and Security</a></p><p><strong>Firebase Authentication</strong> — An anonymous account ID may be created even before sign-in. Linking Apple or Google may provide an email address.</p><p><strong>Cloud Firestore</strong> — Referral codes and relationships are stored online. Manual transfer and Pro sync can store your profile name, focus history, settings, cats, rewards and Radio lists. You can restore your data using the same account before the 48-hour transfer window expires. This window starts when your data is saved. Settings lets you delete account or guest data while keeping local progress.</p><p>After successful restoration, the transferred copy is deleted. A scheduled cleanup removes expired copies, including when you do not reopen the app.</p>"
     },
     {
       "id": "section-04",
@@ -42,7 +42,7 @@
     {
       "id": "section-06",
       "heading": "6. Sharing with third parties",
-      "html": "<p>We do not sell information about users. Information may be sent to or processed by Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat, and other services as necessary to provide the App. We may also disclose information where you consent, where disclosure is required by law, where necessary to protect life, body, or property, or as otherwise permitted by law.</p>"
+      "html": "<p>We do not sell information about users. Information may be sent to or processed by Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat, and other services as necessary to provide the App. We may also disclose information where you consent, where disclosure is required by law, where necessary to protect life, body, or property, or as otherwise permitted by law.</p><p>SwingCat Radio delivers music and artwork through Cloudflare. If you connect Apple Music, the app can access your music library with your permission for playback.</p>"
     },
     {
       "id": "section-07",
@@ -52,7 +52,7 @@
     {
       "id": "section-08",
       "heading": "8. Advertising and privacy choices",
-      "html": "<p>The way advertisements are delivered may vary by region, device settings, the privacy features of iOS or Android, consent status, and other conditions. Where required, we may display a screen requesting consent or a choice concerning ads or other data uses. You may manage the use of advertising identifiers and other information to the extent available through iOS or Android privacy settings.</p>"
+      "html": "<p>Your ad privacy options depend on your region and device settings.</p>"
     },
     {
       "id": "section-09",

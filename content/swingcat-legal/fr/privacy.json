@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Politique de confidentialité",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Date d'entrée en vigueur : 28 août 2026. <br>\n     Dernière mise à jour : 6 décembre 2026.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Date d'entrée en vigueur : 28 août 2026. <br>\n     Dernière mise à jour : 22 décembre 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informations que nous recueillons et stockons",
-      "html": "<p>L'application ne requiert généralement pas que les utilisateurs saisissent directement leur nom, adresse, numéro de téléphone ou adresse électronique pour s'inscrire.</p>\n      <p>Selon votre utilisation de l'application, les informations suivantes peuvent être stockées sur votre appareil : paramètres du minuteur ; temps de concentration et historique du minuteur ; tâches que vous avez saisies ; chats, objets, titres et autres contenus de l'application et leur utilisation ; paramètres de l'application ; informations de profil facultatives telles qu'un nom ; et l'état des fonctionnalités payantes.</p>\n      <p>Nous pouvons également collecter ou traiter des informations via des services tiers à des fins d'analyse d'utilisation, d'amélioration de la qualité, de diagnostic et de publicité. Ces informations peuvent inclure le type d'appareil, le système d'exploitation, les paramètres de langue, la version de l'application, les événements de lancement et d'utilisation des fonctionnalités, les données de plantage et de performance, l'adresse IP et d'autres informations réseau, les interactions publicitaires, ainsi que les identifiants de l'appareil ou identifiants publicitaires. Les informations effectivement traitées peuvent varier en fonction de votre version d'iOS ou Android, des paramètres de votre appareil, de vos choix de confidentialité, de votre niveau de consentement et des spécifications du service tiers.</p>"
+      "html": "<p>L'application ne requiert généralement pas que les utilisateurs saisissent directement leur nom, adresse, numéro de téléphone ou adresse électronique pour s'inscrire.</p>\n      <p>Selon votre utilisation de l'application, les informations suivantes peuvent être stockées sur votre appareil : paramètres du minuteur ; temps de concentration et historique du minuteur ; tâches que vous avez saisies ; chats, objets, titres et autres contenus de l'application et leur utilisation ; paramètres de l'application ; informations de profil facultatives telles qu'un nom ; et l'état des fonctionnalités payantes.</p>\n      <p>Nous pouvons également collecter ou traiter des informations via des services tiers à des fins d'analyse d'utilisation, d'amélioration de la qualité, de diagnostic et de publicité. Ces informations peuvent inclure le type d'appareil, le système d'exploitation, les paramètres de langue, la version de l'application, les événements de lancement et d'utilisation des fonctionnalités, les données de plantage et de performance, l'adresse IP et d'autres informations réseau, les interactions publicitaires, ainsi que les identifiants de l'appareil ou identifiants publicitaires. Les informations effectivement traitées peuvent varier en fonction de votre version d'iOS ou Android, des paramètres de votre appareil, de vos choix de confidentialité, de votre niveau de consentement et des spécifications du service tiers.</p><p>Les couleurs des chats sont prélevées sur vos photos sur l’appareil, sans envoi des images.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Nous pouvons utiliser les services fournis par Google LLC, notamment Firebase Analytics pour analyser l'utilisation de l'application et en améliorer les fonctionnalités, et Firebase Crashlytics pour identifier les plantages et en améliorer la stabilité. Ces services peuvent collecter ou traiter des informations d'utilisation, des informations sur l'appareil et le système d'exploitation, les journaux de plantage, l'état de l'application et d'autres informations de diagnostic.</p>\n      <p>La politique de confidentialité de Google et les autres conditions applicables s'appliquent aux informations traitées par Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Politique de confidentialité de Google ; </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Confidentialité et sécurité de Firebase</a></p>"
+      "html": "<p>Nous pouvons utiliser les services fournis par Google LLC, notamment Firebase Analytics pour analyser l'utilisation de l'application et en améliorer les fonctionnalités, et Firebase Crashlytics pour identifier les plantages et en améliorer la stabilité. Ces services peuvent collecter ou traiter des informations d'utilisation, des informations sur l'appareil et le système d'exploitation, les journaux de plantage, l'état de l'application et d'autres informations de diagnostic.</p>\n      <p>La politique de confidentialité de Google et les autres conditions applicables s'appliquent aux informations traitées par Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Politique de confidentialité de Google ; </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Confidentialité et sécurité de Firebase</a></p><p><strong>Firebase Authentication</strong> — Un identifiant de compte anonyme peut être créé avant la connexion. La liaison avec Apple ou Google peut fournir une adresse e-mail.</p><p><strong>Cloud Firestore</strong> — Les codes et liens de parrainage sont enregistrés en ligne. Le transfert manuel et la synchronisation Pro peuvent enregistrer le nom de profil, l’historique de concentration, les réglages, les chats, les récompenses et les listes Radio. Vous pouvez restaurer vos données avec le même compte avant l’expiration du délai de 48 heures suivant leur enregistrement. Les réglages permettent de supprimer les données du compte ou de l’invité tout en conservant la progression locale.</p><p>Après une restauration réussie, la copie transférée est supprimée. Un nettoyage périodique supprime les copies expirées, même si vous ne rouvrez pas l’application.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Partage avec des tiers",
-      "html": "<p>Nous ne vendons pas les informations concernant les utilisateurs. Ces informations peuvent être transmises à Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat et d'autres services, ou être traitées par ces services, selon les besoins pour le fonctionnement de l'application. Nous pouvons également divulguer des informations avec votre consentement, lorsque la loi l'exige, lorsque cela est nécessaire pour protéger la vie, l'intégrité physique ou les biens, ou dans les autres cas autorisés par la loi.</p>"
+      "html": "<p>Nous ne vendons pas les informations concernant les utilisateurs. Ces informations peuvent être transmises à Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat et d'autres services, ou être traitées par ces services, selon les besoins pour le fonctionnement de l'application. Nous pouvons également divulguer des informations avec votre consentement, lorsque la loi l'exige, lorsque cela est nécessaire pour protéger la vie, l'intégrité physique ou les biens, ou dans les autres cas autorisés par la loi.</p><p>SwingCat Radio diffuse la musique et les images via Cloudflare. Si vous connectez Apple Music, l’application peut, avec votre autorisation, accéder à votre bibliothèque musicale pour lire des morceaux.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Choix en matière de publicité et de confidentialité",
-      "html": "<p>La diffusion des publicités peut varier selon la région, les réglages de l'appareil, les paramètres de confidentialité d'iOS ou Android, le niveau de consentement et d'autres conditions. Le cas échéant, nous pouvons afficher un écran vous demandant votre consentement ou un choix concernant les publicités ou l'utilisation de vos données. Vous pouvez gérer l'utilisation des identifiants publicitaires et autres informations dans les limites des réglages de confidentialité d'iOS ou Android.</p>"
+      "html": "<p>Les choix en matière de publicité dépendent de votre région et des réglages de votre appareil.</p>"
     },
     {
       "id": "section-09",

@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Política de Privacidade",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 6 de dezembro de 2026.",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Data de entrada em vigor: 28 de agosto de 2026. <br>\n     Última atualização: 22 de dezembro de 2026.",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informações que recolhemos e armazenamos",
-      "html": "<p>A aplicação geralmente não exige que os utilizadores introduzam diretamente o nome, morada, número de telefone ou endereço de e-mail para se registarem.</p>\n      <p>Dependendo da utilização da aplicação, as seguintes informações podem ser armazenadas no seu dispositivo: definições do temporizador; tempo de concentração e histórico do cronómetro; tarefas inseridas por si; gatos, itens, títulos e outros conteúdos da aplicação e a sua utilização; definições da aplicação; informações opcionais do perfil, como o nome; e o estado dos recursos pagos.</p>\n      <p>Também podemos recolher ou processar informações através de serviços de terceiros para análise de utilização, melhorias de qualidade, diagnósticos e publicidade. Isto pode incluir o tipo de dispositivo, o sistema operativo, as definições de idioma, a versão da aplicação, os eventos de arranque e utilização de recursos, os dados de falhas e de desempenho, o endereço IP e outras informações de rede, as interações com anúncios e os identificadores de dispositivos ou de publicidade. As informações efetivamente processadas podem variar de acordo com a sua versão do iOS ou Android, definições do dispositivo, opções de privacidade, estado de consentimento e especificações do serviço de terceiros.</p>"
+      "html": "<p>A aplicação geralmente não exige que os utilizadores introduzam diretamente o nome, morada, número de telefone ou endereço de e-mail para se registarem.</p>\n      <p>Dependendo da utilização da aplicação, as seguintes informações podem ser armazenadas no seu dispositivo: definições do temporizador; tempo de concentração e histórico do cronómetro; tarefas inseridas por si; gatos, itens, títulos e outros conteúdos da aplicação e a sua utilização; definições da aplicação; informações opcionais do perfil, como o nome; e o estado dos recursos pagos.</p>\n      <p>Também podemos recolher ou processar informações através de serviços de terceiros para análise de utilização, melhorias de qualidade, diagnósticos e publicidade. Isto pode incluir o tipo de dispositivo, o sistema operativo, as definições de idioma, a versão da aplicação, os eventos de arranque e utilização de recursos, os dados de falhas e de desempenho, o endereço IP e outras informações de rede, as interações com anúncios e os identificadores de dispositivos ou de publicidade. As informações efetivamente processadas podem variar de acordo com a sua versão do iOS ou Android, definições do dispositivo, opções de privacidade, estado de consentimento e especificações do serviço de terceiros.</p><p>As cores para personalizar os gatos são extraídas das fotografias no dispositivo, sem carregamento das imagens.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Podemos utilizar serviços fornecidos pela Google LLC, incluindo o Firebase Analytics para compreender a utilização da aplicação e melhorar as suas funcionalidades, e o Firebase Crashlytics para identificar falhas e melhorar a estabilidade. Estes serviços podem recolher ou processar informações de utilização, informações sobre o dispositivo e o sistema operativo, registos de falhas, estado da aplicação e outras informações de diagnóstico.</p>\n      <p>A Política de Privacidade do Google e outros termos aplicáveis aplicam-se às informações tratadas pelo Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de Privacidade da Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privacidade e Segurança do Firebase</a></p>"
+      "html": "<p>Podemos utilizar serviços fornecidos pela Google LLC, incluindo o Firebase Analytics para compreender a utilização da aplicação e melhorar as suas funcionalidades, e o Firebase Crashlytics para identificar falhas e melhorar a estabilidade. Estes serviços podem recolher ou processar informações de utilização, informações sobre o dispositivo e o sistema operativo, registos de falhas, estado da aplicação e outras informações de diagnóstico.</p>\n      <p>A Política de Privacidade do Google e outros termos aplicáveis aplicam-se às informações tratadas pelo Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de Privacidade da Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privacidade e Segurança do Firebase</a></p><p><strong>Firebase Authentication</strong> — Pode ser criado um identificador de conta anónima antes de iniciar sessão. A associação à Apple ou à Google pode fornecer um endereço de correio eletrónico.</p><p><strong>Cloud Firestore</strong> — Os códigos e as relações de convite são guardados online. A transferência manual e a sincronização Pro podem guardar o nome do perfil, o histórico de concentração, as definições, os gatos, as recompensas e as listas do Radio. Os dados de transferência podem ser recuperados durante menos de 48 horas após serem guardados. Nas definições pode eliminar os dados da conta ou do convidado, mantendo o progresso local.</p><p>Após o restauro bem-sucedido, a cópia de transferência é eliminada. Uma limpeza periódica elimina as cópias expiradas mesmo que não volte a abrir a aplicação.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6.º Partilha com terceiros",
-      "html": "<p>Não vendemos informações sobre os utilizadores. As informações podem ser enviadas ao Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat e outros serviços, ou ser processadas por esses serviços, conforme necessário para fornecer a aplicação. Poderemos também divulgar informações quando consentir, quando a divulgação for exigida por lei, quando necessário para proteger a vida, a integridade física ou a propriedade, ou conforme permitido por lei.</p>"
+      "html": "<p>Não vendemos informações sobre os utilizadores. As informações podem ser enviadas ao Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat e outros serviços, ou ser processadas por esses serviços, conforme necessário para fornecer a aplicação. Poderemos também divulgar informações quando consentir, quando a divulgação for exigida por lei, quando necessário para proteger a vida, a integridade física ou a propriedade, ou conforme permitido por lei.</p><p>O SwingCat Radio distribui música e imagens através da Cloudflare. Se associar a Apple Music, a aplicação pode aceder à sua biblioteca com a sua autorização para reproduzir música.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Opções de publicidade e privacidade",
-      "html": "<p>A forma como os anúncios são apresentados pode variar de acordo com a região, as definições do dispositivo, as características de privacidade do iOS e do Android, o estado do consentimento e outras condições. Quando necessário, podemos apresentar um ecrã a solicitar consentimento ou uma escolha em relação aos anúncios ou outras utilizações de dados. Pode gerir a utilização de identificadores de publicidade e outras informações, na medida em que tal seja possível, através das definições de privacidade do iOS ou Android.</p>"
+      "html": "<p>As opções de publicidade dependem da região e das definições do dispositivo.</p>"
     },
     {
       "id": "section-09",

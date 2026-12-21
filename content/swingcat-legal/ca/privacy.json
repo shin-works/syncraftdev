@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Política de privacitat",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Data d'entrada en vigor: 28 d'agost de 2026 <br>\n     Última actualització: 6 de desembre de 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Data d'entrada en vigor: 28 d'agost de 2026 <br>\n     Última actualització: 22 de desembre de 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informació que recopilem i emmagatzemem",
-      "html": "<p>L'aplicació generalment no requereix que els usuaris introdueixin directament un nom, adreça, número de telèfon o adreça de correu electrònic per registrar-se.</p>\n      <p>Segons l'ús de l'aplicació, la informació següent es pot emmagatzemar al dispositiu: configuració del temporitzador; temps de concentració i historial del temporitzador; tasques introduïdes per vosaltres; gats, elements, títols i altre contingut de l'aplicació i el seu ús; configuració de l'aplicació; informació opcional del perfil, com ara un nom; i l'estat de les funcions de pagament.</p>\n      <p>També podem recopilar o processar informació a través de serveis de tercers per a l'anàlisi d'ús, millores de qualitat, diagnòstics i publicitat. Això pot incloure el tipus de dispositiu, el sistema operatiu, la configuració d'idioma, la versió de l'aplicació, els esdeveniments d'inici i ús de funcions, les dades de bloqueig i rendiment, l'adreça IP i altra informació de xarxa, les interaccions publicitàries i els identificadors del dispositiu o la publicitat. La informació que realment es processa pot variar segons la versió d'iOS o Android, la configuració del dispositiu, les opcions de privadesa, l'estat del consentiment i les especificacions dels serveis de tercers.</p>"
+      "html": "<p>L'aplicació generalment no requereix que els usuaris introdueixin directament un nom, adreça, número de telèfon o adreça de correu electrònic per registrar-se.</p>\n      <p>Segons l'ús de l'aplicació, la informació següent es pot emmagatzemar al dispositiu: configuració del temporitzador; temps de concentració i historial del temporitzador; tasques introduïdes per vosaltres; gats, elements, títols i altre contingut de l'aplicació i el seu ús; configuració de l'aplicació; informació opcional del perfil, com ara un nom; i l'estat de les funcions de pagament.</p>\n      <p>També podem recopilar o processar informació a través de serveis de tercers per a l'anàlisi d'ús, millores de qualitat, diagnòstics i publicitat. Això pot incloure el tipus de dispositiu, el sistema operatiu, la configuració d'idioma, la versió de l'aplicació, els esdeveniments d'inici i ús de funcions, les dades de bloqueig i rendiment, l'adreça IP i altra informació de xarxa, les interaccions publicitàries i els identificadors del dispositiu o la publicitat. La informació que realment es processa pot variar segons la versió d'iOS o Android, la configuració del dispositiu, les opcions de privadesa, l'estat del consentiment i les especificacions dels serveis de tercers.</p><p>Els colors per personalitzar els gats s’extreuen de les fotos al dispositiu, sense pujar les imatges.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Podem utilitzar serveis proporcionats per Google LLC, com ara Firebase Analytics per entendre l'ús de l'aplicació i millorar les funcions, i Firebase Crashlytics per identificar errors i millorar l'estabilitat. Aquests serveis poden recopilar o processar informació d'ús, informació del dispositiu i del sistema operatiu, registres d'errors, estat de l'aplicació i altra informació de diagnòstic.</p>\n      <p>La Política de privadesa de Google i altres termes aplicables s'apliquen a la informació gestionada per Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de privadesa de Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privadesa i seguretat de Firebase</a></p>"
+      "html": "<p>Podem utilitzar serveis proporcionats per Google LLC, com ara Firebase Analytics per entendre l'ús de l'aplicació i millorar les funcions, i Firebase Crashlytics per identificar errors i millorar l'estabilitat. Aquests serveis poden recopilar o processar informació d'ús, informació del dispositiu i del sistema operatiu, registres d'errors, estat de l'aplicació i altra informació de diagnòstic.</p>\n      <p>La Política de privadesa de Google i altres termes aplicables s'apliquen a la informació gestionada per Firebase. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de privadesa de Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Privadesa i seguretat de Firebase</a></p><p><strong>Firebase Authentication</strong> — Es pot crear un identificador de compte anònim abans d’iniciar sessió. En vincular Apple o Google es pot obtenir una adreça electrònica.</p><p><strong>Cloud Firestore</strong> — Els codis i les relacions d’invitació es desen en línia. La transferència manual i la sincronització Pro poden desar el nom del perfil, l’historial de concentració, la configuració, els gats, les recompenses i les llistes de Radio. Les dades de transferència es poden recuperar durant menys de 48 hores després de desar-les. A la configuració pots suprimir les dades del compte o del convidat i conservar el progrés local.</p><p>Quan la restauració es completa, se suprimeix la còpia de transferència. Una neteja periòdica elimina les còpies caducades encara que no tornis a obrir l’aplicació.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Compartir amb tercers",
-      "html": "<p>No venem informació sobre els usuaris. La informació es pot enviar a Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat i altres serveis, o ser tractada per aquests serveis, segons sigui necessari per proporcionar l'aplicació. També podem divulgar informació quan ens doneu el vostre consentiment, quan la llei ho exigeixi, quan sigui necessari per protegir la vida, el cos o els béns, o segons ho permeti la llei.</p>"
+      "html": "<p>No venem informació sobre els usuaris. La informació es pot enviar a Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat i altres serveis, o ser tractada per aquests serveis, segons sigui necessari per proporcionar l'aplicació. També podem divulgar informació quan ens doneu el vostre consentiment, quan la llei ho exigeixi, quan sigui necessari per protegir la vida, el cos o els béns, o segons ho permeti la llei.</p><p>SwingCat Radio distribueix música i imatges a través de Cloudflare. Si connectes Apple Music, l’aplicació pot accedir a la teva biblioteca amb el teu permís per reproduir música.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Opcions de publicitat i privadesa",
-      "html": "<p>La manera com es mostren els anuncis pot variar segons la regió, la configuració del dispositiu, les funcions de privadesa d'iOS o Android, l'estat del consentiment i altres condicions. Quan calgui, podem mostrar una pantalla que sol·liciti consentiment o una opció relativa als anuncis o altres usos de dades. Podeu gestionar l'ús dels identificadors de publicitat i altra informació en la mesura que estigui disponible a través de la configuració de privadesa d'iOS o Android.</p>"
+      "html": "<p>Les opcions de publicitat depenen de la regió i de la configuració del dispositiu.</p>"
     },
     {
       "id": "section-09",

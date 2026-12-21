@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Zásady ochrany osobních údajů",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Datum účinnosti: 28. srpna 2026 <br>\n     Poslední aktualizace: 6. prosince 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Datum účinnosti: 28. srpna 2026 <br>\n     Poslední aktualizace: 22. prosince 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informace, které shromažďujeme a uchováváme",
-      "html": "<p>Aplikace obecně nevyžaduje, aby uživatelé pro registraci přímo zadávali jméno, adresu, telefonní číslo nebo e-mailovou adresu.</p>\n      <p>V závislosti na používání aplikace mohou být ve vašem zařízení uloženy následující informace: nastavení časovače; čas soustředění a historie časovače; úkoly, které jste zadali; kočky, předměty, tituly a další obsah v aplikaci a jejich použití; nastavení aplikace; volitelné informace o profilu, jako je jméno; a stav placených funkcí.</p>\n      <p>Můžeme také shromažďovat nebo zpracovávat informace prostřednictvím služeb třetích stran za účelem analýzy používání, vylepšení kvality, diagnostiky a reklamy. Může se jednat o typ zařízení, operační systém, nastavení jazyka, verzi aplikace, události spuštění a používání funkcí, údaje o selhání a výkonu, IP adresu a další síťové informace, reklamní interakce a identifikátory zařízení nebo reklamy. Skutečně zpracovávané informace se mohou lišit v závislosti na verzi vašeho systému iOS nebo Android, nastavení zařízení, možnostech ochrany osobních údajů, stavu souhlasu a specifikacích služeb třetích stran.</p>"
+      "html": "<p>Aplikace obecně nevyžaduje, aby uživatelé pro registraci přímo zadávali jméno, adresu, telefonní číslo nebo e-mailovou adresu.</p>\n      <p>V závislosti na používání aplikace mohou být ve vašem zařízení uloženy následující informace: nastavení časovače; čas soustředění a historie časovače; úkoly, které jste zadali; kočky, předměty, tituly a další obsah v aplikaci a jejich použití; nastavení aplikace; volitelné informace o profilu, jako je jméno; a stav placených funkcí.</p>\n      <p>Můžeme také shromažďovat nebo zpracovávat informace prostřednictvím služeb třetích stran za účelem analýzy používání, vylepšení kvality, diagnostiky a reklamy. Může se jednat o typ zařízení, operační systém, nastavení jazyka, verzi aplikace, události spuštění a používání funkcí, údaje o selhání a výkonu, IP adresu a další síťové informace, reklamní interakce a identifikátory zařízení nebo reklamy. Skutečně zpracovávané informace se mohou lišit v závislosti na verzi vašeho systému iOS nebo Android, nastavení zařízení, možnostech ochrany osobních údajů, stavu souhlasu a specifikacích služeb třetích stran.</p><p>Barvy pro úpravu koček se získávají z fotografií v zařízení. Obrázky se neodesílají na server.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Můžeme používat služby poskytované společností Google LLC, včetně Firebase Analytics, k pochopení používání aplikací a vylepšení funkcí a Firebase Crashlytics k identifikaci selhání a zlepšení stability. Tyto služby mohou shromažďovat nebo zpracovávat informace o používání, informace o zařízení a operačním systému, protokoly selhání, stav aplikace a další diagnostické informace.</p>\n      <p>Na informace zpracovávané službou Firebase se vztahují Zásady ochrany osobních údajů společnosti Google a další příslušné podmínky. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Zásady ochrany osobních údajů společnosti Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Ochrana osobních údajů a zabezpečení Firebase</a></p>"
+      "html": "<p>Můžeme používat služby poskytované společností Google LLC, včetně Firebase Analytics, k pochopení používání aplikací a vylepšení funkcí a Firebase Crashlytics k identifikaci selhání a zlepšení stability. Tyto služby mohou shromažďovat nebo zpracovávat informace o používání, informace o zařízení a operačním systému, protokoly selhání, stav aplikace a další diagnostické informace.</p>\n      <p>Na informace zpracovávané službou Firebase se vztahují Zásady ochrany osobních údajů společnosti Google a další příslušné podmínky. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Zásady ochrany osobních údajů společnosti Google </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Ochrana osobních údajů a zabezpečení Firebase</a></p><p><strong>Firebase Authentication</strong> — Anonymní ID účtu může vzniknout před přihlášením. Při propojení s Apple nebo Google může být předána e-mailová adresa.</p><p><strong>Cloud Firestore</strong> — Kódy a vazby mezi zvoucími a pozvanými se ukládají na server. Ruční přenos a synchronizace Pro mohou ukládat název profilu, historii soustředění, nastavení, kočky, odměny a seznamy Radio. Data přenosu lze obnovit před uplynutím 48 hodin od uložení. V nastavení lze odstranit serverová data účtu nebo hosta a zachovat místní postup.</p><p>Po úspěšném obnovení se přenosová kopie odstraní. Pravidelný úklid odstraní kopie po vypršení lhůty, i když aplikaci znovu neotevřete.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Sdílení s třetími stranami",
-      "html": "<p>Neprodáváme informace o uživatelích. Informace mohou být odesílány službám Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat a dalším službám nebo jimi zpracovávány, pokud je to nezbytné pro poskytování aplikace. Informace můžeme také zveřejnit, pokud s tím souhlasíte, pokud je zveřejnění vyžadováno zákonem, pokud je to nezbytné k ochraně života, těla nebo majetku nebo pokud je to jinak povoleno zákonem.</p>"
+      "html": "<p>Neprodáváme informace o uživatelích. Informace mohou být odesílány službám Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat a dalším službám nebo jimi zpracovávány, pokud je to nezbytné pro poskytování aplikace. Informace můžeme také zveřejnit, pokud s tím souhlasíte, pokud je zveřejnění vyžadováno zákonem, pokud je to nezbytné k ochraně života, těla nebo majetku nebo pokud je to jinak povoleno zákonem.</p><p>SwingCat Radio poskytuje hudbu a obrázky prostřednictvím Cloudflare. Pokud připojíte Apple Music, může aplikace s vaším svolením přistupovat k hudební knihovně a přehrávat skladby.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Možnosti reklamy a ochrany soukromí",
-      "html": "<p>Způsob zobrazování reklam se může lišit v závislosti na regionu, nastavení zařízení, funkcích ochrany osobních údajů systémů iOS a Android, stavu souhlasu a dalších podmínkách. V případě potřeby můžeme zobrazit obrazovku s žádostí o souhlas nebo volbu týkající se reklam či jiného použití dat. Používání reklamních identifikátorů a dalších informací můžete spravovat v rozsahu dostupném v nastavení ochrany osobních údajů v systému iOS nebo Android.</p>"
+      "html": "<p>Možnosti týkající se reklam závisí na regionu a nastavení zařízení.</p>"
     },
     {
       "id": "section-09",

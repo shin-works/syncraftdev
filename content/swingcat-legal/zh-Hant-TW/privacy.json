@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "隱私權政策",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "生效日期：2026年8月28日<br>\n     最後更新日期：2026年12月6日",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "生效日期：2026年8月28日<br>\n     最後更新日期：2026年12月22日",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. 我們收集和儲存的資訊",
-      "html": "<p>該應用程式通常不會要求使用者直接輸入姓名、地址、電話號碼或電子郵件地址進行註冊。</p>\n      <p>根據您對應用程式的使用情況，以下資訊可能會儲存在您的裝置上：計時器設定；專注時間和計時器歷史記錄；您輸入的任務；貓、物品、稱號和其他應用程式內內容及其使用情況；應用程式設定；可選的個人資料資訊，例如姓名；以及付費功能的狀態。</p>\n      <p>我們也可能透過第三方服務收集或處理資訊，用於使用情況分析、品質改進、診斷和廣告投放。這些資訊可能包括裝置類型、作業系統、語言設定、應用程式版本、啟動和功能使用事件、崩潰和效能資料、IP 位址和其他網路資訊、廣告互動以及裝置或廣告識別碼。實際處理的資訊可能會因您的 iOS或Android 版本、裝置設定、隱私選項、同意狀態和第三方服務規範而異。</p>"
+      "html": "<p>該應用程式通常不會要求使用者直接輸入姓名、地址、電話號碼或電子郵件地址進行註冊。</p>\n      <p>根據您對應用程式的使用情況，以下資訊可能會儲存在您的裝置上：計時器設定；專注時間和計時器歷史記錄；您輸入的任務；貓、物品、稱號和其他應用程式內內容及其使用情況；應用程式設定；可選的個人資料資訊，例如姓名；以及付費功能的狀態。</p>\n      <p>我們也可能透過第三方服務收集或處理資訊，用於使用情況分析、品質改進、診斷和廣告投放。這些資訊可能包括裝置類型、作業系統、語言設定、應用程式版本、啟動和功能使用事件、崩潰和效能資料、IP 位址和其他網路資訊、廣告互動以及裝置或廣告識別碼。實際處理的資訊可能會因您的 iOS或Android 版本、裝置設定、隱私選項、同意狀態和第三方服務規範而異。</p><p>自訂貓咪時，照片取色會在裝置上完成，圖片不會上傳。</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>我們可能會使用 Google LLC 提供的服務，包括 Firebase Analytics（用於了解應用程式使用情況並改進功能）和 Firebase Crashlytics（用於識別崩潰並提高穩定性）。這些服務可能會收集或處理使用資訊、裝置和作業系統資訊、崩潰日誌、應用程式狀態以及其他診斷資訊。</p>\n      <p>Google 隱私權政策及其他適用條款適用於 Firebase 處理的資訊。 Google<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">隱私權政策</a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase 隱私與安全</a></p>"
+      "html": "<p>我們可能會使用 Google LLC 提供的服務，包括 Firebase Analytics（用於了解應用程式使用情況並改進功能）和 Firebase Crashlytics（用於識別崩潰並提高穩定性）。這些服務可能會收集或處理使用資訊、裝置和作業系統資訊、崩潰日誌、應用程式狀態以及其他診斷資訊。</p>\n      <p>Google 隱私權政策及其他適用條款適用於 Firebase 處理的資訊。 Google<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">隱私權政策</a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase 隱私與安全</a></p><p><strong>Firebase Authentication</strong> — 登入前也可能建立匿名帳號識別碼。連結 Apple 或 Google 帳號時可能取得電子郵件地址。</p><p><strong>Cloud Firestore</strong> — 邀請碼與邀請關係儲存在伺服器。手動移轉與 Pro 同步可儲存個人檔案名稱、專注紀錄、設定、貓咪、獎勵與 Radio 清單。移轉資料僅可在伺服器確認儲存後的 48 小時內還原。可在設定中刪除帳號或匿名使用者的伺服器資料，裝置上的進度會保留。</p><p>還原成功後會刪除移轉副本。即使您不再開啟 App，定期清理也會刪除已過期的副本。</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. 與第三方共享",
-      "html": "<p>我們不會出售使用者資訊。為提供本應用程式服務，我們可能會將資訊傳送至 Firebase、Google AdMob、Apple (App Store), Google (Google Play)、RevenueCat 及其他服務提供者或由其處理。在獲得您的同意、法律要求、為保護生命、身體或財產安全所必需，或法律允許的其他情況下，我們也可能揭露資訊。</p>"
+      "html": "<p>我們不會出售使用者資訊。為提供本應用程式服務，我們可能會將資訊傳送至 Firebase、Google AdMob、Apple (App Store), Google (Google Play)、RevenueCat 及其他服務提供者或由其處理。在獲得您的同意、法律要求、為保護生命、身體或財產安全所必需，或法律允許的其他情況下，我們也可能揭露資訊。</p><p>SwingCat Radio 透過 Cloudflare 提供音樂和圖片。如果您連結 Apple Music 並授權，本 App 可存取您的音樂資料庫以播放歌曲。</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. 廣告和隱私選擇",
-      "html": "<p>廣告投放方式可能因地區、裝置設定、iOS或Android隱私功能、同意狀態和其他條件而異。在必要時，我們可能會顯示一個螢幕，請求您同意或選擇有關廣告或其他資料用途的選項。您可以在 iOS或Android 隱私權設定提供的範圍內，管理廣告識別碼和其他資訊的使用。</p>"
+      "html": "<p>廣告相關選項會依您的所在地區與裝置設定顯示。</p>"
     },
     {
       "id": "section-09",

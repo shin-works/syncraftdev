@@ -4,11 +4,11 @@
   "kind": "privacy",
   "title": "Datenschutzrichtlinie",
   "effectiveDate": "2026-08-28",
-  "updatedDate": "2026-12-06",
-  "datesHtml": "Gültig ab: 28. August 2026 <br>\n     Letzte Aktualisierung: 6. Dezember 2026",
+  "updatedDate": "2026-12-22",
+  "datesHtml": "Gültig ab: 28. August 2026 <br>\n     Letzte Aktualisierung: 22. Dezember 2026",
   "status": "translation-reviewed",
   "sourceLocale": "en",
-  "sourceHash": "51b9ac385f733f7204a6065953c1d331e916783427ac3ec6350f6f278b47d08b",
+  "sourceHash": "14dc133e98ead5c79ff8bd8a0fcd6eafbe728b000b61d9716a7ee88ee37b0077",
   "sections": [
     {
       "id": "intro",
@@ -18,7 +18,7 @@
     {
       "id": "section-01",
       "heading": "1. Informationen, die wir sammeln und speichern",
-      "html": "<p>Die App verlangt im Allgemeinen nicht, dass Benutzer zur Registrierung direkt einen Namen, eine Adresse, eine Telefonnummer oder eine E-Mail-Adresse eingeben.</p>\n      <p>Je nach Nutzung der App können folgende Informationen auf Ihrem Gerät gespeichert werden: Timer-Einstellungen; Fokuszeit und Timer-Verlauf; von Ihnen eingegebene Aufgaben; Katzen, Gegenstände, Titel und andere In-App-Inhalte sowie deren Nutzung; App-Einstellungen; optionale Profilinformationen wie ein Name; und der Status kostenpflichtiger Funktionen.</p>\n      <p>Wir können Informationen auch über Drittanbieterdienste für Nutzungsanalysen, Qualitätsverbesserungen, Diagnosen und Werbung erfassen oder verarbeiten. Dies kann Gerätetyp, Betriebssystem, Spracheinstellungen, App-Version, Start- und Funktionsnutzungsereignisse, Absturz- und Leistungsdaten, IP-Adresse und andere Netzwerkinformationen, Interaktionen mit Werbung sowie Geräte- oder Werbe-IDs umfassen. Die tatsächlich verarbeiteten Informationen können je nach iOS- oder Android-Version, Geräteeinstellungen, Datenschutzpräferenzen, Einwilligungsstatus und Spezifikationen des Drittanbieterdienstes variieren.</p>"
+      "html": "<p>Die App verlangt im Allgemeinen nicht, dass Benutzer zur Registrierung direkt einen Namen, eine Adresse, eine Telefonnummer oder eine E-Mail-Adresse eingeben.</p>\n      <p>Je nach Nutzung der App können folgende Informationen auf Ihrem Gerät gespeichert werden: Timer-Einstellungen; Fokuszeit und Timer-Verlauf; von Ihnen eingegebene Aufgaben; Katzen, Gegenstände, Titel und andere In-App-Inhalte sowie deren Nutzung; App-Einstellungen; optionale Profilinformationen wie ein Name; und der Status kostenpflichtiger Funktionen.</p>\n      <p>Wir können Informationen auch über Drittanbieterdienste für Nutzungsanalysen, Qualitätsverbesserungen, Diagnosen und Werbung erfassen oder verarbeiten. Dies kann Gerätetyp, Betriebssystem, Spracheinstellungen, App-Version, Start- und Funktionsnutzungsereignisse, Absturz- und Leistungsdaten, IP-Adresse und andere Netzwerkinformationen, Interaktionen mit Werbung sowie Geräte- oder Werbe-IDs umfassen. Die tatsächlich verarbeiteten Informationen können je nach iOS- oder Android-Version, Geräteeinstellungen, Datenschutzpräferenzen, Einwilligungsstatus und Spezifikationen des Drittanbieterdienstes variieren.</p><p>Farben für die Katzengestaltung werden auf dem Gerät aus Fotos entnommen. Die Bilder werden nicht hochgeladen.</p>"
     },
     {
       "id": "section-02",
@@ -28,7 +28,7 @@
     {
       "id": "section-03",
       "heading": "3. Firebase",
-      "html": "<p>Wir nutzen möglicherweise Dienste von Google LLC, darunter Firebase Analytics, um die App-Nutzung zu analysieren und Funktionen zu verbessern, sowie Firebase Crashlytics, um Abstürze zu identifizieren und die Stabilität zu optimieren. Diese Dienste können Nutzungsdaten, Geräte- und Betriebssysteminformationen, Absturzprotokolle, den App-Status und weitere Diagnoseinformationen erfassen oder verarbeiten.</p>\n      <p>Für die von Firebase verarbeiteten Informationen gelten die Datenschutzbestimmungen von Google und weitere anwendbare Bedingungen. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google-Datenschutzbestimmungen </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase-Datenschutz und -Sicherheit</a></p>"
+      "html": "<p>Wir nutzen möglicherweise Dienste von Google LLC, darunter Firebase Analytics, um die App-Nutzung zu analysieren und Funktionen zu verbessern, sowie Firebase Crashlytics, um Abstürze zu identifizieren und die Stabilität zu optimieren. Diese Dienste können Nutzungsdaten, Geräte- und Betriebssysteminformationen, Absturzprotokolle, den App-Status und weitere Diagnoseinformationen erfassen oder verarbeiten.</p>\n      <p>Für die von Firebase verarbeiteten Informationen gelten die Datenschutzbestimmungen von Google und weitere anwendbare Bedingungen. <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google-Datenschutzbestimmungen </a><br><a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase-Datenschutz und -Sicherheit</a></p><p><strong>Firebase Authentication</strong> — Schon vor der Anmeldung kann eine anonyme Konto-ID erstellt werden. Beim Verknüpfen mit Apple oder Google kann eine E-Mail-Adresse übermittelt werden.</p><p><strong>Cloud Firestore</strong> — Einladungscodes und Einladungsbeziehungen werden online gespeichert. Bei manueller Übertragung und Pro-Synchronisierung können Profilname, Fokusverlauf, Einstellungen, Katzen, Belohnungen und Radio-Listen gespeichert werden. Nach dem Speichern können Sie die Daten mit demselben Konto wiederherstellen, bis die Frist von 48 Stunden abläuft. In den Einstellungen können Konto- oder Gastdaten gelöscht werden. Der lokale Fortschritt bleibt erhalten.</p><p>Nach erfolgreicher Wiederherstellung wird die übertragene Kopie gelöscht. Eine regelmäßige Bereinigung entfernt abgelaufene Kopien, auch wenn Sie die App nicht erneut öffnen.</p>"
     },
     {
       "id": "section-04",
@@ -43,7 +43,7 @@
     {
       "id": "section-06",
       "heading": "6. Weitergabe an Dritte",
-      "html": "<p>Wir verkaufen keine Nutzerdaten. Informationen können an Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat und andere Dienste übermittelt oder von diesen verarbeitet werden, soweit dies für die Bereitstellung der App erforderlich ist. Wir können Informationen auch offenlegen, wenn Sie Ihre Einwilligung erteilen, wenn die Offenlegung gesetzlich vorgeschrieben ist, wenn dies zum Schutz von Leben, Körper oder Eigentum erforderlich ist oder wenn dies anderweitig gesetzlich zulässig ist.</p>"
+      "html": "<p>Wir verkaufen keine Nutzerdaten. Informationen können an Firebase, Google AdMob, Apple (App Store), Google (Google Play), RevenueCat und andere Dienste übermittelt oder von diesen verarbeitet werden, soweit dies für die Bereitstellung der App erforderlich ist. Wir können Informationen auch offenlegen, wenn Sie Ihre Einwilligung erteilen, wenn die Offenlegung gesetzlich vorgeschrieben ist, wenn dies zum Schutz von Leben, Körper oder Eigentum erforderlich ist oder wenn dies anderweitig gesetzlich zulässig ist.</p><p>SwingCat Radio liefert Musik und Bilder über Cloudflare. Wenn Sie Apple Music verbinden, kann die App mit Ihrer Erlaubnis zur Wiedergabe auf Ihre Musikmediathek zugreifen.</p>"
     },
     {
       "id": "section-07",
@@ -53,7 +53,7 @@
     {
       "id": "section-08",
       "heading": "8. Werbe- und Datenschutzoptionen",
-      "html": "<p>Die Art und Weise, wie Werbung ausgeliefert wird, kann je nach Region, Geräteeinstellungen, Datenschutzfunktionen von iOS und Android, Einwilligungsstatus und anderen Bedingungen variieren. Gegebenenfalls zeigen wir ein Fenster an, in dem Sie um Ihre Einwilligung oder eine Auswahl bezüglich Werbung oder anderer Datennutzungen gebeten werden. Sie können die Verwendung von Werbe-IDs und anderen Informationen im Rahmen der iOS- oder Android-Datenschutzeinstellungen verwalten.</p>"
+      "html": "<p>Die angezeigten Werbeoptionen hängen von Ihrer Region und den Geräteeinstellungen ab.</p>"
     },
     {
       "id": "section-09",
