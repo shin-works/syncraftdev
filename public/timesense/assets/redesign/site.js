@@ -230,36 +230,106 @@ if (timerDemo) {
   });
 }
 
-// All reviews stay in the HTML. Only the moving view needs a second copy.
-const reviewToggle = document.querySelector('.review-toggle');
-if (reviewToggle) {
-  const windowElement = document.querySelector('.review-window');
-  const list = document.getElementById('review-list');
-  const readAll = reviewToggle.textContent;
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const copy = list.cloneNode(true);
-  copy.removeAttribute('id');
-  copy.setAttribute('aria-hidden', 'true');
+// Keep touch and trackpad scrolling native. The two copies provide room to scroll either way.
+const reviewWindow = document.querySelector('.review-window');
+if (reviewWindow) {
+  const list = reviewWindow.querySelector('#review-list');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  function duplicate() {
+    const copy = list.cloneNode(true);
+    copy.removeAttribute('id');
+    copy.setAttribute('aria-hidden', 'true');
+    return copy;
+  }
+  list.before(duplicate());
+  list.after(duplicate());
+  reviewWindow.classList.add('flowing');
+  reviewWindow.tabIndex = 0;
+  reviewWindow.setAttribute('role', 'region');
+  reviewWindow.setAttribute('aria-labelledby', 'reviews-title');
 
+  let span = list.getBoundingClientRect().width;
+  let position = span;
+  let lastScroll = 0;
+  let resumeAt = 0;
+  let drag = null;
+  let visible = true;
+  let frame;
+  let previous = 0;
+
+  function move(next) {
+    if (!span) return;
+    // Keep the same card under the pointer when crossing a seam.
+    position = next;
+    if (position < span / 2) position += span;
+    if (position > span * 1.5) position -= span;
+    if (position !== reviewWindow.scrollLeft) reviewWindow.scrollLeft = position;
+    lastScroll = reviewWindow.scrollLeft;
+  }
+  move(position);
+  new ResizeObserver(() => {
+    const width = list.getBoundingClientRect().width;
+    const progress = span ? position / span : 1;
+    span = width;
+    move(progress * span);
+  }).observe(list);
+
+  function animate(now) {
+    if (previous && now >= resumeAt && !drag && !reviewWindow.matches(':focus-visible, :active, .hovered')) {
+      move(position + span * Math.min(now - previous, 50) / 155000);
+    }
+    previous = now;
+    frame = requestAnimationFrame(animate);
+  }
+  function updateMotion() {
+    cancelAnimationFrame(frame);
+    previous = 0;
+    if (visible && !motion.matches) frame = requestAnimationFrame(animate);
+  }
   if ('IntersectionObserver' in window) {
-    const visibility = new IntersectionObserver(([entry]) => {
-      windowElement.classList.toggle('offscreen', !entry.isIntersecting);
-    });
-    visibility.observe(windowElement);
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      reviewWindow.classList.toggle('offscreen', !visible);
+      updateMotion();
+    }).observe(reviewWindow);
   }
+  motion.addEventListener('change', updateMotion);
+  updateMotion();
 
-  function displayReviews(flow) {
-    if (flow) list.after(copy);
-    else copy.remove();
-    windowElement.classList.toggle('flowing', flow);
-    reviewToggle.textContent = flow ? readAll : reviewToggle.dataset.resume;
-    reviewToggle.setAttribute('aria-expanded', String(!flow));
-    reviewToggle.hidden = motion.matches;
-  }
-
-  reviewToggle.addEventListener('click', () => {
-    displayReviews(!windowElement.classList.contains('flowing'));
+  function pause() { resumeAt = performance.now() + 6000; }
+  reviewWindow.addEventListener('scroll', () => {
+    const left = reviewWindow.scrollLeft;
+    if (left === lastScroll) return;
+    pause();
+    move(left);
   });
-  motion.addEventListener('change', () => displayReviews(!motion.matches));
-  displayReviews(!motion.matches);
+  reviewWindow.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') reviewWindow.classList.add('hovered');
+  });
+  reviewWindow.addEventListener('pointerleave', () => reviewWindow.classList.remove('hovered'));
+  reviewWindow.addEventListener('pointerdown', event => {
+    pause();
+    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    drag = { id: event.pointerId, x: event.clientX };
+    reviewWindow.setPointerCapture(event.pointerId);
+    reviewWindow.classList.add('dragging');
+  });
+  reviewWindow.addEventListener('pointermove', event => {
+    if (drag?.id !== event.pointerId) return;
+    move(position + drag.x - event.clientX);
+    drag.x = event.clientX;
+  });
+  reviewWindow.addEventListener('lostpointercapture', event => {
+    if (drag?.id !== event.pointerId) return;
+    drag = null;
+    reviewWindow.classList.remove('dragging');
+    pause();
+  });
+  reviewWindow.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    const step = span / list.childElementCount;
+    move(position + (event.key === 'ArrowRight' ? step : -step));
+    pause();
+  });
 }

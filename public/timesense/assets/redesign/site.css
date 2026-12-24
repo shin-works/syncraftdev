@@ -206,9 +206,6 @@ html:not([lang=ja]) .clock-pair span { bottom: 10%; padding-block: .6em; }
 /* Reviews use a readable static list until enhanced. */
 .reviews, .reviews::before { background: #eee9ff; }
 .reviews { padding-block: 80px; text-align: center; }
-.review-toggle { border: none; padding: 10px 24px; margin: 24px auto 0; font-size: 15px; }
-.review-toggle::before { content: ''; border: double currentColor; border-width: 0 0 0 10px; height: 13px; }
-.review-toggle[aria-expanded=true]::before { border: solid transparent; border-width: 7px 0 7px 11px; border-left-color: currentColor; height: 0; }
 .review-track { padding: 48px 0; }
 .reviews-grid { max-width: 1080px; width: calc(100% - 2 * var(--page-gutter)); margin: auto; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 40px 34px; align-items: start; }
 .review { margin: 0; position: relative; padding: 29px 32px; text-align: left; background: white; color: var(--ink); border-radius: 32px; --edge: #a088ed; box-shadow: 6px 7px var(--edge); }
@@ -225,19 +222,23 @@ html:not([lang=ja]) .clock-pair span { bottom: 10%; padding-block: .6em; }
 .review-note { font-size: 13px; text-align: center; line-height: 1.85; margin-top: 10px; }
 
 .review-window { overflow: clip; }
-.flowing .review-extra { display: none; }
-.flowing .review-track { width: max-content; display: flex; padding-block: 56px 73px; animation: drift 155s linear infinite; }
+.review-window.flowing {
+  overflow-x: auto; overflow-y: hidden; direction: ltr; cursor: grab;
+  overscroll-behavior-x: contain; scrollbar-width: none;
+  user-select: none; -webkit-user-select: none;
+}
+.review-window.flowing::-webkit-scrollbar { display: none; }
+.review-window.dragging { cursor: grabbing; }
+.review-window:focus-visible { outline: 3px solid var(--ink); outline-offset: -4px; }
+.flowing .review blockquote:has(.review-extra) { max-height: 25em; overflow-y: auto; scrollbar-width: thin; }
+.flowing .review-track { width: max-content; display: flex; padding-block: 56px 73px; }
 .flowing .reviews-grid { display: flex; width: auto; max-width: none; align-items: center; gap: 36px; padding-left: 36px; }
 .flowing .review { width: clamp(300px,32vw,440px); animation: float 6s ease-in-out infinite alternate; }
 .flowing .review:nth-child(even) { top: 20px; animation-delay: -5s; }
 .flowing .review:nth-child(odd) { top: -16px; }
 .flowing .review:nth-child(3n) { animation-delay: -2s; }
-@keyframes drift { to { transform: translateX(-50%); } }
 @keyframes float { from { transform: translateY(-10px); } to { transform: translateY(10px); } }
-.flowing:is(:active, .offscreen) .review-track, .flowing:is(:active, .offscreen) .review { animation-play-state: paused; }
-@media (hover: hover) {
-  .flowing:has(.review:hover) .review-track, .flowing:has(.review:hover) .review { animation-play-state: paused; }
-}
+.flowing:is(:active, .offscreen, .hovered, .dragging, :focus-visible) .review { animation-play-state: paused; }
 
 .developer { padding-block: 110px 60px; }
 .developer .container { display: grid; grid-template-columns: 41% 51%; justify-content: space-between; align-content: center; grid-template-rows: 1fr auto auto; }
