@@ -1,5 +1,10 @@
 /* Progressive enhancement: copy, navigation, FAQ and native audio work without JS. */
 const messages = {
+  it: ["Ascolta", "Ferma", "Riproduzione non riuscita. Riprova."],
+  tr: ["Dinle", "Durdur", "Oynatılamadı. Tekrar deneyin."],
+  ar: ["استمع", "إيقاف", "تعذر التشغيل. حاول مجددًا."],
+  id: ["Putar", "Berhenti", "Gagal memutar. Coba lagi."],
+  pl: ["Posłuchaj", "Zatrzymaj", "Nie udało się odtworzyć. Spróbuj ponownie."],
   ja: ['声をきく', '停止する', '再生できませんでした。もう一度お試しください。'],
   en: ['Listen', 'Stop', 'Could not play. Please try again.'],
   es: ['Escuchar', 'Detener', 'No se pudo reproducir. Inténtalo de nuevo.'],
@@ -76,6 +81,85 @@ for (const card of document.querySelectorAll('.voice-item')) {
   audio.hidden = true;
   update();
 }
+// Leave native controls in place on browsers without dialog support.
+const features = document.querySelector('#features');
+if (features && typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'preview';
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.setAttribute('aria-label', features.dataset.close);
+  close.textContent = '×';
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.append(close);
+  document.body.append(dialog);
+
+  const clearPreview = () => {
+    const media = dialog.querySelector('video, img');
+    if (media instanceof HTMLVideoElement) media.pause();
+    media?.remove();
+    dialog.querySelector('p')?.remove();
+  };
+  dialog.addEventListener('close', () => { if (!dialog.open) clearPreview(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) dialog.querySelector('video')?.pause();
+  });
+
+  for (const screen of document.querySelectorAll('.screen, .theme-item')) {
+    const original = screen.querySelector('video, img');
+    const isMovie = original instanceof HTMLVideoElement;
+    const description = isMovie ? original.getAttribute('aria-label') : original.alt;
+    const trigger = document.createElement('button');
+    trigger.className = 'zoom';
+    trigger.type = 'button';
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    const thumb = isMovie ? document.createElement('img') : original;
+    if (isMovie) {
+      thumb.alt = description;
+      thumb.loading = 'lazy';
+      thumb.width = original.width;
+      thumb.height = original.height;
+      thumb.src = original.poster;
+    }
+    original.replaceWith(trigger);
+    trigger.append(thumb);
+
+    // Keep the localized screenshot available separately from the recording.
+    trigger.addEventListener('click', () => {
+      clearPreview();
+      const image = thumb.cloneNode();
+      image.loading = 'eager';
+      dialog.setAttribute('aria-label', description);
+      dialog.append(image);
+      dialog.showModal();
+    });
+    if (!isMovie) continue;
+
+    const action = screen.closest('article').querySelector('.demo-control');
+    action.hidden = false;
+    action.setAttribute('aria-haspopup', 'dialog');
+    action.addEventListener('click', async () => {
+      clearPreview();
+      const media = original.cloneNode(true);
+      media.removeAttribute('poster');
+      const caption = document.createElement('p');
+      caption.textContent = original.dataset.caption || description;
+      media.addEventListener('error', () => { caption.textContent = action.dataset.error; });
+      ++requestVersion;
+      requestedAudio = null;
+      for (const player of players) player.reset();
+      dialog.setAttribute('aria-label', description);
+      dialog.append(media, caption);
+      dialog.showModal();
+      try {
+        await media.play();
+      } catch (error) {
+        if (error.name !== 'AbortError') caption.textContent = action.dataset.error;
+      }
+    });
+  }
+}
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { requestVersion++; requestedAudio = null; for (const player of players) player.reset(); }
 });
@@ -83,10 +167,44 @@ for (const select of document.querySelectorAll('.language-toggle select')) {
   select.addEventListener('change', () => { if (select.value) location.assign(select.value); });
 }
 
+const header = document.querySelector('.site-header');
+const nav = header.querySelector('nav');
+const menu = document.createElement('button');
+menu.type = 'button';
+menu.className = 'menu';
+menu.setAttribute('aria-label', nav.getAttribute('aria-label'));
+nav.id = 'section-links';
+menu.setAttribute('aria-controls', nav.id);
+const closeMenu = () => menu.setAttribute('aria-expanded', 'false');
+closeMenu();
+header.append(menu);
+menu.addEventListener('click', () => {
+  if (menu.getAttribute('aria-expanded') === 'true') return closeMenu();
+  menu.setAttribute('aria-expanded', 'true');
+  nav.querySelector('a').focus({preventScroll: true});
+});
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) closeMenu();
+});
+document.addEventListener('focusin', event => {
+  if (!header.contains(event.target)) closeMenu();
+});
+header.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    closeMenu();
+    menu.focus();
+  }
+});
+
 // A quiet, user-controlled illustration: no autoplay, audio, or running clock.
 const timerDemo = document.querySelector('.hero-timer-control');
 if (timerDemo) {
   const remaining = {
+    it: minutes => `Ancora ${minutes} minuti!`,
+    tr: minutes => `${minutes} dakika kaldı!`,
+    ar: minutes => `بقي ${minutes} دقيقة`,
+    id: minutes => `${minutes} menit lagi!`,
+    pl: minutes => `Zostało ${minutes} min!`,
     ja: minutes => `あと${minutes}分だよ`,
     en: minutes => `${minutes} minutes left!`,
     es: minutes => `¡Quedan ${minutes} minutos!`,
@@ -110,4 +228,38 @@ if (timerDemo) {
     timerDemo.querySelector('.timer-readout').textContent = `${String(minutes).padStart(2, '0')}:00`;
     bubble.textContent = stage === 0 ? initialMessage : describe(minutes);
   });
+}
+
+// All reviews stay in the HTML. Only the moving view needs a second copy.
+const reviewToggle = document.querySelector('.review-toggle');
+if (reviewToggle) {
+  const windowElement = document.querySelector('.review-window');
+  const list = document.getElementById('review-list');
+  const readAll = reviewToggle.textContent;
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const copy = list.cloneNode(true);
+  copy.removeAttribute('id');
+  copy.setAttribute('aria-hidden', 'true');
+
+  if ('IntersectionObserver' in window) {
+    const visibility = new IntersectionObserver(([entry]) => {
+      windowElement.classList.toggle('offscreen', !entry.isIntersecting);
+    });
+    visibility.observe(windowElement);
+  }
+
+  function displayReviews(flow) {
+    if (flow) list.after(copy);
+    else copy.remove();
+    windowElement.classList.toggle('flowing', flow);
+    reviewToggle.textContent = flow ? readAll : reviewToggle.dataset.resume;
+    reviewToggle.setAttribute('aria-expanded', String(!flow));
+    reviewToggle.hidden = motion.matches;
+  }
+
+  reviewToggle.addEventListener('click', () => {
+    displayReviews(!windowElement.classList.contains('flowing'));
+  });
+  motion.addEventListener('change', () => displayReviews(!motion.matches));
+  displayReviews(!motion.matches);
 }

@@ -1,6 +1,6 @@
 {
   "ja": {
-    "h1": "知育時計アプリ 子どもが\"時間を感じて\"動く",
+    "h1": "知育時計アプリ 子どもが 時間を感じて 自分で動く。",
     "subtitle": "知育時計 × 声かけタイマーで 子どもの「時間感覚」と「自立」を育てる",
     "title": "TimeSense - 子どもが\"時間を感じて\"動く、知育時計 × 声かけタイマーアプリ",
     "metadata": [
@@ -47,13 +47,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -72,18 +72,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "pt-BR",
-        "href": "https://syncraft.dev/timesense/pt-br/"
-      },
-      {
-        "rel": "alternate",
         "hreflang": "ko",
         "href": "https://syncraft.dev/timesense/ko/"
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hant",
-        "href": "https://syncraft.dev/timesense/zh-hant/"
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
@@ -92,22 +87,55 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "x-default",
         "href": "https://syncraft.dev/timesense/"
       }
     ],
     "headings": [
-      "知育時計アプリ 子どもが\"時間を感じて\"動く",
+      "知育時計アプリ 子どもが 時間を感じて 自分で動く。",
+      "「早くして！」って、今日も言っちゃった。",
       "TimeSenseとは？",
-      "朝のバタバタ、思わず出ちゃうこんなセリフ…",
       "TimeSenseの特徴",
-      "今何時？あと○分？がひと目でわかる",
-      "キャラが声でサポート",
-      "朝・夜・宿題でキャラを切り替え",
-      "活用シーン",
-      "「早くして！」の代わりに",
-      "集中スイッチON",
-      "時間の切り替えに",
+      "毎日の声かけを、キャラクターにおまかせ。",
+      "自分でできる、が増えていく。",
+      "「急いで！」を、楽しい音楽に。",
+      "わが家だけの、声かけタイマー。",
+      "朝の支度から、おやすみまで。",
+      "朝の身支度",
+      "宿題を始めるとき",
+      "遊びの切り替え",
+      "寝る前の準備",
+      "ユーザーの声",
       "声かけサンプル",
       "無料で使える4体のキャラクター",
       "TimeSense+ シーンに合わせた声かけ",
@@ -138,18 +166,21 @@
     ],
     "paragraphs": [
       "知育時計 × 声かけタイマーで 子どもの「時間感覚」と「自立」を育てる",
-      "もう「早くして！」を何度も言わなくても大丈夫。 朝のバタバタもキャラクターの声かけでスムーズに。 TimeSenseは、忙しさの中でも、親子にちょっとした“余白”と“笑顔”を届ける、\"育児のパートナー\"アプリです。 『アナログ時計と残り時間の視覚的な表現』と、『個性豊かなキャラクターによる声かけ』で、子どもの\"時間感覚\"と\"自ら動く力\"を自然に育みます。",
-      "TimeSenseの画面と声かけ設計は、子どもの成長や心理学の研究結果に基づいています。",
-      "知育デザインのアナログ時計＋タイマー表示で、残り時間がパッとわかる",
-      "パパやママ・保護者の代わりに、キャラクターが残り時間や行動を声かけしてサポート",
-      "時間帯やシーンに応じたキャラや音声を選べるから、子どもも飽きずに続けられる",
-      "残り時間とキャラの声で、朝の支度がスムーズに。何度も声をかける必要がなくなり、子どもと過ごす時間がより穏やかに。",
-      "タイマーで区切ることで、やる気もメリハリもアップ。「あと5分！」というキャラクターの声かけが、子どもの集中力を高めます。",
-      "まだまだ切り替えが苦手なのは成長段階の子どもたちには当たり前。ゲーム・遊び・お片付け等の切り替えをシーンに合わせてサポートします。",
-      "お子様のお好みや性格に合わせてキャラ音声を選択できます。シンプルな残り時間アナウンスと、シーンに合わせた多彩な音声も。「あと〇分」や”行動を促す声かけ”を行ってくれます。",
+      "ほんとは、何度も急かしたくない。でも、子どもにとって「あと5分」って、どれくらい？",
+      "TimeSenseは、子どものための知育時計と声かけタイマーです。時計の針と小さくなる色の面で、残り時間が見えます。「あと○分だよ」と、好きなキャラクターが声をかけてくれるから、子どもが自分で時計を見て、次のことを始めるきっかけに。",
+      "「あと10分だよ」「着替えは終わったかな？」。残り時間や行動を、キャラクターが声でお知らせします。時間の経過がひと目でわかる時計とタイマー、生活シーンに合わせた声かけで、子どもの時間感覚と自分で行動する力を育みます。",
+      "曜日や時間を設定して、毎日のやることをルーティンに。キャラクターの声かけとやることリストで、朝の支度や寝る前の準備をサポートします。ごほうびのスタンプを集めながら、楽しく習慣づくりができます。",
+      "タイマーの終了が近づくと、音楽が切り替わり、キャラクターも走り出します。お片付けやお出かけ前の準備も、音楽に合わせて楽しくラストスパート。時間を意識して行動するきっかけをつくります。",
+      "家族の声を録音して、タイマーの声かけに。子どもの名前を呼んだり、励ましの言葉を届けたり。聞き慣れた大好きな人の声で、毎日の生活をサポートできます。",
+      "「出発まであと20分」。着替え、歯みがき、持ち物の準備。ひとつ終わるたびに、自分でリストにチェック。",
+      "「まずは10分、一緒にやろう」。タイマーの色がなくなるまで、算数のプリントに挑戦。ひと区切りついたら休憩です。",
+      "ゲームやブロックを始める前に、終わる時間を約束。「あと5分」の声が聞こえたら、最後のひと遊びをしてお片付け。",
+      "パジャマに着替えて、歯をみがいたら、絵本の時間。スタンプをひとつ押して、おやすみなさい。",
+      "ストアに寄せられた個人の感想を、一部抜粋して掲載しています。スペイン語のApp Storeレビューは日本語に翻訳し、Google Playのレビューはストアの日本語訳を掲載しています。写真はイメージです。",
+      "キャラクターごとに、話し方も性格もいろいろ。お子さまと一緒に、お気に入りの声を探してみてください。",
       "Luma・Pico・Milo・Totoの基本の声かけが使えます。LumaとPicoのサンプルを、下のボタンから試聴できます。",
       "プレミアムでは、基本の声かけに加えて、朝の支度・宿題・寝る時間などのシーンに合わせた音声が使えます。",
-      "まずは無料で体験可能！プレミアムな「Timesense+」では広告なし＆シーンに合わせた多彩なキャラ音声がすべて使えます。",
+      "まずは無料で体験可能！プレミアムな「TimeSense+」では広告なし＆シーンに合わせた多彩なキャラ音声がすべて使えます。",
       "このアプリは、時間の切り替えが苦手な息子と忙しい朝の時間にいつもバタバタしていた私たち夫婦が、少しでも笑顔で1日を始められるように…という想いから生まれました。",
       "「あと○分」が感覚でわかるように。かわいいキャラたちが、親の代わりにやさしく声をかけてくれます。",
       "あなたの声を代弁してくれる\"育児の相棒\"です。",
@@ -216,6 +247,21 @@
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "朝の苦痛な時間がやわらぎました 子育てしていて、朝の時間はどうしても早くしろー！といいがち。いままで標準のタイマーを使っていましたが、子供を急かしている感じがして少し嫌でした。でも、このアプリを使ったら可愛いキャラで声かけしてくれるし、子どもたちも面白がってくれます。今後も使っていこうと思います！",
+      "このアプリがあって本当によかった！ このアプリのおかげで、娘が時間を理解し、毎日のことに楽しく取り組めるよう手助けできました。前は大混乱だったことが、今では娘がとても楽しみにしている素敵な習慣になりました！こんなに役に立つツールを作ってくれて、ありがとうございます。",
+      "使いやすい 6、5歳の子供を持つ母です。時間も細かく設定でき、何より機能がシンプルで使いやすい。突然タイマーが鳴るのでなく、カウントダウンを残り10秒でいれてくれるので、子供もタイマーが鳴る心の準備ができていいです。ゲームをだらだらやることが無くなりました！",
+      "素晴らしいアプリです。私はADHDなのですが、このアプリのおかげで活動がとても楽になりました。以前は、なかなか始められず、すぐに気が散ってしまっていました。本当におすすめです。",
+      "タイマー機能とスタンプカード最高！ 出会えてよかったアプリです！娘は保育園に通って３年になりますが、ずっとマイペースで全く急ぐ気なし…。ご飯→着替えなどの行動の切り替えのタイミングで遊んでしまったり、ご飯を食べるの自体も遅く、怒っても変わらないのに怒ってばかりでした。そんな我が家にはこのアプリのタイマー機能は忙しい朝の味方です！ご飯の後半、着替えなどやってほしいことがあるタイミングでタイマー起動。程よいタイミングで可愛らしい動物が声かけしてくれます。最後の1分は天国と地獄が流れてさらに急ぐ気持ちになれます。タイマーが終わるとスタンプが押せます！子供ってスタンプもらうの集めるの好きですよね。娘にはそれがはまり、かなり助けられました。素敵なアプリを作ってくださりありがとうございます！！！",
+      "全体的に、このアプリは最高です！今まで試したどのビジュアルタイマーよりも優れています。キャラクターやバーチャルステッカー、そして特にキャラクターのカウントダウン音声が気に入っています。",
+      "みやすくて３歳の子供にも効果的 毎日使っており、これがあると頑張ってお片付けや身支度してくれます。〔中略〕とても良いアプリなので課金しましたので今後もとても期待しています。",
+      "ABAクライアントとの使用に最適です"
+    ],
+    "review_languages": [
+      "日本語",
+      "スペイン語",
+      "英語"
     ]
   },
   "en": {
@@ -266,13 +312,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -291,13 +337,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -306,8 +357,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -317,16 +388,19 @@
     ],
     "headings": [
       "Visual Timer for Kidswith Voice Reminders",
+      "I said “Hurry up!” again today.",
       "What is TimeSense?",
-      "Everyday Chaos,Familiar Words...",
       "Features of TimeSense",
-      "See the time.Feel the countdown.",
-      "CharacterVoice Support",
-      "Character Switchingfor Morning, Evening, Homework",
-      "Use Cases",
-      "\"Hurry Up!\"Replacement",
-      "Concentration Switch ON",
-      "Smooth Transitions",
+      "Let a favorite characterdo the reminding.",
+      "More things I can doall by myself.",
+      "Swap “Hurry up!”for a favorite tune.",
+      "A timer withyour family’s voices.",
+      "From breakfast to bedtime",
+      "Getting ready",
+      "Homework",
+      "Wrapping up play",
+      "Bedtime",
+      "User reviews",
       "Voice Samples",
       "Four characters, free to use",
       "TimeSense+ Voices for everyday moments",
@@ -357,14 +431,17 @@
     ],
     "paragraphs": [
       "A gentle visual timerthat helps kids manage morning routines, bedtime,and smooth transitions.",
-      "TimeSense is a visual timer for kids designed to make daily routines easier. By showing how much time is left and providing calm voice reminders, it helps children handle transitions, morning routines, and bedtime more smoothly.",
-      "TimeSense was designed with insights from child psychology and developmental research—to support kids in a way that feels natural and engaging.",
-      "The analog clock + timer display allows you to see the remaining time at a glance.",
-      "Characters speak gently in place of parents—guiding children through countdowns and next steps.",
-      "Switch characters by time of day—morning, homework, or bedtime—keeping routines fresh and fun.",
-      "Let the timer and characters take over the morning rush—no more repeating “Hurry up!”",
-      "“5 minutes left!”—hearing it from a character boosts focus and motivation.",
-      "Struggling with transitions is normal. TimeSense guides kids gently through changes—like cleaning up or moving from play to study.",
+      "I wish I didn’t have to keep rushing them.But how long does “five more minutes” feel to a child?",
+      "How long do I have? What comes next? An analog clock and a shrinking circle of color show how much time is left. A favorite character gives a gentle reminder when it’s time to get dressed or put the toys away.",
+      "“Ten minutes left!” “Are you dressed yet?” Characters say how much time is left and what to do next. With a clock, a visual timer and reminders for everyday activities, kids get a feel for time and practice starting on their own.",
+      "Choose days and times to turn everyday tasks into a routine. Voice reminders and a checklist help kids get ready for school or bed. Collecting stickers along the way makes building habits fun.",
+      "As the timer winds down, the music changes and a character starts running. Kids can tidy up or get ready to go to the beat, with a playful cue that time is almost up.",
+      "Record someone in the family calling your child by name or cheering them on. A familiar voice can guide them through the day.",
+      "“Twenty minutes until we leave!” Get dressed, brush teeth and check the school bag. Tick off each task as it’s done.",
+      "“Let’s try ten minutes together.” Tackle a few sums as the color shrinks, then take a break.",
+      "Agree on a stopping time before starting a game. With five minutes left, kids can choose one last thing to do.",
+      "Pajamas, teeth, then a story. Add one last sticker and say goodnight.",
+      "Selected store reviews reflect individual experiences. Translations and paraphrases are based on the available store text. Photos are illustrative.",
       "Choose voice samples that match your child’s mood and needs. From basic countdowns to playful encouragement—each voice is designed to help kids take action smoothly.",
       "Basic voice reminders from Luma, Pico, Milo and Toto are included for free. Listen to samples from Luma and Pico below.",
       "Premium adds scene-specific voices for getting ready, homework, bedtime and more, alongside the basic reminders.",
@@ -399,7 +476,7 @@
       "Please note",
       "In all of these cases, data is not shared automatically.",
       "If you are using the same store account, you may be able to restore your TimeSense+ purchase. Please try Restore Purchases in the app.",
-      "Profile data, stamp progress, and similar data cannot be restored.",
+      "Profile data, collected stickers, and similar data cannot be restored.",
       "If your data appears to be missing or you are unsure what happened, please contact us through the in-app App Feedback menu.",
       "A. You can use TimeSense for free, but some features are available with TimeSense+.",
       "TimeSense includes core timer features in the free version, and we also offer the paid TimeSense+ plan for families who want more flexibility.",
@@ -426,14 +503,29 @@
       "A. Your device settings or the app settings may be affecting playback. TimeSense offers character voice guidance and sound effects. In most cases, missing audio is caused by device settings or in-app sound settings. Things to check Make sure your device is not in silent mode or mute mode Make sure your device is not connected to Bluetooth earphones or speakers Tap the gear icon on the main screen, open Sound Settings, and confirm that voice guidance and sound effects are not turned OFF If your selected language requires a voice pack, try again with a stable internet connection Please note Some languages may not yet support voice guidance Downloading a voice pack requires an internet connection If it still does not work If the issue continues after these checks, please contact us through the in-app App Feedback menu. Device model OS version App version Selected language",
       "A. Your device power-saving settings may be stopping the app automatically. TimeSense is designed to stay stable while a timer is running, but on some Android devices, aggressive battery settings can restrict the app in the background. Things to check Make sure Battery Saver or Low Power Mode is not enabled Make sure TimeSense is excluded from battery optimization Make sure background activity is allowed for the app If you use an Android device Some manufacturers apply stronger battery control than usual. This can happen more often on devices from Samsung Electronics, Xiaomi Corporation, and OPPO. Please note This issue is less common on iPhone and iPad Android setting names may differ depending on the manufacturer If it still does not work If the issue continues after these checks, please contact us through the in-app App Feedback menu. Device model OS version App version What happened when the timer stopped (for example, how many minutes had passed)",
       "A. Your device notification or battery settings may be affecting delivery. TimeSense can send notifications at the times you set. In most cases, missing notifications are caused by device-side restrictions. Things to check Make sure notifications are allowed for TimeSense in your device settings Make sure Do Not Disturb or Focus mode is not active Make sure Battery Saver or Low Power Mode is not enabled If you use an Android device Battery optimization or background restrictions may delay or block notifications. The exact setting names may vary by manufacturer. Please note TimeSense notifications are affected not only by the app, but also by your device settings. On Android, behavior can vary by model. If it still does not work If the issue continues after these checks, please contact us through the in-app App Feedback menu. Device model OS version App version The time you set for the notification What happened when the notification did not arrive",
-      "A. At the moment, TimeSense stores data separately on each device and does not support sync between devices. To keep the app safe and privacy-friendly for young children, TimeSense does not use account registration or cloud sync. Your data is stored only on the device you are using. Data that is not currently synced Profile settings Stamp card progress Routine settings Other app settings Please note In all of these cases, data is not shared automatically. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (different devices) Data transfer when changing devices About purchases If you are using the same store account, you may be able to restore your TimeSense+ purchase. Please try Restore Purchases in the app. Profile data, stamp progress, and similar data cannot be restored. If it still does not work If your data appears to be missing or you are unsure what happened, please contact us through the in-app App Feedback menu. Device model OS version App version What you are seeing",
-      "A. You can use TimeSense for free, but some features are available with TimeSense+. TimeSense includes core timer features in the free version, and we also offer the paid TimeSense+ plan for families who want more flexibility. What you can do in the free version Basic timer features Character voice guidance Routine feature (with some limits) Profile feature (with some limits) Stamp card feature Ads may be shown in the free version. What you can do with TimeSense+ Use multiple profiles Increase the number of saved routines Unlock some feature limits Reduce or hide ads Access future premium features Recommendation We recommend starting with the free version and upgrading to TimeSense+ if it feels like a good fit for your child. Please check the in-app purchase screen for the latest details.",
+      "A. At the moment, TimeSense stores data separately on each device and does not support sync between devices. To keep the app safe and privacy-friendly for young children, TimeSense does not use account registration or cloud sync. Your data is stored only on the device you are using. Data that is not currently synced Profile settings Reward Chart progress Routine settings Other app settings Please note In all of these cases, data is not shared automatically. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (different devices) Data transfer when changing devices About purchases If you are using the same store account, you may be able to restore your TimeSense+ purchase. Please try Restore Purchases in the app. Profile data, collected stickers, and similar data cannot be restored. If it still does not work If your data appears to be missing or you are unsure what happened, please contact us through the in-app App Feedback menu. Device model OS version App version What you are seeing",
+      "A. You can use TimeSense for free, but some features are available with TimeSense+. TimeSense includes core timer features in the free version, and we also offer the paid TimeSense+ plan for families who want more flexibility. What you can do in the free version Basic timer features Character voice guidance Routine feature (with some limits) Profile feature (with some limits) Reward Chart Ads may be shown in the free version. What you can do with TimeSense+ Use multiple profiles Increase the number of saved routines Unlock some feature limits Reduce or hide ads Access future premium features Recommendation We recommend starting with the free version and upgrading to TimeSense+ if it feels like a good fit for your child. Please check the in-app purchase screen for the latest details.",
       "A. Your purchase may not have been reflected yet, or you may be signed in with a different store account. If premium features are not available after purchase, the purchase status may not have synced correctly yet. Things to check Make sure you are signed in with the same store account that was used for the purchase Try Restore Purchases from the TimeSense+ menu in the app Check your internet connection, restart the app, and try again after a few minutes Please note Because the stores are different, purchase information cannot be shared across platforms. iPhone → Android device change Android → iPhone device change If it still does not work If the issue continues after these checks, please contact us through the in-app App Feedback menu. Device model OS version App version Purchased plan name Purchase date and time, if known",
       "A. Subscriptions must be canceled from your app store account, not from inside the app. TimeSense subscriptions are managed by the App Store or Google Play. They cannot be canceled from within the TimeSense app itself. If you use iPhone or iPad Open the Settings app Tap your Apple Account at the top of the screen Select Subscriptions Select TimeSense Tap Cancel Subscription If you use Android Open Google Play Store Tap your account icon in the top-right corner Select Payments & subscriptions Select Subscriptions Select TimeSense Tap Cancel subscription Please note Deleting the app does not cancel the subscription After cancellation, you can continue using it until the current billing period ends Once canceled, the subscription will not renew automatically next time"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "As a parent, I’m always saying “Hurry up!” in the morning. I used to use the regular timer but I didn’t like how it felt like I was rushing the kids. Now cute characters do the reminding and the kids find it funny. We’ll keep using it!",
+      "This app has helped me teach my daughter about time and brought so much joy to her activities. What used to be chaos is now a wonderful ritual she loves! Thank you for creating such a valuable tool.",
+      "My children are six and five. I can set the time precisely and it’s so simple to use. Instead of the timer ringing out of the blue, it counts down the last ten seconds, so the kids are ready. They no longer drag out game time!",
+      "Wonderful app. I have ADHD and it’s made activities so much easier for me. Before, it was hard to get started and I’d quickly get distracted. I really recommend it.",
+      "The timer is our ally on busy mornings! I start it toward the end of breakfast or when it’s time to get dressed. Cute animals speak up at just the right moment. The cancan in the last minute gets us moving even faster. Then we can add a sticker! Kids love collecting them. My daughter really took to it and it’s helped so much.",
+      "Overall, this app is fantastic! Better than any visual timer I’ve tried. I love the characters, virtual stickers and especially the characters’ spoken countdown.",
+      "We use it every day. With it, my child makes an effort to tidy up and get ready. […] It’s such a good app that I paid for it. I’m looking forward to what comes next.",
+      "Great for use with ABA clients."
+    ],
+    "review_languages": [
+      "Japanese",
+      "Spanish",
+      "English"
     ]
   },
   "es": {
@@ -484,13 +576,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -509,13 +601,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -524,8 +621,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -535,16 +652,19 @@
     ],
     "headings": [
       "Temporizador visual infantilcon recordatorios de voz",
+      "Hoy volví a decir «¡Date prisa!».",
       "¿Qué es TimeSense?",
-      "El caos de cada día,las frases de siempre...",
       "Funciones de TimeSense",
-      "Mira el tiempo.Siente la cuenta atrás.",
-      "Apoyo con vocesde personajes",
-      "Cambio de personajespara mañana, deberes y noche",
-      "Casos de uso",
-      "Sustituye el\"¡Date prisa!\"",
-      "Concentración activada",
-      "Transiciones suaves",
+      "Su personaje favoritose lo recuerda.",
+      "Cada día hago máspor mi cuenta.",
+      "Cambia el «¡Rápido!»por música.",
+      "Un temporizador conla voz de tu familia.",
+      "Desde el desayuno hasta la noche",
+      "Antes de salir",
+      "Los deberes",
+      "Al terminar de jugar",
+      "Antes de dormir",
+      "Opiniones",
       "Muestras de voz",
       "Cuatro personajes gratuitos",
       "TimeSense+ Voces para cada momento",
@@ -575,14 +695,17 @@
     ],
     "paragraphs": [
       "Un apoyo amable para la rutina de la mañana,la hora de dormir y esos cambios de actividadque a veces cuestan tanto.",
-      "TimeSense es un temporizador visual para peques pensado para hacer más llevaderas las rutinas diarias. Muestra claramente cuánto tiempo queda y ofrece avisos de voz tranquilos para acompañar mejor las transiciones, la mañana y la hora de dormir.",
-      "TimeSense se diseñó tomando como referencia la psicología infantil y el desarrollo evolutivo, para apoyar a los peques de una forma natural y cercana.",
-      "El reloj analógico junto al temporizador permite entender de un vistazo cuánto falta.",
-      "Los personajes hablan con suavidad en lugar de los padres y ayudan a avanzar paso a paso con la cuenta atrás.",
-      "Puedes elegir voces distintas según el momento del día para que la rutina siga siendo fresca y entretenida.",
-      "Deja que el temporizador y los personajes acompañen la mañana para no repetir lo mismo una y otra vez.",
-      "Escuchar \"quedan 5 minutos\" con una voz de personaje ayuda a subir la motivación y el enfoque.",
-      "Cambiar de actividad cuesta, y eso es normal. TimeSense ayuda con suavidad al pasar de jugar a recoger o estudiar.",
+      "No quiero meterle prisa a cada rato.Pero ¿cuánto son «cinco minutos más» para un niño?",
+      "¿Cuánto tiempo queda? ¿Qué toca ahora? El reloj y el círculo de color que se va haciendo más pequeño muestran el tiempo que queda. El personaje favorito de tu peque le avisa cuando toca vestirse o recoger los juguetes.",
+      "«¡Quedan diez minutos!», «¿Ya te has vestido?». Los personajes anuncian el tiempo y los pasos que siguen. El reloj, el temporizador visual y los avisos cotidianos ayudan a los peques a entender el tiempo y actuar por su cuenta.",
+      "Elige los días y las horas para crear rutinas. Las voces y la lista de tareas acompañan a los peques por las mañanas y antes de dormir. Coleccionar pegatinas hace más divertido adquirir hábitos.",
+      "Cuando queda poco tiempo, cambia la música y el personaje empieza a correr. Recoger o prepararse para salir al ritmo de la música les ayuda a notar que se acerca el final.",
+      "Graba a alguien de la familia llamando a tu peque por su nombre o dándole ánimos. Una voz querida y familiar le acompaña a lo largo del día.",
+      "«¡Salimos en 20 minutos!». Vestirse, lavarse los dientes y revisar la mochila. Cada paso se marca en la lista.",
+      "«Probemos juntos diez minutos». Hacer unas sumas mientras se reduce el color y luego descansar.",
+      "Acordad cuándo parar antes de empezar a jugar. Al oír «quedan cinco minutos» se puede elegir un último juego.",
+      "Pijama, dientes y cuento. Una última pegatina y a dormir.",
+      "Experiencias personales seleccionadas de las tiendas. Se incluyen traducciones y adaptaciones del texto disponible. Fotos ilustrativas.",
       "Elige las voces que mejor encajen con el momento y las necesidades de tu peque. Desde cuentas atrás básicas hasta mensajes de ánimo, cada voz está pensada para ayudar a pasar a la acción con naturalidad.",
       "Los avisos básicos de Luma, Pico, Milo y Toto son gratuitos. Escucha las muestras de Luma y Pico a continuación.",
       "Premium añade voces para prepararse por la mañana, hacer los deberes, irse a dormir y otras situaciones, además de los avisos básicos.",
@@ -617,7 +740,7 @@
       "Ten en cuenta",
       "En todos estos casos, los datos no se comparten automáticamente.",
       "Si utilizas la misma cuenta de la tienda, es posible que puedas restaurar la compra de TimeSense+. Prueba Restaurar compras dentro de la app.",
-      "Los perfiles, los sellos y otros datos similares no se pueden restaurar.",
+      "Los perfiles, las pegatinas y otros datos similares no se pueden restaurar.",
       "Si parece que faltan datos o no tienes claro qué ha pasado, contáctanos desde el menú de comentarios de la app.",
       "A. Puedes usar TimeSense gratis, pero algunas funciones están disponibles con TimeSense+.",
       "TimeSense incluye las funciones básicas del temporizador en la versión gratuita, y también ofrecemos el plan de pago TimeSense+ para familias que necesitan más flexibilidad.",
@@ -644,14 +767,29 @@
       "A. La causa puede estar en la configuración del dispositivo o de la app. TimeSense ofrece guía de voz y efectos de sonido con personajes. En la mayoría de los casos, la falta de sonido se debe a ajustes del dispositivo o de la propia app. Qué comprobar Comprueba que el dispositivo no esté en modo silencio Comprueba que no esté conectado a auriculares o altavoces Bluetooth Abre Ajustes de sonido desde el icono de engranaje y confirma que la guía de voz y los efectos no estén en OFF Si el idioma elegido requiere un paquete de voz, vuelve a intentarlo con una conexión estable Ten en cuenta Algunos idiomas todavía no tienen soporte de voz La descarga del paquete de voz requiere conexión a internet Si el problema continúa Si no mejora, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Idioma que estás usando",
       "A. Es posible que los ajustes de ahorro de energía del dispositivo estén cerrando la app automáticamente. TimeSense está diseñado para funcionar de forma estable mientras el temporizador está en marcha, pero en algunos dispositivos Android la configuración de batería puede limitar la app en segundo plano. Qué comprobar Comprueba que el modo de ahorro de energía no esté activado Comprueba que TimeSense no esté sujeto a optimización de batería Comprueba que la actividad en segundo plano esté permitida Si usas Android Algunos fabricantes aplican un control de batería más agresivo. Esto puede ocurrir con más frecuencia en dispositivos de Samsung Electronics, Xiaomi Corporation y OPPO. Ten en cuenta Este problema es menos frecuente en iPhone y iPad Los nombres de los ajustes pueden variar según el fabricante Si el problema continúa Si no mejora, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Qué ocurrió cuando se detuvo el temporizador",
       "A. La configuración de notificaciones o batería del dispositivo puede estar afectando la entrega. TimeSense puede enviar notificaciones a la hora que configures. En la mayoría de los casos, las notificaciones que no llegan se deben a restricciones del dispositivo. Qué comprobar Comprueba que TimeSense tenga permisos de notificación Comprueba que No molestar o el modo Concentración no estén activos Comprueba que el modo de ahorro de energía no esté activado Si usas Android La optimización de batería o las restricciones en segundo plano pueden retrasar o bloquear las notificaciones. Los nombres de los ajustes varían según el fabricante. Ten en cuenta Las notificaciones de TimeSense dependen tanto de la app como de la configuración del dispositivo. En Android, el comportamiento puede variar según el modelo. Si el problema continúa Si no mejora, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Hora configurada para la notificación Qué ocurrió cuando no llegó",
-      "A. Actualmente, TimeSense guarda los datos por separado en cada dispositivo y no ofrece sincronización entre dispositivos. Para mantener la app segura y respetuosa con la privacidad de los niños, TimeSense no utiliza cuentas ni sincronización en la nube. Los datos se guardan solo en el dispositivo que estás usando. Datos que no se sincronizan actualmente Ajustes de perfil Progreso de la tarjeta de sellos Rutinas guardadas Otros ajustes de la app Ten en cuenta En todos estos casos, los datos no se comparten automáticamente. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (dispositivos distintos) Cambio de dispositivo Sobre las compras Si utilizas la misma cuenta de la tienda, es posible que puedas restaurar la compra de TimeSense+. Prueba Restaurar compras dentro de la app. Los perfiles, los sellos y otros datos similares no se pueden restaurar. Si el problema continúa Si parece que faltan datos o no tienes claro qué ha pasado, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Qué está ocurriendo",
-      "A. Puedes usar TimeSense gratis, pero algunas funciones están disponibles con TimeSense+. TimeSense incluye las funciones básicas del temporizador en la versión gratuita, y también ofrecemos el plan de pago TimeSense+ para familias que necesitan más flexibilidad. Qué puedes hacer con la versión gratuita Funciones básicas del temporizador Guía de voz con personajes Rutinas (con algunas limitaciones) Perfiles (con algunas limitaciones) Tarjeta de sellos La versión gratuita puede mostrar anuncios. Qué puedes hacer con TimeSense+ Usar varios perfiles Aumentar el número de rutinas guardadas Desbloquear algunos límites de funciones Reducir u ocultar anuncios Acceder a futuras funciones premium Sugerencia Te recomendamos empezar con la versión gratuita y considerar TimeSense+ si ves que encaja bien con tu hijo. Consulta la pantalla de compra dentro de la app para ver los detalles más recientes.",
+      "A. Actualmente, TimeSense guarda los datos por separado en cada dispositivo y no ofrece sincronización entre dispositivos. Para mantener la app segura y respetuosa con la privacidad de los niños, TimeSense no utiliza cuentas ni sincronización en la nube. Los datos se guardan solo en el dispositivo que estás usando. Datos que no se sincronizan actualmente Ajustes de perfil Progreso de la tabla de recompensas Rutinas guardadas Otros ajustes de la app Ten en cuenta En todos estos casos, los datos no se comparten automáticamente. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (dispositivos distintos) Cambio de dispositivo Sobre las compras Si utilizas la misma cuenta de la tienda, es posible que puedas restaurar la compra de TimeSense+. Prueba Restaurar compras dentro de la app. Los perfiles, las pegatinas y otros datos similares no se pueden restaurar. Si el problema continúa Si parece que faltan datos o no tienes claro qué ha pasado, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Qué está ocurriendo",
+      "A. Puedes usar TimeSense gratis, pero algunas funciones están disponibles con TimeSense+. TimeSense incluye las funciones básicas del temporizador en la versión gratuita, y también ofrecemos el plan de pago TimeSense+ para familias que necesitan más flexibilidad. Qué puedes hacer con la versión gratuita Funciones básicas del temporizador Guía de voz con personajes Rutinas (con algunas limitaciones) Perfiles (con algunas limitaciones) Tabla de recompensas La versión gratuita puede mostrar anuncios. Qué puedes hacer con TimeSense+ Usar varios perfiles Aumentar el número de rutinas guardadas Desbloquear algunos límites de funciones Reducir u ocultar anuncios Acceder a futuras funciones premium Sugerencia Te recomendamos empezar con la versión gratuita y considerar TimeSense+ si ves que encaja bien con tu hijo. Consulta la pantalla de compra dentro de la app para ver los detalles más recientes.",
       "A. Es posible que la compra aún no se haya reflejado o que hayas iniciado sesión con otra cuenta de la tienda. Si las funciones premium no aparecen después de la compra, es posible que el estado de la compra aún no se haya sincronizado correctamente. Qué comprobar Asegúrate de usar la misma cuenta de la tienda con la que hiciste la compra Prueba Restaurar compras desde el menú TimeSense+ de la app Comprueba la conexión, reinicia la app y vuelve a intentarlo unos minutos después Ten en cuenta Como las tiendas son distintas, la información de compra no puede compartirse entre plataformas. Cambio de iPhone a Android Cambio de Android a iPhone Si el problema continúa Si no mejora, contáctanos desde el menú de comentarios de la app. Modelo del dispositivo Versión del sistema operativo Versión de la app Nombre del plan comprado Fecha y hora de la compra, si las conoces",
       "A. Las suscripciones deben cancelarse desde la cuenta de tu tienda, no desde la app. Las suscripciones de TimeSense se gestionan desde App Store o Google Play. No se pueden cancelar desde la propia app. Si usas iPhone o iPad Abre la app Ajustes Toca tu cuenta de Apple en la parte superior Selecciona Suscripciones Selecciona TimeSense Elige Cancelar suscripción Si usas Android Abre Google Play Store Toca el icono de tu cuenta en la esquina superior derecha Selecciona Pagos y suscripciones Selecciona Suscripciones Selecciona TimeSense Elige Cancelar suscripción Ten en cuenta Eliminar la app no cancela la suscripción Tras cancelar, podrás seguir usándola hasta que termine el periodo actual Una vez cancelada, no se renovará automáticamente en el siguiente ciclo"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "Por las mañanas siempre acabo diciendo «¡Rápido!». Usaba el temporizador normal, pero no me gustaba sentir que metía prisa a mis hijos. Ahora unos personajes adorables les avisan y a ellos les hace gracia. ¡Seguiremos usándola!",
+      "Gracias a esta aplicación he podido ayudar a mi hija a comprender el tiempo, a desarrollar las actividades con tanta alegría que lo que antes era un caos ahora es un ritual maravilloso que disfruta muchísimo! Gracias por crear esta herramienta tan valiosa",
+      "Soy madre de dos niños de seis y cinco años. Se ajusta el tiempo con precisión y es muy fácil de usar. En lugar de sonar de repente, cuenta los últimos diez segundos para que los niños estén preparados. ¡Ya no alargan tanto los videojuegos!",
+      "Excelente aplicación. Tengo TDAH y me ha facilitado mucho las actividades. Antes me costaba empezar y enseguida me distraía. La recomiendo mucho.",
+      "¡El temporizador es nuestro aliado en las mañanas ajetreadas! Lo pongo al terminar el desayuno o al vestirse. Los animalitos avisan en el momento justo y el cancán del último minuto nos anima a ir más rápido. Al final ponemos una pegatina. ¡A mi hija le encanta coleccionarlas y nos ha ayudado muchísimo!",
+      "En general, ¡es fantástica! Mejor que cualquier temporizador visual que he probado. Me encantan los personajes, las pegatinas virtuales y sobre todo la cuenta atrás hablada.",
+      "La usamos a diario. Con ella mi peque se esfuerza por recoger y prepararse. […] Es tan buena que pagué por ella y tengo muchas ganas de ver lo que viene.",
+      "Ideal para usar con clientes de ABA."
+    ],
+    "review_languages": [
+      "Japonés",
+      "Español",
+      "Inglés"
     ]
   },
   "de": {
@@ -702,13 +840,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -727,13 +865,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -742,8 +885,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -753,16 +916,19 @@
     ],
     "headings": [
       "Visueller Timer fuer Kindermit Sprachbegleitung",
+      "Schon wieder habe ich „Beeil dich!“ gesagt.",
       "Was ist TimeSense?",
-      "Alltagschaos,das nur zu bekannt klingt...",
       "Funktionen von TimeSense",
-      "Zeit sehen.Countdown spueren.",
-      "Sprachbegleitungdurch Charaktere",
-      "Charakterwechsel fuerMorgen, Lernen und Abend",
-      "So hilft TimeSense im Alltag",
-      "Weniger \"Beeil dich!\"am Morgen",
-      "Konzentration einschalten",
-      "Sanfte Uebergaenge",
+      "Die Lieblingsfigur erinnert ans Nächste.",
+      "Das kann ich schon alleine.",
+      "Musik statt „Beeil dich!“",
+      "Vertraute Stimmen für euren Timer.",
+      "Vom Aufstehen bis zum Schlafengehen",
+      "Morgens",
+      "Hausaufgaben",
+      "Nach dem Spielen",
+      "Am Abend",
+      "Bewertungen",
       "Sprachbeispiele",
       "Vier kostenlose Charaktere",
       "TimeSense+ Stimmen für den Alltag",
@@ -793,14 +959,17 @@
     ],
     "paragraphs": [
       "Ein sanfter visueller Timer,der Kinder bei Morgenroutine, Schlafenszeitund Uebergaengen begleitet.",
-      "TimeSense ist ein visueller Timer fuer Kinder, der den Alltag leichter macht. Durch die sichtbare Restzeit und ruhige Sprachhinweise unterstuetzt die App Kinder bei Uebergaengen, Morgenroutinen und der Abendroutine.",
-      "TimeSense basiert auf Erkenntnissen aus Entwicklungspsychologie und Lernforschung, damit sich Unterstuetzung fuer Kinder natuerlich und motivierend anfuehlt.",
-      "Die Kombination aus Analoguhr und Timer zeigt auf einen Blick, wie viel Zeit noch bleibt.",
-      "Liebevolle Charaktere erinnern anstelle der Eltern sanft an den Countdown und den naechsten Schritt.",
-      "Je nach Tageszeit koennen passende Charaktere genutzt werden, damit Routinen frisch und motivierend bleiben.",
-      "Timer und Charaktere uebernehmen die Morgenhektik, damit staendige Aufforderungen weniger werden.",
-      "\"Noch 5 Minuten!\" aus dem Mund eines Charakters kann Fokus und Motivation staerken.",
-      "Uebergaenge fallen vielen Kindern schwer. TimeSense begleitet Wechsel wie Aufraeumen oder den Schritt vom Spielen zum Lernen behutsam.",
+      "Ich möchte mein Kind nicht ständig antreiben.Aber wie lange sind eigentlich „noch fünf Minuten“ für ein Kind?",
+      "Wie viel Zeit bleibt? Was kommt danach? Die Uhr und ein kleiner werdender Farbkreis zeigen die verbleibende Zeit. Die Lieblingsfigur erinnert dein Kind ans Anziehen oder Aufräumen.",
+      "„Noch zehn Minuten!“ „Bist du schon angezogen?“ Die Figuren sagen, wie viel Zeit bleibt und was als Nächstes ansteht. Mit Uhr, visuellem Timer und Ansagen für den Alltag entwickeln Kinder ein Zeitgefühl und werden selbstständiger.",
+      "Wähle Tage und Uhrzeiten für wiederkehrende Aufgaben. Ansagen und eine Checkliste begleiten dein Kind morgens und vor dem Schlafengehen. Mit jedem gesammelten Sticker machen neue Gewohnheiten mehr Spaß.",
+      "Kurz vor Schluss wechselt die Musik und die Figur rennt los. Beim Aufräumen oder Anziehen gibt der Rhythmus Schwung und erinnert daran, dass die Zeit bald um ist.",
+      "Nimm auf, wie jemand aus der Familie dein Kind beim Namen ruft oder ihm Mut macht. So begleitet es eine vertraute Stimme durch den Tag.",
+      "„In 20 Minuten gehen wir los!“ Anziehen, Zähne putzen und die Schultasche prüfen. Jede Aufgabe lässt sich einzeln abhaken.",
+      "„Versuchen wir es zehn Minuten zusammen.“ Ein paar Aufgaben rechnen, bis die Farbe verschwunden ist. Dann ist Pause.",
+      "Legt vorher fest, wann Schluss ist. Bei der Ansage „Noch fünf Minuten“ bleibt Zeit für eine letzte Runde.",
+      "Schlafanzug an, Zähne putzen, eine Geschichte lesen. Noch ein Sticker und dann gute Nacht!",
+      "Ausgewählte persönliche Erfahrungen aus den Stores, übersetzt oder sinngemäß wiedergegeben. Die Fotos dienen der Illustration.",
       "Waehlt Sprachbeispiele passend zur Stimmung und zum Bedarf eures Kindes aus. Von klaren Countdowns bis zu spielerischer Ermutigung ist jede Stimme dafuer gemacht, den naechsten Schritt leichter zu machen.",
       "Die einfachen Zeitansagen von Luma, Pico, Milo und Toto sind kostenlos. Hier kannst du Hörproben von Luma und Pico anhören.",
       "Premium ergänzt die einfachen Zeitansagen um passende Ansagen für die Morgenroutine, Hausaufgaben, Schlafenszeit und weitere Situationen.",
@@ -835,7 +1004,7 @@
       "Bitte beachten",
       "In all diesen Fällen werden Daten nicht automatisch geteilt.",
       "Wenn Sie dasselbe Store-Konto verwenden, können die Kaufinformationen für TimeSense+ möglicherweise wiederhergestellt werden. Bitte versuchen Sie In-App-Käufe wiederherstellen.",
-      "Profile, Stempel und ähnliche Daten können nicht wiederhergestellt werden.",
+      "Profile, Sticker und ähnliche Daten können nicht wiederhergestellt werden.",
       "Wenn Daten zu fehlen scheinen oder Sie unsicher sind, was passiert ist, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback.",
       "A. Sie können TimeSense kostenlos nutzen, aber einige Funktionen sind nur mit TimeSense+ verfügbar.",
       "TimeSense enthält die grundlegenden Timer-Funktionen kostenlos. Für Familien, die mehr Flexibilität möchten, gibt es zusätzlich den kostenpflichtigen Plan TimeSense+.",
@@ -862,14 +1031,29 @@
       "A. Möglicherweise liegt es an den Geräteeinstellungen oder an den Einstellungen in der App. TimeSense bietet Sprachführung durch Charaktere und Soundeffekte. In den meisten Fällen liegt fehlender Ton an den Geräteeinstellungen oder an den Soundeinstellungen der App. Bitte prüfen Prüfen Sie, ob das Gerät nicht auf lautlos oder stumm gestellt ist Prüfen Sie, ob Bluetooth-Kopfhörer oder Lautsprecher verbunden sind Öffnen Sie über das Zahnradsymbol die Soundeinstellungen und prüfen Sie, ob Sprachführung und Soundeffekte nicht auf AUS stehen Wenn die ausgewählte Sprache ein Sprachpaket benötigt, versuchen Sie es bitte erneut mit stabiler Internetverbindung Bitte beachten Einige Sprachen unterstützen möglicherweise noch keine Sprachführung Zum Herunterladen des Sprachpakets ist eine Internetverbindung erforderlich Wenn es weiterhin nicht funktioniert Wenn das Problem danach weiter besteht, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Aktuelle Spracheinstellung",
       "A. Möglicherweise wird die App durch Energiespareinstellungen des Geräts automatisch beendet. TimeSense ist so ausgelegt, dass der Timer möglichst stabil läuft. Auf manchen Android-Geräten können jedoch aggressive Akkueinstellungen die App im Hintergrund einschränken. Bitte prüfen Prüfen Sie, ob der Energiesparmodus deaktiviert ist Prüfen Sie, ob TimeSense von der Akkuoptimierung ausgenommen ist Prüfen Sie, ob Hintergrundaktivität für die App erlaubt ist Wenn Sie Android verwenden Einige Hersteller steuern den Akku besonders streng. Das kann häufiger bei Geräten von Samsung Electronics, Xiaomi Corporation und OPPO auftreten. Bitte beachten Auf iPhone und iPad tritt dieses Problem seltener auf Bezeichnungen der Einstellungen können je nach Hersteller unterschiedlich sein Wenn es weiterhin nicht funktioniert Wenn das Problem danach weiter besteht, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Was passiert ist, als der Timer gestoppt wurde",
       "A. Möglicherweise beeinflussen die Benachrichtigungs- oder Akkueinstellungen des Geräts die Zustellung. TimeSense kann Benachrichtigungen zu den von Ihnen eingestellten Zeiten senden. Wenn sie nicht ankommen, liegt das meist an Einschränkungen auf Geräteseite. Bitte prüfen Prüfen Sie, ob Benachrichtigungen für TimeSense erlaubt sind Prüfen Sie, ob Nicht stören oder Fokus-Modus aktiv ist Prüfen Sie, ob der Energiesparmodus deaktiviert ist Wenn Sie Android verwenden Akkuoptimierung oder Hintergrundbeschränkungen können Benachrichtigungen verzögern oder blockieren. Die genauen Einstellungsnamen unterscheiden sich je nach Hersteller. Bitte beachten Benachrichtigungen von TimeSense hängen nicht nur von der App, sondern auch von den Geräteeinstellungen ab. Auf Android kann das Verhalten je nach Modell unterschiedlich sein. Wenn es weiterhin nicht funktioniert Wenn das Problem danach weiter besteht, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Eingestellte Uhrzeit der Benachrichtigung Was passiert ist, als die Benachrichtigung nicht ankam",
-      "A. Derzeit speichert TimeSense Daten getrennt pro Gerät und unterstützt keine Synchronisierung zwischen Geräten. Damit die App für kleine Kinder sicher und datenschutzfreundlich bleibt, verwendet TimeSense weder Konten noch Cloud-Synchronisierung. Die Daten bleiben nur auf dem verwendeten Gerät gespeichert. Daten, die derzeit nicht synchronisiert werden Profileinstellungen Fortschritt der Stempelkarte Routine-Einstellungen Weitere App-Einstellungen Bitte beachten In all diesen Fällen werden Daten nicht automatisch geteilt. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (verschiedene Geräte) Datenübertragung beim Gerätewechsel Informationen zu Käufen Wenn Sie dasselbe Store-Konto verwenden, können die Kaufinformationen für TimeSense+ möglicherweise wiederhergestellt werden. Bitte versuchen Sie In-App-Käufe wiederherstellen. Profile, Stempel und ähnliche Daten können nicht wiederhergestellt werden. Wenn es weiterhin nicht funktioniert Wenn Daten zu fehlen scheinen oder Sie unsicher sind, was passiert ist, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Was gerade passiert",
-      "A. Sie können TimeSense kostenlos nutzen, aber einige Funktionen sind nur mit TimeSense+ verfügbar. TimeSense enthält die grundlegenden Timer-Funktionen kostenlos. Für Familien, die mehr Flexibilität möchten, gibt es zusätzlich den kostenpflichtigen Plan TimeSense+. Was Sie in der kostenlosen Version nutzen können Grundlegende Timer-Funktionen Sprachführung durch Charaktere Routinen (mit einigen Einschränkungen) Profile (mit einigen Einschränkungen) Stempelkarten-Funktion In der kostenlosen Version können Anzeigen angezeigt werden. Was Sie mit TimeSense+ nutzen können Mehrere Profile verwenden Mehr gespeicherte Routinen Einige Funktionslimits freischalten Werbung reduzieren oder ausblenden Zugriff auf künftige Premium-Funktionen Hinweis Wir empfehlen, zuerst die kostenlose Version auszuprobieren und TimeSense+ in Betracht zu ziehen, wenn es gut zu Ihrem Kind passt. Die neuesten Informationen finden Sie im Kaufbildschirm der App.",
+      "A. Derzeit speichert TimeSense Daten getrennt pro Gerät und unterstützt keine Synchronisierung zwischen Geräten. Damit die App für kleine Kinder sicher und datenschutzfreundlich bleibt, verwendet TimeSense weder Konten noch Cloud-Synchronisierung. Die Daten bleiben nur auf dem verwendeten Gerät gespeichert. Daten, die derzeit nicht synchronisiert werden Profileinstellungen Fortschritt der Belohnungstafel Routine-Einstellungen Weitere App-Einstellungen Bitte beachten In all diesen Fällen werden Daten nicht automatisch geteilt. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (verschiedene Geräte) Datenübertragung beim Gerätewechsel Informationen zu Käufen Wenn Sie dasselbe Store-Konto verwenden, können die Kaufinformationen für TimeSense+ möglicherweise wiederhergestellt werden. Bitte versuchen Sie In-App-Käufe wiederherstellen. Profile, Sticker und ähnliche Daten können nicht wiederhergestellt werden. Wenn es weiterhin nicht funktioniert Wenn Daten zu fehlen scheinen oder Sie unsicher sind, was passiert ist, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Was gerade passiert",
+      "A. Sie können TimeSense kostenlos nutzen, aber einige Funktionen sind nur mit TimeSense+ verfügbar. TimeSense enthält die grundlegenden Timer-Funktionen kostenlos. Für Familien, die mehr Flexibilität möchten, gibt es zusätzlich den kostenpflichtigen Plan TimeSense+. Was Sie in der kostenlosen Version nutzen können Grundlegende Timer-Funktionen Sprachführung durch Charaktere Routinen (mit einigen Einschränkungen) Profile (mit einigen Einschränkungen) Belohnungstafel In der kostenlosen Version können Anzeigen angezeigt werden. Was Sie mit TimeSense+ nutzen können Mehrere Profile verwenden Mehr gespeicherte Routinen Einige Funktionslimits freischalten Werbung reduzieren oder ausblenden Zugriff auf künftige Premium-Funktionen Hinweis Wir empfehlen, zuerst die kostenlose Version auszuprobieren und TimeSense+ in Betracht zu ziehen, wenn es gut zu Ihrem Kind passt. Die neuesten Informationen finden Sie im Kaufbildschirm der App.",
       "A. Möglicherweise wurde der Kauf noch nicht übernommen oder Sie sind mit einem anderen Store-Konto angemeldet. Wenn Premium-Funktionen nach dem Kauf nicht verfügbar sind, wurde der Kaufstatus möglicherweise noch nicht korrekt synchronisiert. Bitte prüfen Prüfen Sie, ob Sie mit demselben Store-Konto angemeldet sind, mit dem der Kauf durchgeführt wurde Versuchen Sie Käufe wiederherstellen im TimeSense+-Menü der App Prüfen Sie die Internetverbindung, starten Sie die App neu und versuchen Sie es nach einigen Minuten erneut Bitte beachten Da es sich um unterschiedliche Stores handelt, können Kaufinformationen nicht plattformübergreifend geteilt werden. Wechsel von iPhone zu Android Wechsel von Android zu iPhone Wenn es weiterhin nicht funktioniert Wenn das Problem danach weiter besteht, kontaktieren Sie uns bitte über das In-App-Menü für App-Feedback. Gerätemodell OS-Version App-Version Name des gekauften Plans Kaufdatum und -uhrzeit, falls bekannt",
       "A. Abonnements müssen über Ihr Store-Konto gekündigt werden, nicht innerhalb der App. TimeSense-Abonnements werden über den App Store oder Google Play verwaltet. Sie können nicht direkt in der App gekündigt werden. Wenn Sie iPhone oder iPad verwenden Öffnen Sie die Einstellungen-App Tippen Sie oben auf Ihr Apple-Konto Wählen Sie Abonnements Wählen Sie TimeSense Wählen Sie Abo kündigen Wenn Sie Android verwenden Öffnen Sie den Google Play Store Tippen Sie oben rechts auf Ihr Kontosymbol Wählen Sie Zahlungen und Abos Wählen Sie Abos Wählen Sie TimeSense Wählen Sie Abo kündigen Bitte beachten Das Löschen der App kündigt das Abo nicht Nach der Kündigung können Sie es bis zum Ende des aktuellen Abrechnungszeitraums weiter nutzen Nach der Kündigung wird es beim nächsten Mal nicht automatisch verlängert"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "Morgens sage ich ständig „Beeilt euch!“. Früher hatte ich einen normalen Timer, aber damit fühlte es sich an, als würde ich die Kinder hetzen. Jetzt erinnern sie niedliche Figuren und die Kinder finden das lustig. Wir bleiben dabei!",
+      "Mit dieser App konnte ich meiner Tochter helfen, Zeit zu verstehen. Sie hat so viel Freude an ihren Aufgaben, dass das frühere Chaos zu einem wunderbaren Ritual geworden ist, das sie liebt! Danke für dieses wertvolle Hilfsmittel.",
+      "Meine Kinder sind sechs und fünf. Die Zeit lässt sich genau einstellen und alles ist einfach zu bedienen. Der Timer zählt die letzten zehn Sekunden herunter. So sind die Kinder auf das Klingeln vorbereitet und ziehen das Spielen nicht mehr in die Länge!",
+      "Tolle App. Ich habe ADHS und die App macht mir vieles leichter. Früher fiel es mir schwer anzufangen und ich war schnell abgelenkt. Ich empfehle sie wirklich.",
+      "An hektischen Morgen ist der Timer eine große Hilfe! Ich starte ihn gegen Ende des Frühstücks oder zum Anziehen. Die Tiere melden sich genau im richtigen Moment. Der Cancan in der letzten Minute spornt uns noch einmal an. Am Schluss gibt es einen Sticker! Meine Tochter liebt das Sammeln, das hat uns sehr geholfen.",
+      "Insgesamt ist die App großartig! Der beste visuelle Timer, den ich ausprobiert habe. Ich liebe die Figuren, die virtuellen Sticker und besonders den gesprochenen Countdown.",
+      "Wir nutzen die App täglich. Mein Kind gibt sich beim Aufräumen und Fertigmachen richtig Mühe. […] Die App ist so gut, dass ich dafür bezahlt habe. Ich freue mich auf die nächsten Neuerungen.",
+      "Ideal für die Arbeit mit ABA-Klienten."
+    ],
+    "review_languages": [
+      "Japanisch",
+      "Spanisch",
+      "Englisch"
     ]
   },
   "fr": {
@@ -920,13 +1104,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -945,13 +1129,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -960,8 +1149,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -971,16 +1180,19 @@
     ],
     "headings": [
       "Minuterie visuelle pour enfantsavec rappels vocaux",
+      "J’ai encore dit « Dépêche-toi ! »",
       "Qu'est-ce que TimeSense ?",
-      "Le chaos de chaque jour,les mêmes phrases...",
       "Fonctionnalités de TimeSense",
-      "Visualise le temps.Ressens le compte à rebours.",
-      "Soutien avec les voixdes personnages",
-      "Changer de personnagespour le matin, les devoirs et le soir",
-      "Cas d'utilisation",
-      "Remplace le« Dépêche-toi ! »",
-      "Concentration activée",
-      "Transitions en douceur",
+      "Un personnage se charge des rappels.",
+      "Je fais de plus en plus de choses tout seul.",
+      "De la musique pour le dernier effort.",
+      "Un minuteur aux voix de la famille.",
+      "Du réveil au coucher",
+      "Avant de partir",
+      "Les devoirs",
+      "La fin du jeu",
+      "Au coucher",
+      "Avis",
       "Extraits vocaux",
       "Quatre personnages gratuits",
       "TimeSense+ Des voix pour chaque moment",
@@ -1011,14 +1223,17 @@
     ],
     "paragraphs": [
       "Un soutien doux pour la routine du matin,l'heure du coucher et ces transitions d'activitéqui sont parfois si difficiles.",
-      "TimeSense est une minuterie visuelle pour enfants conçue pour rendre les routines quotidiennes plus sereines. Elle affiche clairement le temps restant et propose des rappels vocaux doux pour mieux accompagner les transitions, la routine du matin et l'heure du coucher.",
-      "TimeSense a été conçu en s'appuyant sur la psychologie de l'enfant et le développement cognitif, pour soutenir les enfants de manière naturelle et bienveillante.",
-      "L'horloge analogique avec le minuteur permet de comprendre d'un coup d'œil combien de temps il reste.",
-      "Les personnages parlent doucement à la place des parents et aident à avancer pas à pas avec le compte à rebours.",
-      "Vous pouvez choisir des voix différentes selon le moment de la journée pour que la routine reste fraîche et amusante.",
-      "Laissez le minuteur et les personnages accompagner le matin pour ne plus avoir à répéter toujours la même chose.",
-      "Entendre « il reste 5 minutes » avec une voix de personnage aide à augmenter la motivation et la concentration.",
-      "Changer d'activité est difficile, et c'est normal. TimeSense aide doucement à passer du jeu au rangement ou aux devoirs.",
+      "J’aimerais ne pas avoir à le presser sans arrêt.Mais pour un enfant, ça dure combien de temps, « encore cinq minutes » ?",
+      "Combien de temps me reste-t-il ? Et après ? Les aiguilles et le cercle coloré qui rétrécit montrent le temps restant. Son personnage préféré prévient votre enfant quand il est temps de s’habiller ou de ranger les jouets.",
+      "« Encore dix minutes ! » « Tu as fini de t’habiller ? » Les personnages annoncent le temps restant et la prochaine étape. Avec l’horloge, le minuteur visuel et les rappels adaptés à chaque activité, l’enfant apprend à se repérer dans le temps et gagne en autonomie.",
+      "Choisissez les jours et les heures pour créer des routines. Les voix et la liste à cocher accompagnent l’enfant le matin et avant le coucher. Collectionner des autocollants rend les habitudes plus amusantes.",
+      "Quand la fin approche, la musique change et le personnage se met à courir. Pour ranger ou finir de se préparer, l’enfant suit le rythme et remarque que le temps passe.",
+      "Enregistrez un proche qui appelle votre enfant par son prénom ou l’encourage. Une voix qu’il aime et reconnaît l’accompagne au quotidien.",
+      "« On part dans 20 minutes ! » S’habiller, se brosser les dents et vérifier son sac. Chaque étape se coche sur la liste.",
+      "« On essaie dix minutes ensemble ? » Quelques calculs pendant que la couleur diminue, puis une pause.",
+      "Décidez ensemble quand arrêter avant de jouer. L’annonce des cinq dernières minutes laisse le temps de choisir une dernière activité.",
+      "Pyjama, brossage des dents et histoire. Un dernier autocollant et bonne nuit !",
+      "Ces avis personnels sont extraits, traduits ou adaptés des textes disponibles sur les boutiques. Photos d’illustration.",
       "Choisissez les voix qui correspondent le mieux au moment et aux besoins de votre enfant. Des comptes à rebours simples aux messages d'encouragement, chaque voix est pensée pour aider à passer à l'action naturellement.",
       "Les rappels de base de Luma, Pico, Milo et Toto sont gratuits. Écoutez les exemples de Luma et Pico ci-dessous.",
       "Premium ajoute aux rappels de base des voix adaptées aux préparatifs du matin, aux devoirs, au coucher et à d’autres moments du quotidien.",
@@ -1053,7 +1268,7 @@
       "À noter",
       "Dans tous ces cas, les données ne sont pas partagées automatiquement.",
       "Si vous utilisez le même compte de boutique, il est parfois possible de restaurer les informations d’achat de TimeSense+. Essayez Restaurer les achats dans l’application.",
-      "Les profils, tampons et autres données du même type ne peuvent pas être restaurés.",
+      "Les profils, autocollants et autres données du même type ne peuvent pas être restaurés.",
       "Si certaines données semblent avoir disparu ou si vous avez un doute, contactez-nous via le menu de retour d’expérience dans l’application.",
       "A. Vous pouvez utiliser TimeSense gratuitement, mais certaines fonctions sont réservées à TimeSense+.",
       "TimeSense inclut les fonctions principales du minuteur dans la version gratuite, et nous proposons aussi le forfait payant TimeSense+ pour les familles qui veulent plus de souplesse.",
@@ -1080,14 +1295,29 @@
       "A. Les réglages de l’appareil ou de l’application peuvent bloquer la lecture. TimeSense propose des guidages vocaux de personnages et des effets sonores. Dans la plupart des cas, l’absence de son vient des réglages du téléphone ou de l’application. Points à vérifier Vérifiez que l’appareil n’est pas en mode silencieux Vérifiez qu’aucun casque ou haut-parleur Bluetooth n’est connecté Ouvrez les Réglages du son depuis l’icône d’engrenage et vérifiez que le guidage vocal et les effets sonores ne sont pas désactivés Si la langue choisie nécessite un pack vocal, réessayez avec une connexion internet stable À noter Certaines langues ne prennent peut-être pas encore en charge le guidage vocal Le téléchargement du pack vocal nécessite une connexion internet Si le problème persiste Si cela ne s’améliore pas, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Langue actuellement utilisée",
       "A. Les réglages d’économie d’énergie de l’appareil ferment peut-être l’application automatiquement. TimeSense est conçu pour rester stable pendant l’exécution du minuteur, mais certains appareils Android limitent fortement l’activité en arrière-plan. Points à vérifier Vérifiez que le mode économie d’énergie n’est pas activé Vérifiez que TimeSense n’est pas soumis à l’optimisation de batterie Vérifiez que l’activité en arrière-plan est autorisée Si vous utilisez Android Certains fabricants appliquent un contrôle de batterie plus strict que la normale. Cela peut arriver plus souvent sur les appareils Samsung Electronics, Xiaomi Corporation et OPPO. À noter Ce problème est moins fréquent sur iPhone et iPad Le nom des réglages peut varier selon le fabricant Si le problème persiste Si cela ne s’améliore pas, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Ce qui s’est passé lorsque le minuteur s’est arrêté",
       "A. Les réglages de notification ou de batterie de l’appareil peuvent en être la cause. TimeSense peut envoyer des notifications à l’heure prévue. Lorsqu’elles n’arrivent pas, cela est généralement lié aux restrictions du système. Points à vérifier Vérifiez que les notifications sont autorisées pour TimeSense Vérifiez que Ne pas déranger ou le mode Concentration n’est pas activé Vérifiez que le mode économie d’énergie n’est pas activé Si vous utilisez Android L’optimisation de batterie ou les restrictions en arrière-plan peuvent retarder ou bloquer les notifications. Les noms des réglages varient selon le fabricant. À noter Les notifications TimeSense dépendent non seulement de l’application, mais aussi des réglages de l’appareil. Sur Android, le comportement peut varier selon le modèle. Si le problème persiste Si cela ne s’améliore pas, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Heure configurée pour la notification Ce qui s’est passé lorsque la notification n’est pas arrivée",
-      "A. Pour le moment, TimeSense enregistre les données séparément sur chaque appareil et ne prend pas en charge la synchronisation. Afin de rester sûr et respectueux de la vie privée pour les jeunes enfants, TimeSense n’utilise ni compte utilisateur ni synchronisation cloud. Les données restent uniquement sur l’appareil utilisé. Données qui ne sont pas synchronisées actuellement Réglages du profil Progression de la carte de tampons Réglages des routines Autres réglages de l’application À noter Dans tous ces cas, les données ne sont pas partagées automatiquement. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (appareils différents) Transfert lors d’un changement d’appareil À propos des achats Si vous utilisez le même compte de boutique, il est parfois possible de restaurer les informations d’achat de TimeSense+. Essayez Restaurer les achats dans l’application. Les profils, tampons et autres données du même type ne peuvent pas être restaurés. Si le problème persiste Si certaines données semblent avoir disparu ou si vous avez un doute, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Ce qui se passe",
-      "A. Vous pouvez utiliser TimeSense gratuitement, mais certaines fonctions sont réservées à TimeSense+. TimeSense inclut les fonctions principales du minuteur dans la version gratuite, et nous proposons aussi le forfait payant TimeSense+ pour les familles qui veulent plus de souplesse. Ce que vous pouvez faire avec la version gratuite Fonctions de base du minuteur Guidage vocal des personnages Fonction routines (avec certaines limites) Fonction profils (avec certaines limites) Carte de tampons La version gratuite peut afficher des publicités. Ce que vous pouvez faire avec TimeSense+ Utiliser plusieurs profils Augmenter le nombre de routines enregistrées Lever certaines limitations Réduire ou masquer les publicités Accéder à de futures fonctions premium Conseil Nous vous conseillons de commencer par la version gratuite, puis d’envisager TimeSense+ si cela convient bien à votre enfant. Consultez l’écran d’achat dans l’application pour les informations les plus récentes.",
+      "A. Pour le moment, TimeSense enregistre les données séparément sur chaque appareil et ne prend pas en charge la synchronisation. Afin de rester sûr et respectueux de la vie privée pour les jeunes enfants, TimeSense n’utilise ni compte utilisateur ni synchronisation cloud. Les données restent uniquement sur l’appareil utilisé. Données qui ne sont pas synchronisées actuellement Réglages du profil Progression du tableau de récompenses Réglages des routines Autres réglages de l’application À noter Dans tous ces cas, les données ne sont pas partagées automatiquement. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (appareils différents) Transfert lors d’un changement d’appareil À propos des achats Si vous utilisez le même compte de boutique, il est parfois possible de restaurer les informations d’achat de TimeSense+. Essayez Restaurer les achats dans l’application. Les profils, autocollants et autres données du même type ne peuvent pas être restaurés. Si le problème persiste Si certaines données semblent avoir disparu ou si vous avez un doute, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Ce qui se passe",
+      "A. Vous pouvez utiliser TimeSense gratuitement, mais certaines fonctions sont réservées à TimeSense+. TimeSense inclut les fonctions principales du minuteur dans la version gratuite, et nous proposons aussi le forfait payant TimeSense+ pour les familles qui veulent plus de souplesse. Ce que vous pouvez faire avec la version gratuite Fonctions de base du minuteur Guidage vocal des personnages Fonction routines (avec certaines limites) Fonction profils (avec certaines limites) Tableau de récompenses La version gratuite peut afficher des publicités. Ce que vous pouvez faire avec TimeSense+ Utiliser plusieurs profils Augmenter le nombre de routines enregistrées Lever certaines limitations Réduire ou masquer les publicités Accéder à de futures fonctions premium Conseil Nous vous conseillons de commencer par la version gratuite, puis d’envisager TimeSense+ si cela convient bien à votre enfant. Consultez l’écran d’achat dans l’application pour les informations les plus récentes.",
       "A. Il est possible que l’achat ne soit pas encore reflété ou que vous utilisiez un autre compte de boutique. Si les fonctions premium n’apparaissent pas après l’achat, l’état de l’achat n’a peut-être pas encore été synchronisé correctement. Points à vérifier Vérifiez que vous utilisez le même compte de boutique que lors de l’achat Essayez Restaurer les achats depuis le menu TimeSense+ dans l’application Vérifiez votre connexion, redémarrez l’application et réessayez quelques minutes plus tard À noter Comme les boutiques sont différentes, les informations d’achat ne peuvent pas être partagées entre plateformes. Passage d’iPhone à Android Passage d’Android à iPhone Si le problème persiste Si cela ne s’améliore pas, contactez-nous via le menu de retour d’expérience dans l’application. Modèle de l’appareil Version du système Version de l’application Nom du forfait acheté Date et heure de l’achat, si vous les connaissez",
       "A. Les abonnements doivent être résiliés depuis votre compte de boutique, et non depuis l’application. Les abonnements TimeSense sont gérés par l’App Store ou Google Play. Ils ne peuvent pas être annulés directement depuis l’application. Si vous utilisez iPhone ou iPad Ouvrez l’application Réglages Touchez votre compte Apple en haut Choisissez Abonnements Choisissez TimeSense Choisissez Annuler l’abonnement Si vous utilisez Android Ouvrez Google Play Store Touchez l’icône de votre compte en haut à droite Choisissez Paiements et abonnements Choisissez Abonnements Choisissez TimeSense Choisissez Annuler l’abonnement À noter Supprimer l’application n’annule pas l’abonnement Après résiliation, vous pouvez continuer à l’utiliser jusqu’à la fin de la période en cours Une fois résilié, il ne sera pas renouvelé automatiquement la fois suivante"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "Le matin, je dis toujours « Dépêchez-vous ! ». J’utilisais le minuteur classique mais je n’aimais pas avoir l’impression de presser les enfants. Maintenant, ce sont des personnages adorables qui les préviennent et ça les amuse. On va continuer !",
+      "Grâce à cette appli, j’ai pu aider ma fille à comprendre le temps et à faire ses activités avec tant de joie que ce qui était un chaos est devenu un merveilleux rituel qu’elle adore ! Merci pour cet outil si précieux.",
+      "Mes enfants ont six et cinq ans. Le réglage est précis et surtout très simple. Au lieu de sonner brusquement, le minuteur décompte les dix dernières secondes. Les enfants sont prêts quand il sonne. Les jeux vidéo ne s’éternisent plus !",
+      "Super appli. J’ai un TDAH et elle me facilite beaucoup les activités. Avant, j’avais du mal à commencer et je me laissais vite distraire. Je la recommande vraiment.",
+      "Le minuteur est notre allié les matins chargés ! Je le lance à la fin du petit déjeuner ou pour s’habiller. Les animaux nous parlent juste au bon moment. Le cancan de la dernière minute nous donne envie d’accélérer. Et à la fin on peut coller un autocollant ! Ma fille adore les collectionner, ça m’a beaucoup aidée.",
+      "Dans l’ensemble, c’est le meilleur minuteur visuel que j’aie essayé ! J’aime les personnages, les autocollants virtuels et surtout le décompte à voix haute.",
+      "On s’en sert tous les jours. Avec l’appli, mon enfant fait des efforts pour ranger et se préparer. […] Elle est si bien que j’ai payé pour l’utiliser. J’attends la suite avec impatience.",
+      "Idéal avec les personnes que j’accompagne en ABA."
+    ],
+    "review_languages": [
+      "Japonais",
+      "Espagnol",
+      "Anglais"
     ]
   },
   "pt-br": {
@@ -1138,13 +1368,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -1163,13 +1393,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -1178,8 +1413,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -1189,16 +1444,19 @@
     ],
     "headings": [
       "Timer visual para criancascom lembretes por voz",
+      "Hoje falei “Anda logo!” de novo.",
       "O que e o TimeSense?",
-      "Correria de todo dia,frases que voce conhece bem...",
       "Recursos do TimeSense",
-      "Veja o tempo.Sinta a contagem.",
-      "Personagens comavisos por voz",
-      "Troque de personagempara manha, tarefas e noite",
-      "Quando usar",
-      "Um aliado para substituiro \"anda logo!\"",
-      "Modo foco ativado",
-      "Transicoes mais suaves",
+      "Deixe os lembretes com o personagem favorito.",
+      "Cada vez mais coisas que faço sem ajuda.",
+      "Troque o “Anda logo!” por música.",
+      "Um timer com as vozes da família.",
+      "Do café da manhã à hora de dormir",
+      "De manhã",
+      "Lição de casa",
+      "Fim da brincadeira",
+      "Hora de dormir",
+      "Avaliações",
       "Amostras de voz",
       "Quatro personagens gratuitos",
       "TimeSense+ Vozes para cada momento",
@@ -1229,14 +1487,17 @@
     ],
     "paragraphs": [
       "Um timer visual acolhedorque ajuda as criancas com a rotina da manha, a hora de dormire as transicoes do dia a dia.",
-      "TimeSense e um timer visual infantil criado para deixar a rotina mais leve. Ao mostrar quanto tempo falta e usar lembretes por voz com calma, ele ajuda as criancas a lidar melhor com transicoes, rotina da manha e hora de dormir.",
-      "TimeSense foi pensado com base em psicologia infantil e estudos do desenvolvimento, para apoiar as criancas de um jeito natural e envolvente.",
-      "O relogio analogico junto com o timer ajuda a entender rapidamente quanto tempo ainda falta.",
-      "Os personagens falam com carinho no lugar dos adultos, guiando a crianca na contagem e no proximo passo.",
-      "Voce pode trocar o personagem conforme o momento do dia, como manha, tarefa ou hora de dormir, para manter a rotina leve e divertida.",
-      "Deixe o timer e os personagens assumirem a correria da manha, sem precisar repetir \"anda logo!\" o tempo todo.",
-      "\"Faltam 5 minutos!\" dito por um personagem ajuda a aumentar a concentracao e a motivacao.",
-      "Ter dificuldade para mudar de atividade e normal. TimeSense ajuda com carinho na passagem da brincadeira para guardar as coisas ou estudar.",
+      "Eu não queria ficar apressando meu filho.Mas quanto tempo são “mais cinco minutos” para uma criança?",
+      "Quanto tempo falta? E depois? Os ponteiros e o círculo colorido que vai diminuindo mostram o tempo que resta. O personagem preferido da criança avisa quando é hora de se vestir ou guardar os brinquedos.",
+      "“Faltam dez minutos!” “Já terminou de se vestir?” Os personagens avisam quanto tempo resta e o que fazer a seguir. Com o relógio, o timer visual e os lembretes do dia a dia, a criança desenvolve a noção de tempo e a autonomia.",
+      "Defina dias e horários para criar rotinas. Os avisos de voz e a lista de tarefas acompanham a criança de manhã e antes de dormir. Colecionar adesivos torna a criação de hábitos mais divertida.",
+      "Quando o tempo está acabando, a música muda e o personagem começa a correr. A criança pode guardar os brinquedos ou se arrumar no ritmo da música e perceber que falta pouco.",
+      "Grave alguém da família chamando a criança pelo nome ou dando uma palavra de incentivo. Uma voz familiar e querida pode acompanhar o dia todo.",
+      "“Saímos em 20 minutos!” Trocar de roupa, escovar os dentes e conferir a mochila. A criança marca cada tarefa na lista.",
+      "“Vamos tentar por dez minutos juntos?” Resolver algumas contas enquanto a cor diminui e depois fazer uma pausa.",
+      "Antes de jogar, combinem quando parar. Ao ouvir “faltam cinco minutos”, a criança pode escolher uma última brincadeira.",
+      "Pijama, dentes escovados e uma história. Mais um adesivo e boa noite!",
+      "Relatos pessoais selecionados das lojas, com traduções e adaptações dos textos disponíveis. Fotos ilustrativas.",
       "Escolha as vozes que mais combinam com o momento e com a personalidade da crianca. De contagens simples a mensagens de incentivo, cada voz foi pensada para ajudar a agir com mais naturalidade.",
       "Os avisos básicos de Luma, Pico, Milo e Toto são gratuitos. Ouça as amostras de Luma e Pico abaixo.",
       "O Premium acrescenta aos avisos básicos vozes para a rotina da manhã, o dever de casa, a hora de dormir e outras situações.",
@@ -1271,7 +1532,7 @@
       "Importante",
       "Em todos esses casos, os dados não são compartilhados automaticamente.",
       "As informações de compra do plano pago (TimeSense+) podem ser restauradas se você usar a mesma conta da loja. Tente Restaurar compras dentro do app.",
-      "Perfis, selos e dados semelhantes não podem ser restaurados.",
+      "Perfis, adesivos e dados semelhantes não podem ser restaurados.",
       "Se parecer que os dados sumiram ou você não souber o que aconteceu, entre em contato pelo menu de feedback dentro do app.",
       "A. Você pode usar o TimeSense gratuitamente, mas alguns recursos estão disponíveis no TimeSense+.",
       "O TimeSense inclui os recursos principais do timer na versão gratuita, e também oferece o plano pago TimeSense+ para famílias que querem mais flexibilidade.",
@@ -1298,14 +1559,29 @@
       "A. A causa pode estar nas configurações do aparelho ou do aplicativo. O TimeSense oferece orientação por voz com personagens e efeitos sonoros. Na maioria dos casos, a falta de som está relacionada às configurações do aparelho ou do próprio app. O que verificar Veja se o aparelho não está no modo silencioso Veja se não há fones ou caixas Bluetooth conectados Abra as Configurações de som pelo ícone de engrenagem e confirme se a orientação por voz e os efeitos não estão em OFF Se o idioma escolhido exigir um pacote de voz, tente novamente com internet estável Importante Alguns idiomas podem ainda não ter suporte a voz O download do pacote de voz exige conexão com a internet Se ainda não resolver Se o problema continuar, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app Idioma em uso",
       "A. As configurações de economia de energia do aparelho podem estar encerrando o app automaticamente. O TimeSense foi projetado para funcionar com estabilidade enquanto o timer estiver em execução, mas alguns aparelhos Android limitam bastante a atividade em segundo plano. O que verificar Veja se o modo de economia de energia está desativado Veja se o TimeSense está fora da otimização de bateria Veja se a atividade em segundo plano está permitida Se você usa Android Alguns fabricantes aplicam um controle de bateria mais agressivo. Isso pode acontecer com mais frequência em aparelhos da Samsung Electronics, Xiaomi Corporation e OPPO. Importante Esse problema é menos comum no iPhone e no iPad O nome das configurações pode variar conforme o fabricante Se ainda não resolver Se o problema continuar, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app O que aconteceu quando o timer parou",
       "A. As configurações de notificação ou bateria do aparelho podem estar afetando o envio. O TimeSense pode enviar notificações no horário configurado. Quando elas não chegam, normalmente há alguma restrição do próprio aparelho. O que verificar Veja se o TimeSense tem permissão para enviar notificações Veja se Não perturbe ou Foco não estão ativados Veja se o modo de economia de energia está desativado Se você usa Android A otimização de bateria ou as restrições em segundo plano podem atrasar ou bloquear notificações. Os nomes das configurações variam conforme o fabricante. Importante As notificações do TimeSense dependem não só do app, mas também das configurações do aparelho. No Android, o comportamento pode variar conforme o modelo. Se ainda não resolver Se o problema continuar, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app Horário configurado para a notificação O que aconteceu quando ela não chegou",
-      "A. No momento, o TimeSense salva os dados separadamente em cada aparelho e não oferece sincronização entre dispositivos. Para manter o app seguro e respeitoso com a privacidade das crianças, o TimeSense não usa conta nem sincronização em nuvem. Os dados ficam apenas no aparelho em uso. Dados que não são sincronizados no momento Configurações de perfil Progresso do cartão de selos Rotinas salvas Outras configurações do app Importante Em todos esses casos, os dados não são compartilhados automaticamente. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (aparelhos diferentes) Troca de aparelho Sobre compras As informações de compra do plano pago (TimeSense+) podem ser restauradas se você usar a mesma conta da loja. Tente Restaurar compras dentro do app. Perfis, selos e dados semelhantes não podem ser restaurados. Se ainda não resolver Se parecer que os dados sumiram ou você não souber o que aconteceu, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app O que você está vendo",
-      "A. Você pode usar o TimeSense gratuitamente, mas alguns recursos estão disponíveis no TimeSense+. O TimeSense inclui os recursos principais do timer na versão gratuita, e também oferece o plano pago TimeSense+ para famílias que querem mais flexibilidade. O que a versão gratuita oferece Recursos básicos do timer Orientação por voz com personagens Rotinas (com algumas limitações) Perfis (com algumas limitações) Cartão de selos A versão gratuita pode exibir anúncios. O que o TimeSense+ oferece Usar vários perfis Aumentar o número de rotinas salvas Desbloquear alguns limites de recurso Reduzir ou esconder anúncios Acesso a futuros recursos premium Sugestão Recomendamos começar pela versão gratuita e considerar o TimeSense+ se fizer sentido para a sua criança. Consulte a tela de compra dentro do app para ver as informações mais recentes.",
+      "A. No momento, o TimeSense salva os dados separadamente em cada aparelho e não oferece sincronização entre dispositivos. Para manter o app seguro e respeitoso com a privacidade das crianças, o TimeSense não usa conta nem sincronização em nuvem. Os dados ficam apenas no aparelho em uso. Dados que não são sincronizados no momento Configurações de perfil Progresso do cartão de adesivos Rotinas salvas Outras configurações do app Importante Em todos esses casos, os dados não são compartilhados automaticamente. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android (aparelhos diferentes) Troca de aparelho Sobre compras As informações de compra do plano pago (TimeSense+) podem ser restauradas se você usar a mesma conta da loja. Tente Restaurar compras dentro do app. Perfis, adesivos e dados semelhantes não podem ser restaurados. Se ainda não resolver Se parecer que os dados sumiram ou você não souber o que aconteceu, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app O que você está vendo",
+      "A. Você pode usar o TimeSense gratuitamente, mas alguns recursos estão disponíveis no TimeSense+. O TimeSense inclui os recursos principais do timer na versão gratuita, e também oferece o plano pago TimeSense+ para famílias que querem mais flexibilidade. O que a versão gratuita oferece Recursos básicos do timer Orientação por voz com personagens Rotinas (com algumas limitações) Perfis (com algumas limitações) Cartão de adesivos A versão gratuita pode exibir anúncios. O que o TimeSense+ oferece Usar vários perfis Aumentar o número de rotinas salvas Desbloquear alguns limites de recurso Reduzir ou esconder anúncios Acesso a futuros recursos premium Sugestão Recomendamos começar pela versão gratuita e considerar o TimeSense+ se fizer sentido para a sua criança. Consulte a tela de compra dentro do app para ver as informações mais recentes.",
       "A. A compra pode ainda não ter sido refletida ou você pode estar usando outra conta da loja. Se os recursos premium não aparecerem após a compra, o status da compra pode ainda não ter sido sincronizado corretamente. O que verificar Confirme se você está usando a mesma conta da loja usada na compra Tente Restaurar compras no menu TimeSense+ do app Verifique a conexão, reinicie o app e tente novamente após alguns minutos Importante Como as lojas são diferentes, as informações de compra não podem ser compartilhadas entre plataformas. Mudança de iPhone para Android Mudança de Android para iPhone Se ainda não resolver Se o problema continuar, entre em contato pelo menu de feedback dentro do app. Modelo do aparelho Versão do sistema operacional Versão do app Nome do plano comprado Data e hora da compra, se você souber",
       "A. As assinaturas precisam ser canceladas pela conta da loja, e não dentro do app. As assinaturas do TimeSense são gerenciadas pela App Store ou Google Play. Não é possível cancelá-las diretamente dentro do app. Se você usa iPhone ou iPad Abra o app Ajustes Toque na sua conta Apple no topo Selecione Assinaturas Selecione TimeSense Escolha Cancelar assinatura Se você usa Android Abra a Google Play Store Toque no ícone da sua conta no canto superior direito Selecione Pagamentos e assinaturas Selecione Assinaturas Selecione TimeSense Escolha Cancelar assinatura Importante Excluir o app não cancela a assinatura Após o cancelamento, você poderá continuar usando até o fim do período atual Depois de cancelada, ela não será renovada automaticamente no próximo ciclo"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "De manhã sempre acabo dizendo “Andem logo!”. Antes eu usava o timer comum, mas não gostava da sensação de apressar as crianças. Com este app, personagens fofos dão os avisos e as crianças acham graça. Vamos continuar usando!",
+      "Com este aplicativo consegui ajudar minha filha a entender o tempo e a fazer as atividades com tanta alegria que o que era um caos se tornou um ritual maravilhoso que ela adora! Obrigada por criar uma ferramenta tão valiosa.",
+      "Sou mãe de duas crianças de seis e cinco anos. Dá para ajustar o tempo com precisão e é muito fácil de usar. Em vez de tocar de repente, o timer conta os últimos dez segundos e as crianças se preparam. Não ficam mais enrolando na hora de parar de jogar!",
+      "Ótimo aplicativo. Tenho TDAH e ele facilitou muito minhas atividades. Antes era difícil começar e eu me distraía rapidamente. Recomendo muito.",
+      "O timer nos ajuda nas manhãs corridas! Ligo no fim do café ou na hora de trocar de roupa. Os bichinhos avisam na hora certa e o cancã do último minuto dá vontade de acelerar. No fim dá para ganhar um adesivo! Minha filha adorou colecioná-los e isso me ajudou muito.",
+      "No geral, o app é ótimo! Melhor que qualquer timer visual que já testei. Adoro os personagens, os adesivos virtuais e principalmente a contagem regressiva falada.",
+      "Usamos todos os dias. Com o app, meu filho se esforça para guardar as coisas e se arrumar. […] É tão bom que paguei pelo app e estou na expectativa pelo que vem por aí.",
+      "Ótimo para usar com clientes de ABA."
+    ],
+    "review_languages": [
+      "Japonês",
+      "Espanhol",
+      "Inglês"
     ]
   },
   "ko": {
@@ -1356,13 +1632,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -1381,13 +1657,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -1396,8 +1677,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -1407,16 +1708,19 @@
     ],
     "headings": [
       "Visual Timer for Kidswith Voice Reminders",
-      "What is TimeSense?",
-      "Everyday Chaos,Familiar Words...",
-      "Features of TimeSense",
-      "See the time.Feel the countdown.",
-      "CharacterVoice Support",
-      "Character Switchingfor Morning, Evening, Homework",
-      "Use Cases",
-      "\"Hurry Up!\"Replacement",
-      "Concentration Switch ON",
-      "Smooth Transitions",
+      "오늘도 “빨리해!”라고 말했어요.",
+      "TimeSense란?",
+      "TimeSense의 주요 기능",
+      "매일 하는 말,캐릭터에게 맡겨 보세요.",
+      "혼자 할 수 있는 일이늘어나요.",
+      "“서둘러!” 대신신나는 음악을.",
+      "우리 가족의 목소리로알려 줘요.",
+      "아침 준비부터 잠들 때까지",
+      "아침 준비",
+      "숙제 시작",
+      "놀이 마무리",
+      "잠자리 준비",
+      "사용 후기",
       "Voice Samples",
       "무료로 만나는 네 캐릭터",
       "TimeSense+ 상황에 맞는 음성",
@@ -1447,14 +1751,17 @@
     ],
     "paragraphs": [
       "A gentle visual timerthat helps kids manage morning routines, bedtime,and smooth transitions.",
-      "TimeSense is a visual timer for kids designed to make daily routines easier. By showing how much time is left and providing calm voice reminders, it helps children handle transitions, morning routines, and bedtime more smoothly.",
-      "TimeSense was designed with insights from child psychology and developmental research—to support kids in a way that feels natural and engaging.",
-      "The analog clock + timer display allows you to see the remaining time at a glance.",
-      "Characters speak gently in place of parents—guiding children through countdowns and next steps.",
-      "Switch characters by time of day—morning, homework, or bedtime—keeping routines fresh and fun.",
-      "Let the timer and characters take over the morning rush—no more repeating “Hurry up!”",
-      "“5 minutes left!”—hearing it from a character boosts focus and motivation.",
-      "Struggling with transitions is normal. TimeSense guides kids gently through changes—like cleaning up or moving from play to study.",
+      "자꾸 재촉하고 싶지는 않아요.그런데 아이에게 ‘앞으로 5분’은 얼마나 긴 시간일까요?",
+      "얼마나 남았지? 다음엔 뭘 하지? 시곗바늘과 점점 작아지는 색깔 원이 남은 시간을 보여 줘요. 옷을 입거나 장난감을 정리할 때가 되면 아이가 좋아하는 캐릭터가 말을 걸어요.",
+      "“10분 남았어!” “옷은 다 입었니?” 캐릭터가 남은 시간과 할 일을 알려 줘요. 시간의 흐름이 한눈에 보이는 시계와 타이머, 상황에 맞는 목소리로 아이가 시간 감각을 익히고 스스로 움직일 수 있도록 도와줘요.",
+      "요일과 시간을 정해 매일 할 일을 루틴으로 만들어요. 캐릭터의 목소리와 할 일 목록이 아침 등원 준비와 잠자리 준비를 도와줘요. 보상 스티커를 모으며 즐겁게 습관을 들일 수 있어요.",
+      "타이머가 끝날 때쯤 음악이 바뀌고 캐릭터도 달리기 시작해요. 장난감을 정리하거나 외출 준비를 할 때 음악에 맞춰 마지막까지 즐겁게 움직이며 남은 시간을 느껴요.",
+      "가족의 목소리를 녹음해 타이머 알림으로 써 보세요. 이름을 불러 주거나 응원하는 말을 들려줄 수 있어요. 아이가 사랑하는 익숙한 목소리가 매일 함께해요.",
+      "“20분 후에 출발이야!” 옷 입기, 양치하기, 가방 확인하기. 다 한 일은 직접 체크해요.",
+      "“같이 10분만 해 볼까?” 색깔이 사라질 때까지 수학 문제를 풀고 잠깐 쉬어요.",
+      "놀기 전에 마칠 시간을 정해요. “5분 남았어”라는 말을 듣고 마지막으로 할 놀이를 골라요.",
+      "잠옷을 입고 이를 닦으면 그림책을 읽어요. 스티커를 하나 더 붙이고 잘 자요.",
+      "스토어에 올라온 개인 후기를 발췌하고 번역하거나 요약했습니다. 사진은 이해를 돕기 위한 이미지입니다.",
       "Choose voice samples that match your child’s mood and needs. From basic countdowns to playful encouragement—each voice is designed to help kids take action smoothly.",
       "Luma, Pico, Milo, Toto의 기본 음성 알림을 무료로 이용할 수 있어요. 아래에서 Luma와 Pico의 샘플을 들어보세요.",
       "프리미엄에서는 기본 알림에 더해 아침 준비, 숙제, 취침 등 상황에 맞는 음성을 이용할 수 있어요.",
@@ -1489,7 +1796,7 @@
       "주의해 주세요",
       "이 모든 경우에 데이터는 자동으로 공유되지 않습니다.",
       "같은 스토어 계정을 사용 중이라면 유료 플랜(TimeSense+) 구매 정보를 복원할 수 있는 경우가 있습니다. 앱 내 구매 복원을 시도해 주세요.",
-      "프로필, 스탬프 등의 데이터 자체는 복원되지 않습니다.",
+      "프로필, 스티커 등의 데이터 자체는 복원되지 않습니다.",
       "데이터가 사라진 것처럼 보이거나 상황이 불분명하면 앱 내 피드백 메뉴로 문의해 주세요.",
       "A. TimeSense는 무료로 사용할 수 있지만, 일부 기능은 TimeSense+에서 제공됩니다.",
       "TimeSense는 기본 타이머 기능을 무료로 제공하며, 더 편리하게 사용하고 싶은 가족을 위해 유료 플랜 TimeSense+도 준비되어 있습니다.",
@@ -1516,14 +1823,29 @@
       "A. 기기 설정이나 앱 설정의 영향일 수 있습니다. TimeSense에서는 캐릭터 음성 안내와 효과음을 사용할 수 있습니다. 소리가 나지 않는 경우 대부분은 기기 설정이나 앱 내 사운드 설정이 원인입니다. 확인해 주세요 기기가 무음 모드인지 확인해 주세요 Bluetooth 이어폰이나 스피커에 연결되어 있지 않은지 확인해 주세요 메인 화면 톱니바퀴 아이콘에서 사운드 설정을 열고 음성 안내와 효과음이 OFF가 아닌지 확인해 주세요 선택한 언어에 음성 팩이 필요하다면, 안정적인 인터넷 환경에서 다시 시도해 주세요 주의해 주세요 일부 언어는 아직 음성을 지원하지 않을 수 있습니다 음성 팩 다운로드에는 인터넷 연결이 필요합니다 그래도 해결되지 않으면 확인 후에도 개선되지 않으면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 사용 중인 언어 설정",
       "A. 기기의 절전 설정 때문에 앱이 자동으로 중지되고 있을 수 있습니다. TimeSense는 타이머 실행 중에도 안정적으로 동작하도록 설계되어 있지만, 일부 Android 기기에서는 배터리 설정 때문에 백그라운드 동작이 제한될 수 있습니다. 확인해 주세요 절전 모드가 켜져 있지 않은지 확인해 주세요 TimeSense가 배터리 최적화 대상이 아닌지 확인해 주세요 백그라운드 실행이 허용되어 있는지 확인해 주세요 Android 기기를 사용 중이라면 일부 제조사는 배터리를 더 강하게 제어합니다. Samsung Electronics, Xiaomi Corporation, OPPO 기기에서 더 자주 발생할 수 있습니다. 주의해 주세요 iPhone / iPad에서는 이 문제가 비교적 적게 발생합니다 Android 설정 이름은 제조사마다 다를 수 있습니다 그래도 해결되지 않으면 확인 후에도 개선되지 않으면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 타이머가 멈췄을 때의 상황",
       "A. 기기의 알림 설정이나 배터리 설정이 영향을 줄 수 있습니다. TimeSense는 설정한 시간에 맞춰 알림을 보낼 수 있습니다. 알림이 오지 않는 경우 대부분은 기기 쪽 제한이 원인입니다. 확인해 주세요 기기 설정에서 TimeSense 알림이 허용되어 있는지 확인해 주세요 방해 금지 모드나 집중 모드가 켜져 있지 않은지 확인해 주세요 절전 모드가 켜져 있지 않은지 확인해 주세요 Android 기기를 사용 중이라면 배터리 최적화나 백그라운드 제한 때문에 알림이 지연되거나 차단될 수 있습니다. 설정 이름은 제조사마다 다를 수 있습니다. 주의해 주세요 TimeSense 알림은 앱뿐 아니라 기기 설정의 영향도 받습니다. Android에서는 기종에 따라 동작이 다를 수 있습니다. 그래도 해결되지 않으면 확인 후에도 개선되지 않으면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 알림을 설정한 시간 알림이 오지 않았을 때의 상황",
-      "A. 현재 TimeSense는 기기별로 데이터를 저장하며, 기기 간 동기화를 지원하지 않습니다. 어린 아이도 안심하고 사용할 수 있도록 TimeSense는 계정 등록이나 클라우드 동기화를 사용하지 않습니다. 데이터는 사용 중인 기기 안에만 저장됩니다. 현재 동기화되지 않는 데이터 프로필 설정 스탬프 카드 진행 상황 루틴 설정 기타 앱 설정 주의해 주세요 이 모든 경우에 데이터는 자동으로 공유되지 않습니다. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android(다른 기기) 기기 변경 시 데이터 이동 구매 정보에 대해 같은 스토어 계정을 사용 중이라면 유료 플랜(TimeSense+) 구매 정보를 복원할 수 있는 경우가 있습니다. 앱 내 구매 복원을 시도해 주세요. 프로필, 스탬프 등의 데이터 자체는 복원되지 않습니다. 그래도 해결되지 않으면 데이터가 사라진 것처럼 보이거나 상황이 불분명하면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 현재 발생 중인 상황",
-      "A. TimeSense는 무료로 사용할 수 있지만, 일부 기능은 TimeSense+에서 제공됩니다. TimeSense는 기본 타이머 기능을 무료로 제공하며, 더 편리하게 사용하고 싶은 가족을 위해 유료 플랜 TimeSense+도 준비되어 있습니다. 무료 버전에서 가능한 것 기본 타이머 기능 캐릭터 음성 안내 루틴 기능(일부 제한) 프로필 기능(일부 제한) 스탬프 카드 기능 무료 버전에는 광고가 표시될 수 있습니다. TimeSense+에서 가능한 것 여러 프로필 사용 저장 가능한 루틴 수 확장 일부 기능 제한 해제 광고 제한 또는 숨기기 향후 프리미엄 기능 이용 안내 먼저 무료 버전으로 사용해 보고, 아이에게 잘 맞는다고 느껴지면 TimeSense+를 고려해 주세요. 최신 내용은 앱 내 구매 화면에서 확인하실 수 있습니다.",
+      "A. 현재 TimeSense는 기기별로 데이터를 저장하며, 기기 간 동기화를 지원하지 않습니다. 어린 아이도 안심하고 사용할 수 있도록 TimeSense는 계정 등록이나 클라우드 동기화를 사용하지 않습니다. 데이터는 사용 중인 기기 안에만 저장됩니다. 현재 동기화되지 않는 데이터 프로필 설정 보상 카드 진행 상황 루틴 설정 기타 앱 설정 주의해 주세요 이 모든 경우에 데이터는 자동으로 공유되지 않습니다. iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android(다른 기기) 기기 변경 시 데이터 이동 구매 정보에 대해 같은 스토어 계정을 사용 중이라면 유료 플랜(TimeSense+) 구매 정보를 복원할 수 있는 경우가 있습니다. 앱 내 구매 복원을 시도해 주세요. 프로필, 스티커 등의 데이터 자체는 복원되지 않습니다. 그래도 해결되지 않으면 데이터가 사라진 것처럼 보이거나 상황이 불분명하면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 현재 발생 중인 상황",
+      "A. TimeSense는 무료로 사용할 수 있지만, 일부 기능은 TimeSense+에서 제공됩니다. TimeSense는 기본 타이머 기능을 무료로 제공하며, 더 편리하게 사용하고 싶은 가족을 위해 유료 플랜 TimeSense+도 준비되어 있습니다. 무료 버전에서 가능한 것 기본 타이머 기능 캐릭터 음성 안내 루틴 기능(일부 제한) 프로필 기능(일부 제한) 보상 카드 기능 무료 버전에는 광고가 표시될 수 있습니다. TimeSense+에서 가능한 것 여러 프로필 사용 저장 가능한 루틴 수 확장 일부 기능 제한 해제 광고 제한 또는 숨기기 향후 프리미엄 기능 이용 안내 먼저 무료 버전으로 사용해 보고, 아이에게 잘 맞는다고 느껴지면 TimeSense+를 고려해 주세요. 최신 내용은 앱 내 구매 화면에서 확인하실 수 있습니다.",
       "A. 구매 정보가 아직 반영되지 않았거나 다른 스토어 계정으로 로그인했을 수 있습니다. 구매 후에도 프리미엄 기능을 사용할 수 없다면 구매 상태가 아직 제대로 동기화되지 않았을 수 있습니다. 확인해 주세요 구매에 사용한 동일한 스토어 계정으로 로그인했는지 확인해 주세요 앱 내 TimeSense+ 메뉴에서 구매 복원을 시도해 주세요 인터넷 연결을 확인하고 앱을 재시작한 뒤 몇 분 후 다시 확인해 주세요 주의해 주세요 스토어가 다르기 때문에 구매 정보는 플랫폼 간에 공유되지 않습니다. iPhone에서 Android로 기기 변경 Android에서 iPhone으로 기기 변경 그래도 해결되지 않으면 확인 후에도 개선되지 않으면 앱 내 피드백 메뉴로 문의해 주세요. 사용 중인 기기명 OS 버전 앱 버전 구매한 플랜 이름 알고 있는 경우 구매 날짜와 시간",
       "A. 구독 해지는 앱 내부가 아니라 사용 중인 스토어 계정에서 진행해야 합니다. TimeSense 구독은 App Store 또는 Google Play에서 관리됩니다. 따라서 앱 안에서 직접 해지할 수 없습니다. iPhone / iPad를 사용하는 경우 설정 앱을 열어 주세요 상단의 Apple 계정을 눌러 주세요 구독을 선택해 주세요 TimeSense를 선택해 주세요 구독 취소를 선택해 주세요 Android를 사용하는 경우 Google Play Store를 열어 주세요 오른쪽 위 계정 아이콘을 눌러 주세요 결제 및 정기 결제를 선택해 주세요 정기 결제를 선택해 주세요 TimeSense를 선택해 주세요 정기 결제 취소를 선택해 주세요 주의해 주세요 앱을 삭제해도 구독은 해지되지 않습니다 해지 후에도 현재 결제 기간이 끝날 때까지 계속 사용할 수 있습니다 해지가 완료되면 다음 자동 갱신은 진행되지 않습니다"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "아이를 키우다 보니 아침마다 빨리하라는 말을 하게 돼요. 기본 타이머는 아이들을 재촉하는 느낌이 들어서 좀 싫었어요. 이 앱은 귀여운 캐릭터가 말을 걸어 주니 아이들도 재미있어해요. 앞으로도 계속 쓰려고요!",
+      "이 앱 덕분에 딸이 시간을 이해하도록 도울 수 있었어요. 매일 하는 일들이 즐거워져서 예전에는 엉망이던 시간이 이제는 딸이 정말 좋아하는 일과가 됐어요! 소중한 도구를 만들어 주셔서 감사해요.",
+      "여섯 살, 다섯 살 아이를 둔 엄마예요. 시간을 세밀하게 정할 수 있고 무엇보다 간단해서 쓰기 편해요. 갑자기 울리지 않고 마지막 10초를 세어 줘서 아이들도 마음의 준비를 할 수 있어요. 게임을 질질 끄는 일이 없어졌어요!",
+      "멋진 앱이에요. 저는 ADHD가 있는데 이 앱 덕분에 활동하기가 정말 편해졌어요. 예전에는 시작하기가 어렵고 금세 주의가 산만해졌거든요. 정말 추천해요.",
+      "바쁜 아침에 타이머가 큰 힘이 돼요! 밥을 거의 다 먹었을 때나 옷을 갈아입을 때 켜요. 귀여운 동물이 적당한 때에 말을 걸고 마지막 1분에는 캉캉 음악이 나와 더 서두르게 돼요. 끝나면 스티커도 붙일 수 있어요! 딸이 모으는 재미에 빠져서 정말 도움이 됐어요.",
+      "지금까지 써 본 시각 타이머 중 최고예요! 캐릭터와 가상 스티커, 특히 캐릭터의 카운트다운 목소리가 마음에 들어요.",
+      "매일 써요. 이 앱이 있으면 아이가 열심히 정리하고 외출 준비를 해요. […] 정말 좋은 앱이라 결제했어요. 앞으로도 기대돼요.",
+      "ABA 이용자와 함께 쓰기에 아주 좋아요."
+    ],
+    "review_languages": [
+      "일본어",
+      "스페인어",
+      "영어"
     ]
   },
   "zh-hant": {
@@ -1574,13 +1896,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -1599,13 +1921,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -1614,8 +1941,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -1625,16 +1972,19 @@
     ],
     "headings": [
       "給孩子的視覺計時器搭配語音提醒",
+      "今天又說了「快一點！」",
       "什麼是 TimeSense？",
-      "每天都兵荒馬亂，這些話是不是很熟悉……",
       "TimeSense 的特色",
-      "看得見時間，也感受得到倒數。",
-      "角色語音溫柔提醒",
-      "依照早晨、夜晚、作業時段切換角色",
-      "使用情境",
-      "取代「快一點！」的早晨助手",
-      "專注模式啟動",
-      "平順切換下一件事",
+      "把每天的提醒，交給孩子喜歡的角色。",
+      "能自己做的事，越來越多。",
+      "把「快一點」換成輕快的音樂。",
+      "用家人的聲音，做專屬的提醒。",
+      "從早晨出門到晚上睡覺",
+      "早晨準備",
+      "開始寫功課",
+      "從遊戲到收拾",
+      "睡前準備",
+      "使用者心得",
       "語音示範",
       "免費使用的 4 位角色",
       "TimeSense+ 配合生活情境的語音",
@@ -1665,14 +2015,17 @@
     ],
     "paragraphs": [
       "用溫柔的視覺計時器幫助孩子面對早晨準備、睡前流程，以及日常轉換更順利。",
-      "TimeSense 是一款專為孩子設計的視覺計時器，讓每天的例行流程更輕鬆。它透過清楚顯示剩餘時間，並搭配平靜溫柔的語音提醒，幫助孩子更順利地面對轉換、早晨準備與睡前時光。",
-      "TimeSense 融合了兒童心理與發展研究的觀點，讓支援孩子這件事，自然又有吸引力。",
-      "類比時鐘搭配計時器顯示，讓孩子一眼就能看懂還剩多少時間。",
-      "角色會代替家長用溫柔的語氣提醒孩子，陪伴倒數與下一步行動。",
-      "可以依時段切換不同角色，無論是早晨、作業還是睡前，都讓日常流程保持新鮮有趣。",
-      "把早晨的催促交給計時器與角色，不必一再重複說「快一點！」。",
-      "「還剩 5 分鐘喔！」當這句話由角色說出口，更能提升孩子的專注力與動力。",
-      "孩子不擅長轉換節奏很正常。TimeSense 會溫柔陪伴，幫助孩子從玩耍切換到收拾、學習等下一步。",
+      "其實，我也不想一直催。可是，對孩子來說，「還有5分鐘」到底是多久？",
+      "還剩多久？接下來要做什麼？透過時鐘的指針和逐漸縮小的色塊，孩子能看見剩下的時間。該換衣服或收玩具時，喜歡的角色就會出聲提醒。",
+      "「還有10分鐘喔！」「衣服換好了嗎？」角色會告訴孩子還剩多少時間、接下來該做什麼。時鐘和計時器讓時間的流逝一目了然，搭配不同生活情境的提醒，幫助孩子培養時間感，學著自己行動。",
+      "選好星期和時間，把每天要做的事排進日常作息。角色的語音提醒和待辦清單陪孩子準備出門和睡覺。蒐集獎勵貼紙，讓培養習慣也變得有趣。",
+      "計時快結束時，音樂會切換，角色也會跑起來。無論是收玩具還是準備出門，孩子都能跟著節奏做最後的衝刺，留意剩下的時間。",
+      "錄下家人的聲音，當作計時器的提醒。可以叫孩子的名字，也可以說幾句加油的話。讓孩子熟悉又喜歡的聲音陪伴每一天。",
+      "「還有20分鐘出門！」穿衣服、刷牙、檢查書包。每完成一項，自己在清單上打個勾。",
+      "「先一起試試10分鐘吧。」趁著色塊慢慢變小，做幾道數學題，之後休息一下。",
+      "開始玩之前先說好結束時間。聽到「還有5分鐘」，孩子可以決定最後再玩什麼。",
+      "換好睡衣，刷完牙，就到讀繪本的時間了。再貼一張貼紙，道聲晚安。",
+      "以上內容節錄、翻譯或轉述自應用程式商店的個人心得。照片僅為示意。",
       "依照孩子的個性與情境，挑選適合的語音風格。 以下為語音風格示意，目前示例音檔為英文，但能幫助你先感受每個角色的陪伴感。",
       "Luma、Pico、Milo、Toto 的基本語音提醒都能免費使用。下方可試聽 Luma 和 Pico 的語音範例。",
       "升級 Premium 後，除了基本提醒，還能使用適合早晨準備、寫作業、睡覺時間等情境的語音。",
@@ -1707,7 +2060,7 @@
       "請注意",
       "以上情況都不會自動共享資料。",
       "若您使用相同的商店帳號，付費方案（TimeSense+）的購買資訊有可能可以恢復。請嘗試使用 App 內的恢復購買功能。",
-      "個人檔案、印章等資料本身無法恢復。",
+      "個人檔案、貼紙等資料本身無法恢復。",
       "若看起來像是資料遺失，或您不確定發生了什麼事，請透過 App 內的意見回饋選單與我們聯絡。",
       "A. TimeSense 可免費使用，但部分功能需透過 TimeSense+ 使用。",
       "TimeSense 的基本計時功能可免費使用，另外也提供付費方案 TimeSense+，適合需要更多彈性的家庭。",
@@ -1734,14 +2087,29 @@
       "A. 可能與裝置設定或 App 內設定有關。 TimeSense 提供角色語音提示與音效。大多數沒有聲音的情況，都與裝置設定或 App 內音效設定有關。 請確認 確認裝置未處於靜音模式 確認未連接藍牙耳機或喇叭 從主畫面齒輪圖示開啟聲音設定，確認語音提示與音效未被設為 OFF 若所選語言需要語音包，請在穩定的網路環境下再試一次 請注意 部分語言可能尚未支援語音 下載語音包需要網路連線 若仍未解決 若確認後仍未改善，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 目前使用的語言設定",
       "A. 可能是裝置的省電設定自動停止了 App。 TimeSense 已盡量設計為在計時進行中穩定運作，但某些 Android 裝置的電池設定可能會限制 App 在背景執行。 請確認 確認省電模式未開啟 確認 TimeSense 未被加入電池最佳化 確認已允許背景執行 若您使用 Android 裝置 部分品牌對電池有更嚴格的限制，因此在 Samsung Electronics、Xiaomi Corporation、OPPO 等裝置上可能較容易發生。 請注意 iPhone / iPad 較少發生此問題 Android 的設定名稱會因品牌而異 若仍未解決 若確認後仍未改善，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 計時器停止時的情況",
       "A. 可能與裝置的通知設定或省電設定有關。 TimeSense 可以在您設定的時間發送通知。若沒有收到通知，多半是裝置端的限制所造成。 請確認 確認裝置已允許 TimeSense 發送通知 確認勿擾模式或專注模式未開啟 確認省電模式未開啟 若您使用 Android 裝置 電池最佳化或背景限制可能會延遲或阻擋通知。設定名稱會因品牌而異。 請注意 TimeSense 的通知不只受到 App 本身影響，也會受到裝置設定影響。Android 上的表現可能因機型而不同。 若仍未解決 若確認後仍未改善，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 您設定的通知時間 通知未送達時的情況",
-      "A. 目前 TimeSense 會將資料分別儲存在每台裝置上，尚未支援裝置間同步。 為了讓年幼的孩子也能安心使用，TimeSense 不採用帳號註冊或雲端同步。資料只會保存在目前使用的裝置中。 目前不會同步的資料 個人檔案設定 印章卡進度 例行設定 其他 App 設定 請注意 以上情況都不會自動共享資料。 iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android（不同裝置） 更換裝置時 關於購買資訊 若您使用相同的商店帳號，付費方案（TimeSense+）的購買資訊有可能可以恢復。請嘗試使用 App 內的恢復購買功能。 個人檔案、印章等資料本身無法恢復。 若仍未解決 若看起來像是資料遺失，或您不確定發生了什麼事，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 目前發生的狀況",
-      "A. TimeSense 可免費使用，但部分功能需透過 TimeSense+ 使用。 TimeSense 的基本計時功能可免費使用，另外也提供付費方案 TimeSense+，適合需要更多彈性的家庭。 免費版可使用的內容 基本計時功能 角色語音提示 例行功能（部分限制） 個人檔案功能（部分限制） 印章卡功能 免費版可能會顯示廣告。 TimeSense+ 可使用的內容 使用多個個人檔案 增加可儲存的例行數量 解除部分功能限制 減少或隱藏廣告 使用未來新增的進階功能 建議 建議先從免費版開始體驗，若您覺得適合孩子，再考慮升級到 TimeSense+。最新內容請以 App 內購買畫面為準。",
+      "A. 目前 TimeSense 會將資料分別儲存在每台裝置上，尚未支援裝置間同步。 為了讓年幼的孩子也能安心使用，TimeSense 不採用帳號註冊或雲端同步。資料只會保存在目前使用的裝置中。 目前不會同步的資料 個人檔案設定 獎勵表進度 例行設定 其他 App 設定 請注意 以上情況都不會自動共享資料。 iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android（不同裝置） 更換裝置時 關於購買資訊 若您使用相同的商店帳號，付費方案（TimeSense+）的購買資訊有可能可以恢復。請嘗試使用 App 內的恢復購買功能。 個人檔案、貼紙等資料本身無法恢復。 若仍未解決 若看起來像是資料遺失，或您不確定發生了什麼事，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 目前發生的狀況",
+      "A. TimeSense 可免費使用，但部分功能需透過 TimeSense+ 使用。 TimeSense 的基本計時功能可免費使用，另外也提供付費方案 TimeSense+，適合需要更多彈性的家庭。 免費版可使用的內容 基本計時功能 角色語音提示 例行功能（部分限制） 個人檔案功能（部分限制） 獎勵表功能 免費版可能會顯示廣告。 TimeSense+ 可使用的內容 使用多個個人檔案 增加可儲存的例行數量 解除部分功能限制 減少或隱藏廣告 使用未來新增的進階功能 建議 建議先從免費版開始體驗，若您覺得適合孩子，再考慮升級到 TimeSense+。最新內容請以 App 內購買畫面為準。",
       "A. 購買資訊可能尚未同步，或您目前登入的是不同的商店帳號。 如果購買後仍無法使用進階功能，可能是購買狀態尚未正確同步。 請確認 確認您登入的是購買時使用的同一個商店帳號 請從 App 內的 TimeSense+ 選單嘗試恢復購買 確認網路連線正常，重新啟動 App，幾分鐘後再試一次 請注意 由於商店平台不同，購買資訊無法跨平台共享。 從 iPhone 換到 Android 從 Android 換到 iPhone 若仍未解決 若確認後仍未改善，請透過 App 內的意見回饋選單與我們聯絡。 裝置型號 OS 版本 App 版本 購買的方案名稱 若知道的話，購買日期與時間",
       "A. 訂閱需要從您使用的商店帳號取消，不能在 App 內直接取消。 TimeSense 的訂閱由 App Store 或 Google Play 管理，因此無法直接在 App 內取消。 若您使用 iPhone / iPad 開啟設定 App 點選最上方的 Apple 帳號 選擇訂閱 選擇 TimeSense 選擇取消訂閱 若您使用 Android 開啟 Google Play Store 點選右上角帳號圖示 選擇付款與訂閱 選擇訂閱 選擇 TimeSense 選擇取消訂閱 請注意 僅刪除 App 並不會取消訂閱 取消後仍可使用到目前計費週期結束 取消完成後，下次不會自動續訂"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "帶孩子的時候，早上總忍不住說「快點！」以前用內建的計時器，總覺得自己在催孩子，我不太喜歡這種感覺。用了這個 App 之後，可愛的角色會開口提醒，孩子們也覺得很有趣。以後也會繼續用！",
+      "多虧了這個 App，我能幫助女兒理解時間。她每天都開開心心地做事，以前一團亂的時刻，現在變成了她特別喜歡的美好儀式！謝謝你們做出這麼有用的工具。",
+      "我是兩個孩子的媽媽，孩子分別是6歲和5歲。時間可以設定得很細，最重要的是功能簡單好用。計時器不會突然響起，而是會在最後10秒倒數，讓孩子有心理準備。現在玩遊戲也不會一直拖著不結束了！",
+      "很棒的 App。我有ADHD，這個 App 讓我做事輕鬆多了。以前我很難開始做事，還很容易分心。真的很推薦。",
+      "這個 App 的計時器是我們家忙碌早晨的好幫手！快吃完飯或該換衣服時，我就打開計時器。可愛的小動物會在合適的時候提醒，最後一分鐘還會播放《天堂與地獄》，讓人想加快動作。結束後還能獲得貼紙！孩子們都喜歡蒐集貼紙吧。我女兒特別喜歡，幫了我大忙。",
+      "整體來說，這個 App 太棒了！比我試過的其他視覺化計時器都要好。我喜歡裡面的角色和虛擬貼紙，尤其喜歡角色的語音倒數。",
+      "每天都在用，有了它，孩子會努力收拾東西、做好出門的準備。〔中略〕App 很好，所以我付費了，也很期待以後的更新。",
+      "非常適合與ABA服務對象一起使用。"
+    ],
+    "review_languages": [
+      "日文",
+      "西班牙文",
+      "英文"
     ]
   },
   "zh-hans": {
@@ -1792,13 +2160,13 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "ja",
-        "href": "https://syncraft.dev/timesense/"
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
       },
       {
         "rel": "alternate",
-        "hreflang": "en",
-        "href": "https://syncraft.dev/timesense/en/"
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
       },
       {
         "rel": "alternate",
@@ -1817,13 +2185,18 @@
       },
       {
         "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
         "hreflang": "pt-BR",
         "href": "https://syncraft.dev/timesense/pt-br/"
       },
       {
         "rel": "alternate",
-        "hreflang": "ko",
-        "href": "https://syncraft.dev/timesense/ko/"
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
       },
       {
         "rel": "alternate",
@@ -1832,8 +2205,28 @@
       },
       {
         "rel": "alternate",
-        "hreflang": "zh-Hans",
-        "href": "https://syncraft.dev/timesense/zh-hans/"
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
       },
       {
         "rel": "alternate",
@@ -1843,16 +2236,19 @@
     ],
     "headings": [
       "给孩子的视觉计时器搭配语音提醒",
+      "今天又说了“快一点！”",
       "什么是 TimeSense？",
-      "每天都兵荒马乱，这些话是不是很熟悉……",
       "TimeSense 的特色",
-      "看得见时间，也感受得到倒计时。",
-      "角色语音温柔提醒",
-      "按早晨、夜晚、作业时段切换角色",
-      "使用场景",
-      "替代“快一点！”的晨间助手",
-      "专注模式启动",
-      "顺畅切换下一件事",
+      "把每天的提醒，交给孩子喜欢的角色。",
+      "能自己做的事，越来越多。",
+      "把“快一点”换成欢快的音乐。",
+      "用家人的声音，做专属的提醒。",
+      "从早晨出门到晚上睡觉",
+      "早晨准备",
+      "开始写作业",
+      "从游戏到收拾",
+      "睡前准备",
+      "用户评价",
       "语音示范",
       "免费使用的 4 位角色",
       "TimeSense+ 配合生活场景的语音",
@@ -1883,14 +2279,17 @@
     ],
     "paragraphs": [
       "用温柔的视觉计时器帮助孩子面对晨间准备、睡前流程，以及日常切换更顺利。",
-      "TimeSense 是一款专为孩子设计的视觉计时器，让每天的日常流程更轻松。它通过清楚显示剩余时间，并搭配平静温柔的语音提醒，帮助孩子更顺利地面对切换、晨间准备与睡前时光。",
-      "TimeSense 融合了儿童心理与发展研究的洞察，让支持孩子这件事，自然又有吸引力。",
-      "模拟时钟搭配计时器显示，让孩子一眼就能看懂还剩多少时间。",
-      "角色会代替家长用温柔的语气提醒孩子，陪伴倒计时与下一步行动。",
-      "可以按时段切换不同角色，无论是早晨、作业还是睡前，都让日常流程保持新鲜有趣。",
-      "把早晨的催促交给计时器和角色，不必一遍又一遍地说“快一点！”。",
-      "“还剩 5 分钟哦！”当这句话由角色说出来，更能提升孩子的专注力与动力。",
-      "孩子不擅长切换节奏很正常。TimeSense 会温柔陪伴，帮助孩子从玩耍切换到收拾、学习等下一步。",
+      "其实，我也不想一遍遍地催。可是，对孩子来说，“还有5分钟”到底有多长？",
+      "还有多久？接下来做什么？通过时钟的指针和逐渐缩小的色块，孩子能看到还剩多少时间。到了该穿衣服或收玩具的时候，喜欢的角色就会出声提醒。",
+      "“还有10分钟哦！”“衣服换好了吗？”角色会告诉孩子还剩多少时间、接下来该做什么。时钟和计时器直观地展示时间的流逝，搭配不同生活场景的提醒，帮助孩子培养时间感，学着自己行动。",
+      "选好星期和时间，把每天要做的事设成日常安排。角色的语音提醒和任务清单陪孩子准备出门和睡觉。收集奖励贴纸，让养成习惯也变得有趣。",
+      "计时快结束时，音乐会切换，角色也会跑起来。无论是收玩具还是准备出门，孩子都能跟着节奏做最后的冲刺，留意剩下的时间。",
+      "录下家人的声音，作为计时器的提醒。可以叫孩子的名字，也可以说几句加油的话。让孩子熟悉又喜欢的声音陪伴每一天。",
+      "“还有20分钟出门！”穿衣、刷牙、检查书包。每完成一项，自己在清单上打个勾。",
+      "“先一起试试10分钟吧。”趁着色块慢慢变小，做几道数学题，之后休息一下。",
+      "开始玩之前先说好结束时间。听到“还有5分钟”，孩子可以决定最后再玩什么。",
+      "换好睡衣，刷完牙，就到读绘本的时间了。再贴一张贴纸，道声晚安。",
+      "以上内容节选、翻译或转述自应用商店的个人评价。照片仅为示意。",
       "按照孩子的个性与情境，挑选合适的语音风格。 以下为语音风格示意，目前示例音频为英文，但能帮助你先感受每个角色的陪伴感。",
       "Luma、Pico、Milo、Toto 的基本语音提醒都能免费使用。下方可试听 Luma 和 Pico 的语音示例。",
       "升级 Premium 后，除了基本提醒，还能使用适合早晨准备、写作业、睡觉时间等场景的语音。",
@@ -1925,7 +2324,7 @@
       "请注意",
       "以上情况都不会自动共享数据。",
       "如果您使用相同的商店账号，付费方案（TimeSense+）的购买信息有可能可以恢复。请尝试使用 App 内的恢复购买功能。",
-      "个人资料、印章等数据本身无法恢复。",
+      "个人资料、贴纸等数据本身无法恢复。",
       "如果看起来像是数据丢失，或您不确定发生了什么，请通过 App 内的反馈菜单联系我们。",
       "A. TimeSense 可以免费使用，但部分功能需通过 TimeSense+ 使用。",
       "TimeSense 的基础计时功能可免费使用，同时也提供付费方案 TimeSense+，适合需要更多灵活性的家庭。",
@@ -1952,14 +2351,1089 @@
       "A. 可能与设备设置或 App 内设置有关。 TimeSense 提供角色语音提示与音效。大多数没有声音的情况，都与设备设置或 App 内声音设置有关。 请确认 确认设备未处于静音模式 确认没有连接蓝牙耳机或音箱 从主界面齿轮图标打开声音设置，确认语音提示和音效没有被设为 OFF 如果所选语言需要语音包，请在网络稳定时再次尝试 请注意 部分语言可能暂时还不支持语音 下载语音包需要网络连接 如果仍未解决 如果确认后仍未改善，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 当前使用的语言设置",
       "A. 可能是设备的省电设置自动停止了 App。 TimeSense 已尽量设计为在计时过程中稳定运行，但某些 Android 设备的电池设置可能会限制 App 的后台运行。 请确认 确认省电模式未开启 确认 TimeSense 未被加入电池优化 确认已允许后台运行 如果您使用 Android 设备 部分品牌对电池有更严格的限制，因此在 Samsung Electronics、Xiaomi Corporation、OPPO 等设备上可能更容易出现。 请注意 iPhone / iPad 较少出现此问题 Android 的设置名称会因品牌而异 如果仍未解决 如果确认后仍未改善，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 计时器停止时的情况",
       "A. 可能与设备的通知设置或省电设置有关。 TimeSense 可以在您设定的时间发送通知。若没有收到通知，通常是设备端限制所造成。 请确认 确认设备已允许 TimeSense 发送通知 确认勿扰模式或专注模式未开启 确认省电模式未开启 如果您使用 Android 设备 电池优化或后台限制可能会导致通知延迟或被拦截。设置名称会因品牌而异。 请注意 TimeSense 的通知不仅会受到 App 本身影响，也会受到设备设置影响。Android 上的表现可能因机型而不同。 如果仍未解决 如果确认后仍未改善，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 您设置的通知时间 通知未送达时的情况",
-      "A. 目前 TimeSense 会将数据分别保存在每台设备上，暂不支持设备间同步。 为了让年幼孩子也能安心使用，TimeSense 不使用账号注册或云端同步。数据只会保存在当前使用的设备中。 目前不会同步的数据 个人资料设置 印章卡进度 例行设置 其他 App 设置 请注意 以上情况都不会自动共享数据。 iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android（不同设备） 更换设备时 关于购买信息 如果您使用相同的商店账号，付费方案（TimeSense+）的购买信息有可能可以恢复。请尝试使用 App 内的恢复购买功能。 个人资料、印章等数据本身无法恢复。 如果仍未解决 如果看起来像是数据丢失，或您不确定发生了什么，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 当前发生的情况",
-      "A. TimeSense 可以免费使用，但部分功能需通过 TimeSense+ 使用。 TimeSense 的基础计时功能可免费使用，同时也提供付费方案 TimeSense+，适合需要更多灵活性的家庭。 免费版可使用的内容 基础计时功能 角色语音提示 例行功能（部分限制） 个人资料功能（部分限制） 印章卡功能 免费版可能会显示广告。 TimeSense+ 可使用的内容 使用多个个人资料 增加可保存的例行数量 解除部分功能限制 减少或隐藏广告 使用未来新增的高级功能 建议 建议先从免费版开始体验，如果觉得适合孩子，再考虑升级到 TimeSense+。最新内容请以 App 内购买页面为准。",
+      "A. 目前 TimeSense 会将数据分别保存在每台设备上，暂不支持设备间同步。 为了让年幼孩子也能安心使用，TimeSense 不使用账号注册或云端同步。数据只会保存在当前使用的设备中。 目前不会同步的数据 个人资料设置 奖励表进度 例行设置 其他 App 设置 请注意 以上情况都不会自动共享数据。 iPhone ⇔ iPad iPhone ⇔ Android Android ⇔ Android（不同设备） 更换设备时 关于购买信息 如果您使用相同的商店账号，付费方案（TimeSense+）的购买信息有可能可以恢复。请尝试使用 App 内的恢复购买功能。 个人资料、贴纸等数据本身无法恢复。 如果仍未解决 如果看起来像是数据丢失，或您不确定发生了什么，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 当前发生的情况",
+      "A. TimeSense 可以免费使用，但部分功能需通过 TimeSense+ 使用。 TimeSense 的基础计时功能可免费使用，同时也提供付费方案 TimeSense+，适合需要更多灵活性的家庭。 免费版可使用的内容 基础计时功能 角色语音提示 例行功能（部分限制） 个人资料功能（部分限制） 奖励表功能 免费版可能会显示广告。 TimeSense+ 可使用的内容 使用多个个人资料 增加可保存的例行数量 解除部分功能限制 减少或隐藏广告 使用未来新增的高级功能 建议 建议先从免费版开始体验，如果觉得适合孩子，再考虑升级到 TimeSense+。最新内容请以 App 内购买页面为准。",
       "A. 购买信息可能尚未同步，或者您当前登录的是其他商店账号。 如果购买后仍无法使用高级功能，可能是购买状态尚未正确同步。 请确认 确认您登录的是购买时使用的同一商店账号 请在 App 内的 TimeSense+ 菜单中尝试恢复购买 确认网络连接正常，重启 App，几分钟后再试一次 请注意 由于商店平台不同，购买信息无法跨平台共享。 从 iPhone 更换到 Android 从 Android 更换到 iPhone 如果仍未解决 如果确认后仍未改善，请通过 App 内的反馈菜单联系我们。 设备型号 OS 版本 App 版本 购买的方案名称 如果知道的话，购买日期和时间",
       "A. 订阅需要在您使用的商店账号中取消，无法在 App 内直接取消。 TimeSense 的订阅由 App Store 或 Google Play 管理，因此不能直接在 App 内取消。 如果您使用 iPhone / iPad 打开设置 App 点击顶部的 Apple 账号 选择订阅 选择 TimeSense 选择取消订阅 如果您使用 Android 打开 Google Play Store 点击右上角账号图标 选择付款与订阅 选择订阅 选择 TimeSense 选择取消订阅 请注意 仅删除 App 并不会取消订阅 取消后仍可使用到当前计费周期结束 取消完成后，下次不会自动续订"
     ],
     "stores": [
       "https://apps.apple.com/jp/app/id6747689461",
       "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "reviews": [
+      "带孩子的时候，早上总忍不住说“快点！”以前用系统自带的计时器，总觉得自己在催孩子，我不太喜欢这种感觉。用了这个应用之后，可爱的角色会开口提醒，孩子们也觉得很有趣。以后也会继续用！",
+      "多亏了这个应用，我能帮助女儿理解时间。她每天都开开心心地做事，以前一团糟的时刻，现在变成了她特别喜欢的美好仪式！谢谢你们做出这么有用的工具。",
+      "我是两个孩子的妈妈，孩子分别是6岁和5岁。时间可以设置得很细，最重要的是功能简单好用。计时器不会突然响起来，而是会在最后10秒倒数，让孩子有心理准备。现在玩游戏也不会一直拖着不结束了！",
+      "很棒的应用。我有ADHD，这个应用让我做事轻松多了。以前我很难开始做事，还很容易分心。真的很推荐。",
+      "这个应用的计时器是我们家忙碌早晨的好帮手！快吃完饭或该换衣服时，我就打开计时器。可爱的小动物会在合适的时候提醒，最后一分钟还会播放《天堂与地狱》，让人想加快动作。结束后还能获得贴纸！孩子们都喜欢收集贴纸吧。我女儿特别喜欢，帮了我大忙。",
+      "总的来说，这个应用太棒了！比我试过的其他可视化计时器都要好。我喜欢里面的角色和虚拟贴纸，尤其喜欢角色的语音倒数。",
+      "每天都在用，有了它，孩子会努力收拾东西、做好出门的准备。〔中略〕应用很好，所以我付费了，也很期待以后的更新。",
+      "非常适合与ABA服务对象一起使用。"
+    ],
+    "review_languages": [
+      "日语",
+      "西班牙语",
+      "英语"
+    ]
+  },
+  "it": {
+    "h1": "Timer visivo per bambinicon avvisi vocali",
+    "subtitle": "Un aiuto per capire il tempo,prepararsi al mattino e alla serae passare da un’attività all’altra.",
+    "title": "TimeSense · Timer visivo per bambini con avvisi vocali",
+    "metadata": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Un aiuto per capire il tempo, prepararsi al mattino e alla sera e passare da un’attività all’altra."
+      },
+      {
+        "property": "og:title",
+        "content": "TimeSense · Timer visivo per bambini con avvisi vocali"
+      },
+      {
+        "property": "og:description",
+        "content": "Un aiuto per capire il tempo, prepararsi al mattino e alla sera e passare da un’attività all’altra."
+      },
+      {
+        "property": "og:image",
+        "content": "https://syncraft.dev/timesense/timesense_ogp.png"
+      },
+      {
+        "property": "og:url",
+        "content": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
+    "headings": [
+      "Timer visivo per bambinicon avvisi vocali",
+      "Anche oggi ho detto «Sbrigati!»",
+      "Cos’è TimeSense?",
+      "Cosa fa TimeSense",
+      "Lascia che sia il suopersonaggio preferito a ricordarglielo.",
+      "Ogni giorno un po’più autonomi.",
+      "Al posto di «Sbrigati!»una bella canzone.",
+      "Un timer con le vocidi famiglia.",
+      "Sei temi a colori",
+      "Dalla colazione alla buonanotte",
+      "Prepararsi",
+      "Compiti",
+      "Fine del gioco",
+      "A letto",
+      "Ascolta le voci",
+      "Quattro amici gratuiti",
+      "TimeSense+ · Ascolta le voci",
+      "Recensioni",
+      "Da chi ha creato l’app",
+      "Domande frequenti",
+      "Scarica l’app"
+    ],
+    "paragraphs": [
+      "Un aiuto per capire il tempo,prepararsi al mattino e alla serae passare da un’attività all’altra.",
+      "Vorrei smettere di mettere fretta ai bambini.Ma quanto durano «altri cinque minuti» per un bambino?",
+      "Quanto manca? E poi cosa faccio? Un orologio e un cerchio colorato che si restringe mostrano quanto tempo resta. Il personaggio preferito ricorda quando vestirsi o mettere via i giochi.",
+      "«Mancano dieci minuti!» «Ti sei vestito?» Le voci, l’orologio e il timer visivo aiutano i bambini a capire quanto tempo hanno e a iniziare da soli.",
+      "Scegli giorni e orari. La lista di cose da fare e le voci accompagnano i bambini al mattino e prima di dormire. Con gli adesivi è divertente prendere nuove abitudini.",
+      "Alla fine la musica cambia e il personaggio corre. Si riordina o ci si prepara a uscire a ritmo di musica.",
+      "Registra una voce familiare che chiama il bambino per nome o gli dà coraggio durante la giornata.",
+      "«Usciamo tra venti minuti!» Vestirsi, lavarsi i denti e prendere lo zaino.",
+      "«Proviamo insieme per dieci minuti.» Un calcolo alla volta.",
+      "Decidete insieme quando smettere. Il conto alla rovescia aiuta a salutare il gioco.",
+      "Pigiama, denti, una storia. Un ultimo adesivo e buonanotte!",
+      "Scegli la voce più adatta al momento. Dal conto alla rovescia alle parole di incoraggiamento.",
+      "Le voci base di Luma, Pico, Milo e Toto sono gratuite.",
+      "Con TimeSense+ trovi anche voci per prepararsi, studiare e andare a letto.",
+      "Testimonianze personali tradotte e adattate dalle recensioni degli store. Foto illustrative.",
+      "Volevamo iniziare la giornata con un sorriso, anche di corsa.",
+      "Il tempo visibile e le voci gentili aiutano a capire cosa fare dopo.",
+      "Abbiamo unito gioco e apprendimento per favorire l’autonomia.",
+      "Speriamo di aiutare famiglie in tutto il mondo. Scriveteci!",
+      "Tieni premuto l’ingranaggio, apri le impostazioni e disattiva il blocco bambini.",
+      "Controlla volume, Bluetooth e impostazioni audio. Scarica il pacchetto vocale con una connessione stabile.",
+      "Disattiva il risparmio energetico e consenti l’attività in background.",
+      "Verifica i permessi e la modalità Non disturbare.",
+      "I dati restano sul dispositivo. Profili, routine e adesivi non si sincronizzano.",
+      "Timer, voci base, adesivi e profili e routine con limiti. TimeSense+ amplia le funzioni e rimuove gli annunci.",
+      "Usa lo stesso account nello stesso store e scegli Ripristina acquisti in TimeSense+.",
+      "Apri Abbonamenti nell’account Apple o Google Play e annulla TimeSense. Disinstallare l’app non basta.",
+      "Provala gratis!TimeSense+ offre tutte le voci e rimuove la pubblicità."
+    ],
+    "faq": [
+      "Tieni premuto l’ingranaggio, apri le impostazioni e disattiva il blocco bambini.",
+      "Controlla volume, Bluetooth e impostazioni audio. Scarica il pacchetto vocale con una connessione stabile.",
+      "Disattiva il risparmio energetico e consenti l’attività in background.",
+      "Verifica i permessi e la modalità Non disturbare.",
+      "I dati restano sul dispositivo. Profili, routine e adesivi non si sincronizzano.",
+      "Timer, voci base, adesivi e profili e routine con limiti. TimeSense+ amplia le funzioni e rimuove gli annunci.",
+      "Usa lo stesso account nello stesso store e scegli Ripristina acquisti in TimeSense+.",
+      "Apri Abbonamenti nell’account Apple o Google Play e annulla TimeSense. Disinstallare l’app non basta."
+    ],
+    "reviews": [
+      "Al mattino dico sempre «Sbrigatevi!». Con il timer normale mi sembrava di mettere fretta ai bambini. Ora ci pensano i personaggi e i bambini si divertono. Continueremo a usarlo!",
+      "Mi ha aiutato a spiegare il tempo a mia figlia. Quello che prima era caos ora è un rituale che adora. Grazie di cuore!",
+      "I miei figli hanno sei e cinque anni. È facile impostare il tempo preciso. Gli ultimi dieci secondi vengono contati a voce, così sono pronti e non tirano più in lungo il gioco.",
+      "Bellissima app. Ho l’ADHD e mi semplifica molto le attività. Prima faticavo a iniziare e mi distraevo subito. La consiglio.",
+      "Un alleato nelle mattine di corsa! Lo avvio alla fine della colazione o quando ci vestiamo. Gli animali intervengono al momento giusto. Il cancan dell’ultimo minuto ci dà la carica. Mia figlia ama raccogliere gli adesivi e per me è un grande aiuto.",
+      "Il miglior timer visivo che abbia provato. Adoro i personaggi, gli adesivi e soprattutto il conto alla rovescia a voce.",
+      "Lo usiamo ogni giorno. Mio figlio si impegna a riordinare e a prepararsi. […] Ho scelto di pagare per l’app. Non vedo l’ora di vedere le novità.",
+      "Ottimo con le persone che seguo nei percorsi ABA."
+    ],
+    "audio": [
+      "/timesense/it/luma_it_30min.mp3",
+      "/timesense/it/pico_nor_it_5min.mp3",
+      "/timesense/it/milo_it_5min.mp3",
+      "/timesense/it/toto_it_1min.mp3"
+    ],
+    "stores": [
+      "https://apps.apple.com/app/id6747689461",
+      "https://apps.apple.com/jp/app/id6747689461",
+      "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "alternates": [
+      {
+        "rel": "canonical",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "es",
+        "href": "https://syncraft.dev/timesense/es/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "de",
+        "href": "https://syncraft.dev/timesense/de/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr",
+        "href": "https://syncraft.dev/timesense/fr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://syncraft.dev/timesense/"
+      }
+    ],
+    "review_languages": [
+      "Giapponese",
+      "Spagnolo",
+      "Inglese"
+    ]
+  },
+  "tr": {
+    "h1": "Çocuklar için sesligörsel zamanlayıcı",
+    "subtitle": "Çocukların zamanı anlamasına,sabah ve akşam hazırlanmasınave etkinlik değiştirmesine yardımcı olur.",
+    "title": "TimeSense · Çocuklar için sesli görsel zamanlayıcı",
+    "metadata": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Çocukların zamanı anlamasına, sabah ve akşam hazırlanmasına ve etkinlik değiştirmesine yardımcı olur."
+      },
+      {
+        "property": "og:title",
+        "content": "TimeSense · Çocuklar için sesli görsel zamanlayıcı"
+      },
+      {
+        "property": "og:description",
+        "content": "Çocukların zamanı anlamasına, sabah ve akşam hazırlanmasına ve etkinlik değiştirmesine yardımcı olur."
+      },
+      {
+        "property": "og:image",
+        "content": "https://syncraft.dev/timesense/timesense_ogp.png"
+      },
+      {
+        "property": "og:url",
+        "content": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
+    "headings": [
+      "Çocuklar için sesligörsel zamanlayıcı",
+      "Bugün de “Hadi, acele et!” dedim.",
+      "TimeSense nedir?",
+      "TimeSense özellikleri",
+      "Hatırlatmayı sevdiğikaraktere bırakın.",
+      "Artık tek başımayapabiliyorum.",
+      "“Acele et!” yerinesevdiği bir melodi.",
+      "Ailenizin sesiylebir zamanlayıcı.",
+      "Altı renk teması",
+      "Kahvaltıdan uykuya",
+      "Hazırlık",
+      "Ödev",
+      "Oyunu bitirmek",
+      "Uyku",
+      "Sesleri dinle",
+      "Dört ücretsiz karakter",
+      "TimeSense+ · Sesleri dinle",
+      "Yorumlar",
+      "Geliştiriciden",
+      "Sık sorulan sorular",
+      "Uygulamayı indir"
+    ],
+    "paragraphs": [
+      "Çocukların zamanı anlamasına,sabah ve akşam hazırlanmasınave etkinlik değiştirmesine yardımcı olur.",
+      "Keşke sürekli acele ettirmek zorunda kalmasam.Peki “beş dakika daha” bir çocuğa ne kadar uzun gelir?",
+      "Ne kadar kaldı? Sırada ne var? Saat ve küçülen renkli daire kalan süreyi gösterir. Sevilen bir karakter giyinme veya oyuncakları toplama zamanını hatırlatır.",
+      "“On dakika kaldı!” “Giyindin mi?” Saat, görsel sayaç ve sesli hatırlatmalar çocuğun zamanı kavramasına ve kendi başına harekete geçmesine yardımcı olur.",
+      "Günleri ve saatleri seçin. Sesler ve görev listesi sabah ve yatmadan önce yol gösterir. Çıkartma toplamak alışkanlık kazanmayı eğlenceli kılar.",
+      "Süre azalınca müzik değişir, karakter koşar. Çocuklar müziğin ritmiyle oyuncakları toplar veya dışarı çıkmaya hazırlanır.",
+      "Çocuğa adıyla seslenen veya onu cesaretlendiren bir aile üyesinin sesini kaydedin.",
+      "“Çıkmamıza yirmi dakika var!” Giyin, dişlerini fırçala ve çantanı al.",
+      "“Birlikte on dakika deneyelim.” Birkaç soru çözün.",
+      "Başlamadan bitiş saatini belirleyin. Geri sayım geçişi kolaylaştırır.",
+      "Pijama, diş fırçalama ve masal. Son bir çıkartma ve iyi geceler!",
+      "Çocuğunuzun ruh hâline uygun sesi seçin. Geri sayım ve teşvik örneklerini dinleyin.",
+      "Luma, Pico, Milo ve Toto’nun temel sesleri ücretsizdir.",
+      "TimeSense+ hazırlık, ödev ve uyku için özel sesler sunar.",
+      "Mağaza yorumları kişisel deneyimlerdir. Çevrilmiş ve düzenlenmiştir. Fotoğraflar temsilidir.",
+      "Sabah koşuşturmasında bile güne gülerek başlamak istedik.",
+      "Kalan süre ve dostça sesler sıradaki işi hatırlatıyor.",
+      "Çocukların adım adım bağımsızlaşmasını destekliyoruz.",
+      "Dünyanın her yerindeki ailelere yardımcı olmayı umuyoruz. Bize yazın!",
+      "Dişli simgesine basılı tutun ve çocuk kilidini kapatın.",
+      "Ses seviyesini, Bluetooth’u ve ses ayarlarını kontrol edin. Ses paketini kararlı bir bağlantıyla indirin.",
+      "Pil tasarrufunu kapatıp arka planda çalışmaya izin verin.",
+      "Bildirim izinlerini ve Rahatsız Etmeyin modunu kontrol edin.",
+      "Profiller, rutinler ve çıkartmalar cihazda kalır, eşitlenmez.",
+      "Sayaç, temel sesler, çıkartmalar ve sınırlı profil ve rutinler. TimeSense+ sınırları artırır ve reklamları kaldırır.",
+      "Aynı mağaza hesabıyla TimeSense+ menüsünden satın alımları geri yükleyin.",
+      "Apple veya Google Play hesabınızda Abonelikler bölümünden TimeSense’i iptal edin. Uygulamayı silmek yetmez.",
+      "Ücretsiz deneyin!TimeSense+ ile tüm sesleri reklamsız kullanın."
+    ],
+    "faq": [
+      "Dişli simgesine basılı tutun ve çocuk kilidini kapatın.",
+      "Ses seviyesini, Bluetooth’u ve ses ayarlarını kontrol edin. Ses paketini kararlı bir bağlantıyla indirin.",
+      "Pil tasarrufunu kapatıp arka planda çalışmaya izin verin.",
+      "Bildirim izinlerini ve Rahatsız Etmeyin modunu kontrol edin.",
+      "Profiller, rutinler ve çıkartmalar cihazda kalır, eşitlenmez.",
+      "Sayaç, temel sesler, çıkartmalar ve sınırlı profil ve rutinler. TimeSense+ sınırları artırır ve reklamları kaldırır.",
+      "Aynı mağaza hesabıyla TimeSense+ menüsünden satın alımları geri yükleyin.",
+      "Apple veya Google Play hesabınızda Abonelikler bölümünden TimeSense’i iptal edin. Uygulamayı silmek yetmez."
+    ],
+    "reviews": [
+      "Sabahları hep “Acele edin!” diyorum. Normal sayaçla çocukları sıkıştırıyormuşum gibi geliyordu. Şimdi karakterler hatırlatıyor ve çocuklar eğleniyor. Kullanmaya devam edeceğiz!",
+      "Kızıma zamanı öğretmeme yardımcı oldu. Önceden kaos olan etkinlikler şimdi sevdiği bir ritüel. Teşekkürler!",
+      "Çocuklarım altı ve beş yaşında. Süreyi tam ayarlamak kolay. Alarm birden çalmıyor, son on saniyeyi sayıyor. Artık oyun süresini uzatmıyorlar.",
+      "Harika uygulama. DEHB’m var. Önceden başlamak zordu ve hemen dikkatim dağılıyordu. İşlerim çok kolaylaştı, tavsiye ederim.",
+      "Yoğun sabahların kurtarıcısı! Kahvaltı biterken veya giyinirken başlatıyorum. Hayvanlar tam zamanında sesleniyor. Son dakikadaki kankan bizi hızlandırıyor. Kızım çıkartma toplamaya bayılıyor. Çok yardımcı oldu.",
+      "Denediğim en iyi görsel sayaç. Karakterleri, çıkartmaları ve özellikle sesli geri sayımı seviyorum.",
+      "Her gün kullanıyoruz. Çocuğum toparlanmak ve hazırlanmak için çabalıyor. […] Uygulamayı satın aldım. Yenilikleri bekliyorum.",
+      "ABA çalışmalarımda danışanlarımla kullanmak için çok iyi."
+    ],
+    "audio": [
+      "/timesense/tr/luma_tr_30min.mp3",
+      "/timesense/tr/pico_nor_tr_5min.mp3",
+      "/timesense/tr/milo_tr_5min.mp3",
+      "/timesense/tr/toto_tr_1min.mp3"
+    ],
+    "stores": [
+      "https://apps.apple.com/app/id6747689461",
+      "https://apps.apple.com/jp/app/id6747689461",
+      "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "alternates": [
+      {
+        "rel": "canonical",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "es",
+        "href": "https://syncraft.dev/timesense/es/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "de",
+        "href": "https://syncraft.dev/timesense/de/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr",
+        "href": "https://syncraft.dev/timesense/fr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://syncraft.dev/timesense/"
+      }
+    ],
+    "review_languages": [
+      "Japonca",
+      "İspanyolca",
+      "İngilizce"
+    ]
+  },
+  "ar": {
+    "h1": "مؤقّت مرئي للأطفالمع تذكيرات صوتية",
+    "subtitle": "يساعد الطفل على فهم الوقتوالاستعداد صباحًا وقبل النوموالانتقال بهدوء بين الأنشطة.",
+    "title": "TimeSense · مؤقّت مرئي للأطفال مع تذكيرات صوتية",
+    "metadata": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "يساعد الطفل على فهم الوقت والاستعداد صباحًا وقبل النوم والانتقال بهدوء بين الأنشطة."
+      },
+      {
+        "property": "og:title",
+        "content": "TimeSense · مؤقّت مرئي للأطفال مع تذكيرات صوتية"
+      },
+      {
+        "property": "og:description",
+        "content": "يساعد الطفل على فهم الوقت والاستعداد صباحًا وقبل النوم والانتقال بهدوء بين الأنشطة."
+      },
+      {
+        "property": "og:image",
+        "content": "https://syncraft.dev/timesense/timesense_ogp.png"
+      },
+      {
+        "property": "og:url",
+        "content": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
+    "headings": [
+      "مؤقّت مرئي للأطفالمع تذكيرات صوتية",
+      "قلت اليوم أيضًا «أسرع!»",
+      "ما هو TimeSense؟",
+      "مزايا TimeSense",
+      "اترك التذكيرلشخصيته المفضلة.",
+      "أستطيع الآن فعلالمزيد بنفسي.",
+      "بدلًا من «أسرع!»لحن يحبه الطفل.",
+      "مؤقّت بأصواتأفراد العائلة.",
+      "ستة ألوان",
+      "من الإفطار حتى النوم",
+      "الاستعداد",
+      "الواجبات",
+      "إنهاء اللعب",
+      "وقت النوم",
+      "استمع للأصوات",
+      "أربع شخصيات مجانية",
+      "TimeSense+ · استمع للأصوات",
+      "الآراء",
+      "من المطوّر",
+      "أسئلة شائعة",
+      "حمّل التطبيق"
+    ],
+    "paragraphs": [
+      "يساعد الطفل على فهم الوقتوالاستعداد صباحًا وقبل النوموالانتقال بهدوء بين الأنشطة.",
+      "ليتني لا أضطر لاستعجال أطفالي دائمًا.لكن ماذا تعني «خمس دقائق أخرى» للطفل؟",
+      "كم بقي من الوقت؟ وماذا بعد؟ تعرض الساعة والدائرة الملونة التي تصغر تدريجيًا الوقت المتبقي. وتذكّر الشخصية المفضلة الطفل بارتداء ملابسه أو ترتيب ألعابه.",
+      "«بقيت عشر دقائق!» «هل ارتديت ملابسك؟» تساعد الأصوات والساعة والمؤقّت المرئي الطفل على إدراك الوقت وبدء النشاط التالي بنفسه.",
+      "اختر الأيام والأوقات. تساعد قائمة المهام والأصوات الطفل صباحًا وقبل النوم. ويجعل جمع الملصقات تكوين العادات ممتعًا.",
+      "عندما يقترب الوقت من نهايته تتغير الموسيقى وتبدأ الشخصية بالركض. يرتب الأطفال ألعابهم أو يستعدون للخروج على الإيقاع.",
+      "سجّل صوت أحد أفراد العائلة ينادي الطفل باسمه أو يشجعه ليرافقه صوت مألوف خلال يومه.",
+      "«سنخرج بعد عشرين دقيقة!» ارتدِ ملابسك ونظّف أسنانك وخذ حقيبتك.",
+      "«لنجرب معًا لعشر دقائق». حلّوا بعض المسائل.",
+      "اتفقوا على وقت التوقف قبل اللعب. يساعد العد التنازلي الطفل على الاستعداد.",
+      "ملابس النوم وتنظيف الأسنان ثم قصة. ملصق أخير وتصبحون على خير!",
+      "اختر صوتًا يناسب مزاج طفلك. استمع إلى العد التنازلي وكلمات التشجيع.",
+      "التذكيرات الأساسية من لوما وبيكو وميلو وتوتو مجانية.",
+      "تضيف خطة TimeSense+ أصواتًا للاستعداد والواجبات والنوم.",
+      "آراء مختارة من المتاجر تعبّر عن تجارب فردية، مترجمة وبتصرف. الصور توضيحية.",
+      "أردنا أن نبدأ اليوم بابتسامة حتى في زحمة الصباح.",
+      "يساعد عرض الوقت والأصوات اللطيفة الطفل على معرفة الخطوة التالية.",
+      "نشجع الاستقلالية بالتعلم واللعب.",
+      "نتمنى أن نساعد العائلات حول العالم. يسعدنا سماع آرائكم.",
+      "اضغط مطولًا على رمز الترس وأوقف قفل الأطفال.",
+      "تحقق من مستوى الصوت والبلوتوث وإعدادات الصوت. نزّل حزمة الصوت باتصال مستقر.",
+      "أوقف توفير الطاقة واسمح للتطبيق بالعمل في الخلفية.",
+      "تحقق من أذونات الإشعارات ووضع عدم الإزعاج.",
+      "تبقى الملفات والملصقات والروتين على الجهاز ولا تتم مزامنتها.",
+      "المؤقّت والأصوات الأساسية والملصقات وعدد محدود من الملفات والروتين. تزيد خطة TimeSense+ الحدود وتزيل الإعلانات.",
+      "استخدم حساب المتجر نفسه واختر استعادة المشتريات في TimeSense+.",
+      "ألغِ اشتراك TimeSense من اشتراكات حساب Apple أو Google Play. حذف التطبيق لا يكفي.",
+      "جرّبه مجانًا!مع TimeSense+ تحصل على جميع الأصوات دون إعلانات."
+    ],
+    "faq": [
+      "اضغط مطولًا على رمز الترس وأوقف قفل الأطفال.",
+      "تحقق من مستوى الصوت والبلوتوث وإعدادات الصوت. نزّل حزمة الصوت باتصال مستقر.",
+      "أوقف توفير الطاقة واسمح للتطبيق بالعمل في الخلفية.",
+      "تحقق من أذونات الإشعارات ووضع عدم الإزعاج.",
+      "تبقى الملفات والملصقات والروتين على الجهاز ولا تتم مزامنتها.",
+      "المؤقّت والأصوات الأساسية والملصقات وعدد محدود من الملفات والروتين. تزيد خطة TimeSense+ الحدود وتزيل الإعلانات.",
+      "استخدم حساب المتجر نفسه واختر استعادة المشتريات في TimeSense+.",
+      "ألغِ اشتراك TimeSense من اشتراكات حساب Apple أو Google Play. حذف التطبيق لا يكفي."
+    ],
+    "reviews": [
+      "أقول دائمًا «أسرعوا!» في الصباح. مع المؤقّت العادي شعرت بأنني أستعجل أطفالي. الآن تذكّرهم الشخصيات اللطيفة ويستمتعون بذلك. سنستمر في استخدامه!",
+      "ساعدني على تعليم ابنتي معنى الوقت. ما كان فوضى أصبح عادة تحبها. شكرًا لكم!",
+      "طفلاي في السادسة والخامسة. ضبط الوقت دقيق وسهل. يسمعان العد في الثواني العشر الأخيرة فلا يفاجئهما الجرس ولم يعودا يطيلان اللعب.",
+      "تطبيق رائع. لديّ اضطراب فرط الحركة وتشتت الانتباه. كان البدء صعبًا وكنت أتشتت بسرعة. أصبحت الأنشطة أسهل بكثير. أنصح به.",
+      "رفيقنا في الصباح المزدحم! أشغله قرب نهاية الإفطار أو عند ارتداء الملابس. تتكلم الحيوانات في اللحظة المناسبة وتزيد موسيقى الكانكان سرعتنا في الدقيقة الأخيرة. تحب ابنتي جمع الملصقات وقد ساعدني ذلك كثيرًا.",
+      "أفضل مؤقّت مرئي جربته. أحب الشخصيات والملصقات وخاصة العد التنازلي بأصوات الشخصيات.",
+      "نستخدمه يوميًا. يحاول طفلي الترتيب والاستعداد بنفسه. […] أعجبني التطبيق فاشتريته وأنتظر الجديد.",
+      "ممتاز للاستخدام مع المستفيدين من برامج تحليل السلوك التطبيقي."
+    ],
+    "audio": [
+      "/timesense/ar/luma_ar_30min.mp3",
+      "/timesense/ar/pico_nor_ar_5min.mp3",
+      "/timesense/ar/milo_ar_5min.mp3",
+      "/timesense/ar/toto_ar_1min.mp3"
+    ],
+    "stores": [
+      "https://apps.apple.com/app/id6747689461",
+      "https://apps.apple.com/jp/app/id6747689461",
+      "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "alternates": [
+      {
+        "rel": "canonical",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "es",
+        "href": "https://syncraft.dev/timesense/es/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "de",
+        "href": "https://syncraft.dev/timesense/de/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr",
+        "href": "https://syncraft.dev/timesense/fr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://syncraft.dev/timesense/"
+      }
+    ],
+    "review_languages": [
+      "اليابانية",
+      "الإسبانية",
+      "الإنجليزية"
+    ]
+  },
+  "id": {
+    "h1": "Timer visual anakdengan pengingat suara",
+    "subtitle": "Bantu anak memahami waktu,bersiap pagi dan malam,serta beralih kegiatan dengan tenang.",
+    "title": "TimeSense · Timer visual anak dengan pengingat suara",
+    "metadata": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Bantu anak memahami waktu, bersiap pagi dan malam, serta beralih kegiatan dengan tenang."
+      },
+      {
+        "property": "og:title",
+        "content": "TimeSense · Timer visual anak dengan pengingat suara"
+      },
+      {
+        "property": "og:description",
+        "content": "Bantu anak memahami waktu, bersiap pagi dan malam, serta beralih kegiatan dengan tenang."
+      },
+      {
+        "property": "og:image",
+        "content": "https://syncraft.dev/timesense/timesense_ogp.png"
+      },
+      {
+        "property": "og:url",
+        "content": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
+    "headings": [
+      "Timer visual anakdengan pengingat suara",
+      "Hari ini aku bilang “Ayo cepat!” lagi.",
+      "Apa itu TimeSense?",
+      "Fitur TimeSense",
+      "Biarkan tokoh favorityang mengingatkan.",
+      "Makin banyak yangbisa kulakukan sendiri.",
+      "Ganti “Ayo cepat!”dengan musik ceria.",
+      "Timer dengansuara keluarga.",
+      "Enam tema warna",
+      "Dari sarapan sampai tidur",
+      "Bersiap",
+      "Pekerjaan rumah",
+      "Selesai bermain",
+      "Waktu tidur",
+      "Dengarkan",
+      "Empat teman gratis",
+      "TimeSense+ · Dengarkan",
+      "Ulasan",
+      "Dari pengembang",
+      "Pertanyaan umum",
+      "Unduh aplikasi"
+    ],
+    "paragraphs": [
+      "Bantu anak memahami waktu,bersiap pagi dan malam,serta beralih kegiatan dengan tenang.",
+      "Rasanya tak ingin terus menyuruh anak cepat-cepat.Tapi berapa lama “lima menit lagi” bagi anak?",
+      "Berapa lama lagi? Lalu apa? Jam dan lingkaran warna yang mengecil menunjukkan sisa waktu. Tokoh favorit mengingatkan anak untuk berpakaian atau merapikan mainan.",
+      "“Sepuluh menit lagi!” “Sudah ganti baju?” Suara tokoh, jam dan timer visual membantu anak mengenal waktu dan mulai bertindak sendiri.",
+      "Pilih hari dan jam. Pengingat suara dan daftar tugas membantu anak bersiap pagi dan malam. Mengumpulkan stiker membuat kebiasaan baru terasa seru.",
+      "Saat waktu hampir habis, musik berganti dan tokoh mulai berlari. Anak bisa merapikan mainan atau bersiap pergi mengikuti irama.",
+      "Rekam suara keluarga memanggil nama anak atau memberi semangat. Suara yang akrab menemani kesehariannya.",
+      "“Dua puluh menit lagi kita pergi!” Pakai baju, sikat gigi, dan ambil tas.",
+      "“Coba sepuluh menit bersama.” Kerjakan beberapa soal.",
+      "Sepakati waktu berhenti sebelum bermain. Hitung mundur membantu anak bersiap.",
+      "Pakai piyama, sikat gigi, lalu baca cerita. Satu stiker lagi dan selamat tidur!",
+      "Pilih suara sesuai suasana hati anak. Dengarkan contoh hitung mundur dan penyemangat.",
+      "Pengingat dasar Luma, Pico, Milo dan Toto gratis.",
+      "TimeSense+ menambah suara untuk bersiap, belajar dan tidur.",
+      "Pengalaman pribadi dari ulasan toko aplikasi, diterjemahkan dan disadur. Foto hanya ilustrasi.",
+      "Kami ingin memulai pagi dengan senyum meski sibuk.",
+      "Sisa waktu yang terlihat dan suara lembut memandu anak.",
+      "Kami ingin anak belajar mandiri sedikit demi sedikit.",
+      "Semoga bermanfaat bagi keluarga di seluruh dunia. Kami menantikan masukan Anda.",
+      "Tekan lama ikon roda gigi lalu matikan kunci anak.",
+      "Periksa volume, Bluetooth dan pengaturan suara. Unduh paket suara dengan koneksi stabil.",
+      "Matikan penghemat baterai dan izinkan aktivitas latar belakang.",
+      "Periksa izin notifikasi dan mode Jangan Ganggu.",
+      "Profil, rutinitas dan stiker hanya tersimpan di perangkat tersebut.",
+      "Timer, suara dasar, stiker serta profil dan rutinitas terbatas. TimeSense+ menambah kapasitas dan menghapus iklan.",
+      "Gunakan akun toko yang sama lalu pilih Pulihkan pembelian di TimeSense+.",
+      "Batalkan TimeSense melalui menu Langganan di akun Apple atau Google Play. Menghapus aplikasi saja tidak cukup.",
+      "Coba gratis!Nikmati semua suara tanpa iklan dengan TimeSense+."
+    ],
+    "faq": [
+      "Tekan lama ikon roda gigi lalu matikan kunci anak.",
+      "Periksa volume, Bluetooth dan pengaturan suara. Unduh paket suara dengan koneksi stabil.",
+      "Matikan penghemat baterai dan izinkan aktivitas latar belakang.",
+      "Periksa izin notifikasi dan mode Jangan Ganggu.",
+      "Profil, rutinitas dan stiker hanya tersimpan di perangkat tersebut.",
+      "Timer, suara dasar, stiker serta profil dan rutinitas terbatas. TimeSense+ menambah kapasitas dan menghapus iklan.",
+      "Gunakan akun toko yang sama lalu pilih Pulihkan pembelian di TimeSense+.",
+      "Batalkan TimeSense melalui menu Langganan di akun Apple atau Google Play. Menghapus aplikasi saja tidak cukup."
+    ],
+    "reviews": [
+      "Tiap pagi saya selalu bilang “Ayo cepat!” Timer biasa terasa seperti memburu anak. Sekarang tokoh lucu yang mengingatkan dan anak-anak terhibur. Kami akan terus memakainya!",
+      "Aplikasi ini membantu saya mengajari putri saya tentang waktu. Kegiatan yang dulu kacau kini jadi ritual yang dia sukai. Terima kasih!",
+      "Anak saya berusia enam dan lima tahun. Mudah mengatur waktu dengan tepat. Ada hitung mundur sepuluh detik sebelum alarm, jadi mereka siap dan tak mengulur waktu bermain lagi.",
+      "Aplikasi hebat. Saya punya ADHD. Dulu sulit memulai dan mudah terdistraksi. Sekarang kegiatan terasa jauh lebih mudah. Saya rekomendasikan.",
+      "Penolong di pagi sibuk! Saya mulai saat sarapan hampir selesai atau ketika ganti baju. Hewan lucu mengingatkan tepat waktu. Musik kankan di menit terakhir membuat kami lebih cepat. Putri saya suka mengumpulkan stiker. Sangat membantu!",
+      "Timer visual terbaik yang pernah saya coba. Saya suka tokohnya, stikernya, terutama hitung mundur dengan suara.",
+      "Kami memakainya setiap hari. Anak saya berusaha membereskan barang dan bersiap sendiri. […] Saya pun membeli aplikasinya. Saya nantikan fitur baru.",
+      "Cocok digunakan bersama klien ABA."
+    ],
+    "audio": [
+      "/timesense/id/luma_id_30min.mp3",
+      "/timesense/id/pico_nor_id_5min.mp3",
+      "/timesense/id/milo_id_5min.mp3",
+      "/timesense/id/toto_id_1min.mp3"
+    ],
+    "stores": [
+      "https://apps.apple.com/app/id6747689461",
+      "https://apps.apple.com/jp/app/id6747689461",
+      "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "alternates": [
+      {
+        "rel": "canonical",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "es",
+        "href": "https://syncraft.dev/timesense/es/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "de",
+        "href": "https://syncraft.dev/timesense/de/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr",
+        "href": "https://syncraft.dev/timesense/fr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://syncraft.dev/timesense/"
+      }
+    ],
+    "review_languages": [
+      "Bahasa Jepang",
+      "Bahasa Spanyol",
+      "Bahasa Inggris"
+    ]
+  },
+  "pl": {
+    "h1": "Minutnik dla dzieciz głosem i obrazem",
+    "subtitle": "Pomaga dzieciom zrozumieć czas,przygotować się do wyjścia i snuoraz przejść do kolejnego zadania.",
+    "title": "TimeSense · Minutnik dla dzieci z głosem i obrazem",
+    "metadata": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Pomaga dzieciom zrozumieć czas, przygotować się do wyjścia i snu oraz przejść do kolejnego zadania."
+      },
+      {
+        "property": "og:title",
+        "content": "TimeSense · Minutnik dla dzieci z głosem i obrazem"
+      },
+      {
+        "property": "og:description",
+        "content": "Pomaga dzieciom zrozumieć czas, przygotować się do wyjścia i snu oraz przejść do kolejnego zadania."
+      },
+      {
+        "property": "og:image",
+        "content": "https://syncraft.dev/timesense/timesense_ogp.png"
+      },
+      {
+        "property": "og:url",
+        "content": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
+    "headings": [
+      "Minutnik dla dzieciz głosem i obrazem",
+      "Znowu mówię „Pospiesz się!”",
+      "Czym jest TimeSense?",
+      "Jak działa TimeSense",
+      "Ulubiona postaćprzypomni za Ciebie.",
+      "Coraz więcej potrafięzrobić samodzielnie.",
+      "Zamiast „Szybciej!”ulubiona melodia.",
+      "Minutnik z głosembliskiej osoby.",
+      "Sześć motywów",
+      "Od śniadania do snu",
+      "Przed wyjściem",
+      "Lekcje",
+      "Koniec zabawy",
+      "Przed snem",
+      "Posłuchaj",
+      "Czworo przyjaciół za darmo",
+      "TimeSense+ · Posłuchaj",
+      "Opinie",
+      "Od twórcy",
+      "Częste pytania",
+      "Pobierz aplikację"
+    ],
+    "paragraphs": [
+      "Pomaga dzieciom zrozumieć czas,przygotować się do wyjścia i snuoraz przejść do kolejnego zadania.",
+      "Nie chcę ciągle poganiać dzieci.Ale ile dla dziecka trwa „jeszcze pięć minut”?",
+      "Ile mam czasu? Co dalej? Zegar i kurczące się kolorowe koło pokazują, ile zostało czasu. Ulubiona postać przypomina o ubieraniu lub sprzątaniu zabawek.",
+      "„Jeszcze dziesięć minut!” „Ubranie gotowe?” Głosy, zegar i minutnik pomagają dziecku wyczuć czas i samodzielnie zacząć kolejne zadanie.",
+      "Wybierz dni i godziny. Lista zadań i głosy pomagają rano i przed snem. Zbieranie naklejek ułatwia budowanie nawyków przez zabawę.",
+      "Pod koniec zmienia się muzyka, a postać zaczyna biec. W jej rytm dzieci sprzątają lub szykują się do wyjścia.",
+      "Nagraj, jak ktoś z rodziny woła dziecko po imieniu lub dodaje mu otuchy. Znajomy głos towarzyszy mu przez cały dzień.",
+      "„Wychodzimy za dwadzieścia minut!” Czas się ubrać, umyć zęby i zabrać plecak.",
+      "„Spróbujmy razem przez dziesięć minut.” Rozwiążcie kilka zadań.",
+      "Ustalcie godzinę zakończenia przed grą. Odliczanie pomoże dziecku się przygotować.",
+      "Piżama, zęby, bajka. Jeszcze jedna naklejka i dobranoc!",
+      "Dobierz głos do nastroju dziecka. Posłuchaj odliczania i słów zachęty.",
+      "Podstawowe nagrania postaci Luma, Pico, Milo i Toto są bezpłatne.",
+      "TimeSense+ dodaje nagrania do przygotowań, lekcji i zasypiania.",
+      "Wybrane opinie ze sklepów opisują indywidualne doświadczenia. Zostały przetłumaczone i zredagowane. Zdjęcia poglądowe.",
+      "Chcieliśmy zaczynać dzień z uśmiechem, nawet w pośpiechu.",
+      "Widoczny czas i życzliwe głosy pomagają przejść do kolejnego zadania.",
+      "Wspieramy samodzielność poprzez naukę i zabawę.",
+      "Chcemy pomagać rodzinom na całym świecie. Napisz do nas!",
+      "Przytrzymaj ikonę koła zębatego i wyłącz blokadę rodzicielską.",
+      "Sprawdź głośność, Bluetooth i ustawienia dźwięku. Pobierz pakiet głosowy przy stabilnym połączeniu.",
+      "Wyłącz oszczędzanie baterii i zezwól na pracę w tle.",
+      "Sprawdź uprawnienia i tryb Nie przeszkadzać.",
+      "Profile, rutyny i naklejki pozostają na urządzeniu i nie są synchronizowane.",
+      "Minutnik, podstawowe głosy, naklejki i ograniczona liczba profili oraz rutyn. TimeSense+ zwiększa limity i usuwa reklamy.",
+      "Na tym samym koncie sklepu wybierz przywracanie zakupów w TimeSense+.",
+      "Anuluj TimeSense w subskrypcjach konta Apple lub Google Play. Usunięcie aplikacji nie wystarczy.",
+      "Wypróbuj za darmo!TimeSense+ daje dostęp do wszystkich głosów bez reklam."
+    ],
+    "faq": [
+      "Przytrzymaj ikonę koła zębatego i wyłącz blokadę rodzicielską.",
+      "Sprawdź głośność, Bluetooth i ustawienia dźwięku. Pobierz pakiet głosowy przy stabilnym połączeniu.",
+      "Wyłącz oszczędzanie baterii i zezwól na pracę w tle.",
+      "Sprawdź uprawnienia i tryb Nie przeszkadzać.",
+      "Profile, rutyny i naklejki pozostają na urządzeniu i nie są synchronizowane.",
+      "Minutnik, podstawowe głosy, naklejki i ograniczona liczba profili oraz rutyn. TimeSense+ zwiększa limity i usuwa reklamy.",
+      "Na tym samym koncie sklepu wybierz przywracanie zakupów w TimeSense+.",
+      "Anuluj TimeSense w subskrypcjach konta Apple lub Google Play. Usunięcie aplikacji nie wystarczy."
+    ],
+    "reviews": [
+      "Rano ciągle mówię „Szybciej!”. Ze zwykłym minutnikiem czułam, że poganiam dzieci. Teraz przypominają im zabawne postacie. Zostajemy z aplikacją!",
+      "Pomogła mi nauczyć córkę, czym jest czas. Dawny chaos zmienił się w rytuał, który uwielbia. Dziękuję!",
+      "Moje dzieci mają sześć i pięć lat. Czas łatwo ustawić dokładnie. Ostatnie dziesięć sekund to odliczanie, więc sygnał ich nie zaskakuje i nie przeciągają gry.",
+      "Świetna aplikacja. Mam ADHD. Wcześniej trudno było zacząć i szybko się rozpraszałam. Teraz jest o wiele łatwiej. Polecam.",
+      "Sprzymierzeniec w zabiegane poranki! Włączam pod koniec śniadania albo przy ubieraniu. Zwierzątka przypominają w samą porę, a kankan w ostatniej minucie dodaje tempa. Córka uwielbia zbierać naklejki. Bardzo mi to pomaga.",
+      "Najlepszy minutnik wizualny, jaki znam. Uwielbiam postacie, naklejki i zwłaszcza odliczanie głosowe.",
+      "Używamy codziennie. Dziecko stara się sprzątać i szykować. […] Warto było zapłacić. Czekam na nowości.",
+      "Świetnie sprawdza się w pracy z osobami objętymi terapią ABA."
+    ],
+    "audio": [
+      "/timesense/pl/luma_pl_30min.mp3",
+      "/timesense/pl/pico_nor_pl_5min.mp3",
+      "/timesense/pl/milo_pl_5min.mp3",
+      "/timesense/pl/toto_pl_1min.mp3"
+    ],
+    "stores": [
+      "https://apps.apple.com/app/id6747689461",
+      "https://apps.apple.com/jp/app/id6747689461",
+      "https://play.google.com/store/apps/details?id=jp.shinapps.timesense&utm_source=lp&utm_medium=button&utm_campaign=launch202506"
+    ],
+    "alternates": [
+      {
+        "rel": "canonical",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://syncraft.dev/timesense/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ja",
+        "href": "https://syncraft.dev/timesense/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "es",
+        "href": "https://syncraft.dev/timesense/es/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "de",
+        "href": "https://syncraft.dev/timesense/de/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr",
+        "href": "https://syncraft.dev/timesense/fr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ko",
+        "href": "https://syncraft.dev/timesense/ko/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pt-BR",
+        "href": "https://syncraft.dev/timesense/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hans",
+        "href": "https://syncraft.dev/timesense/zh-hans/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "zh-Hant",
+        "href": "https://syncraft.dev/timesense/zh-hant/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "it",
+        "href": "https://syncraft.dev/timesense/it/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "tr",
+        "href": "https://syncraft.dev/timesense/tr/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://syncraft.dev/timesense/ar/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "pl",
+        "href": "https://syncraft.dev/timesense/pl/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "id",
+        "href": "https://syncraft.dev/timesense/id/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://syncraft.dev/timesense/"
+      }
+    ],
+    "review_languages": [
+      "japoński",
+      "hiszpański",
+      "angielski"
     ]
   }
 }

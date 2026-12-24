@@ -7,14 +7,18 @@ const swingCatLegalPages = [...new Set(legalLocales.locales
   .filter((row) => row.published && ['source-ready', 'translation-reviewed'].includes(row.state))
   .flatMap((row) => ['privacy', 'terms'].map((kind) => `https://syncraft.dev${row.path}${kind}/`)))];
 
+const timeSensePages = [
+  '', 'en/', 'es/', 'de/', 'fr/', 'ko/', 'pt-br/', 'zh-hans/', 'zh-hant/',
+  'it/', 'tr/', 'ar/', 'pl/', 'id/',
+].map(locale => `https://syncraft.dev/timesense/${locale}`);
+
 export default defineConfig({
   site: 'https://syncraft.dev',
   integrations: [
     sitemap({
       filter: (page) => !new URL(page).pathname.match(/^\/preview\/?$/),
       customPages: [
-        'https://syncraft.dev/timesense/',
-        'https://syncraft.dev/timesense/en/',
+        ...timeSensePages,
         'https://syncraft.dev/timesense/terms/',
         'https://syncraft.dev/timesense/privacy/',
         'https://syncraft.dev/timesense/en/terms/',
